@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Help — Affluenter HOA</title>
+<meta name="description" content="How to use the Affluenter HOA app.">
+<link rel="canonical" href="https://affluenter.com/hoa/help/">
+<meta name="theme-color" content="#0E0E0E">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Help — Affluenter HOA">
+<meta property="og:description" content="How to use the Affluenter HOA app.">
+<meta property="og:url" content="https://affluenter.com/hoa/help/">
+<meta property="og:image" content="https://affluenter.com/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/assets/pagella-bold.otf" as="font" type="font/otf" crossorigin>
+<style>
+@font-face{font-family:"Pagella";src:url("/assets/pagella-bold.otf") format("opentype");font-weight:700;font-display:swap}
+:root{--gold:#D4BA71;--gold-d:#B8973F;--ink:#0E0E0E;--ink2:#171717;--line:#2a2a2a;--text:#ECE8DD;--muted:#A7A296;--paper:#F6F4EE}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--text);background:var(--ink)}
+a{color:var(--gold)}
+h1,h2,h3{font-family:"Pagella","TeX Gyre Pagella","Palatino Linotype",Palatino,Georgia,serif;font-weight:700;color:#fff;line-height:1.2}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+.narrow{max-width:760px}
+/* header */
+.top{position:sticky;top:0;z-index:5;background:rgba(14,14,14,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
+.brand{display:flex;align-items:center}
+.brand img{height:18px;width:auto;display:block}
+.nav{display:flex;gap:20px;font-size:15px}
+.nav a{color:var(--text);text-decoration:none;opacity:.85}
+.nav a:hover,.nav a[aria-current]{color:var(--gold);opacity:1}
+/* hero */
+.hero{padding:72px 0 64px;text-align:center;background:radial-gradient(ellipse at 50% 0%,#2a2414 0%,var(--ink) 62%)}
+.hero .mark{width:112px;height:auto;margin:0 auto 26px;display:block}
+.hero h1{font-size:clamp(36px,6vw,58px);margin:0 0 14px}
+.hero p.lead{font-size:clamp(18px,2.4vw,21px);color:var(--text);max-width:640px;margin:0 auto 30px}
+.btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-block;padding:13px 22px;border-radius:999px;font-weight:600;text-decoration:none;border:1px solid var(--gold)}
+.btn.solid{background:var(--gold);color:var(--ink)}
+.btn.ghost{color:var(--gold)}
+.note{font-size:14px;color:var(--muted);margin-top:14px}
+/* sections */
+section{padding:64px 0;border-top:1px solid var(--line)}
+section h2{font-size:clamp(28px,4vw,38px);margin:0 0 10px}
+.sub{color:var(--muted);margin:0 0 34px;max-width:680px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.card{background:var(--ink2);border:1px solid var(--line);border-radius:14px;padding:22px}
+.card h3{font-size:20px;margin:0 0 6px;color:var(--gold)}
+.card p{margin:0;color:var(--text);font-size:16px}
+.points{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
+.points b{display:block;color:#fff;font-size:18px;margin-bottom:4px}
+.points span{color:var(--muted);font-size:16px}
+table.plans{width:100%;border-collapse:collapse;font-size:16px}
+table.plans th,table.plans td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--line)}
+table.plans th{color:var(--gold);font-weight:600}
+table.plans td.c{text-align:center;width:90px}
+.yes{color:var(--gold);font-weight:700}
+.no{color:#666}
+/* text pages */
+.page{padding:48px 0 70px}
+.page h1{font-size:clamp(30px,5vw,42px);margin:0 0 6px}
+.page h2{font-size:24px;margin:38px 0 8px;padding-top:14px;border-top:1px solid var(--line)}
+.page h3{font-size:19px;margin:24px 0 6px;color:var(--gold)}
+.page .meta{color:var(--muted);margin:0 0 22px}
+.page ul{padding-left:22px}
+.page li{margin:6px 0}
+/* footer */
+footer{border-top:1px solid var(--line);padding:34px 0 46px;color:var(--muted);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:14px 28px;justify-content:space-between}
+footer nav{display:flex;flex-wrap:wrap;gap:8px 20px}
+footer a{color:var(--muted)}
+footer a:hover{color:var(--gold)}
+@media(max-width:640px){.nav{gap:14px;font-size:14px}.nav .opt{display:none}.brand img{height:14px}}
+@media(max-width:440px){.top .wrap{padding:0 16px;gap:12px}.nav{gap:12px}.brand img{height:12px}}
+@media(max-width:380px){.nav{gap:10px;font-size:13px}.brand img{height:11px}}
+</style>
+<style>
+/* v2: higher contrast, clearer CTA, more air, four pillars */
+body{color:#F3F0E8}
+.sub{color:#CFCAbe}
+.hero{padding:120px 0 104px}
+.hero .mark{margin-bottom:34px}
+.hero h1{margin-bottom:20px}
+.hero p.lead{color:#F3F0E8;line-height:1.7;margin-bottom:40px}
+.btn{padding:15px 28px;font-size:17px;transition:transform .15s,box-shadow .15s,background .15s}
+.btn.solid{background:#E6C97A;border-color:#E6C97A;color:#0E0E0E;box-shadow:0 6px 24px rgba(230,201,122,.28)}
+.btn.solid:hover{background:#F1D88F;transform:translateY(-1px);box-shadow:0 10px 30px rgba(230,201,122,.38)}
+.btn.ghost{color:#ECE8DD;border-color:#6b5a2e}
+.btn.ghost:hover{border-color:var(--gold);color:var(--gold)}
+.note{color:#B9B4A8;margin-top:20px}
+.pillars{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.pillar{background:var(--ink2);border:1px solid var(--line);border-radius:18px;padding:28px 26px}
+.pillar .ic{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:#231e12;margin-bottom:18px}
+.pillar .ic svg{width:24px;height:24px;stroke:var(--gold);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.pillar h3{font-size:21px;margin:0 0 10px;color:#fff}
+.pillar p{margin:0 0 14px;color:#DDD8CC;font-size:16px;line-height:1.7}
+.pillar ul{margin:0;padding:0;list-style:none}
+.pillar li{position:relative;padding-left:20px;margin:8px 0;color:#F3F0E8;font-size:15.5px;line-height:1.55}
+.pillar li:before{content:"";position:absolute;left:2px;top:.62em;width:7px;height:7px;border-radius:50%;background:var(--gold)}
+/* match the Vault pages: 2x2 pillars, larger icons */
+.pillars{grid-template-columns:1fr;gap:22px}
+@media(min-width:720px){.pillars{grid-template-columns:repeat(2,1fr)}}
+.pillar{padding:32px 30px}
+.pillar .ic{width:56px;height:56px;border-radius:14px;background:#2a2314;border:1px solid #3d3320}
+.pillar .ic svg{width:30px;height:30px}
+.pillar p,.pillar li,.sub{text-wrap:pretty}
+.points span{color:#D2CDC1;line-height:1.7}
+section{padding:84px 0}
+.cta{text-align:center}
+.cta .btns{margin-top:26px}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="/" aria-label="Affluenter home"><img src="/assets/wordmark-gold.png" alt="AFFLUENTER" width="900" height="96"></a>
+<nav class="nav"><a href="/hoa/">HOA</a><a href="/hoa/help/" aria-current="page">Help</a><a href="/hoa/privacy/">Privacy</a><a href="/hoa/terms/" class="opt">Terms</a></nav>
+</div></header>
+<main>
+<div class="page"><div class="wrap narrow">
+<h1>Affluenter HOA — Help</h1>
+<p>Quick answers for the board member keeping the books. Questions this page doesn't answer: Settings → About → Contact support.</p>
+<h2>Getting started</h2>
+<ul>
+<li>First time: Home → Set up a new association walks you through it: the association's name, your signature and logo, then each unit (label, owner, email, mailing address, ownership share, monthly assessment and the balance it owes or its credit), and the date those balances are as of. Monthly assessments post from the next month. Then import your bank file (Home → Import from bank).</li>
+<li>Already have the worksheet file or a backup? Home → Import CSV file or Restore from a backup instead: every unit, its full history, water balances and monthly assessments load at once.</li>
+<li>Just looking? "Try with a sample association" on the first screen (and the lock screen) opens a made-up association. Nothing you do there is saved and your own books aren't touched; leave it from the note on Home.</li>
+<li>Rules you can change any time in Settings: Late Fees (off until you turn them on; the fee, the first month that can get one and the grace day) and reminders (statement day and grace day).</li>
+<li>Set up your association in Settings → Association: name, your signature, how and when to pay, the statement email and your logo.</li>
+<li>Turn on "Post monthly assessments automatically" so each month's assessments are charged on the 1st.</li>
+</ul>
+<h2>Unlocking the app</h2>
+<ul>
+<li>The app opens with your App Password, a PIN, or your fingerprint. Set up PIN and fingerprint in Settings → Security.</li>
+<li>It locks itself after it has been in the background for the time you choose (Settings → Security → Lock the App). Leaving to email a statement or pick a file gives you 10 extra minutes.</li>
+<li>After 5 wrong PINs the PIN is erased; unlock with the App Password and set a new PIN.</li>
+<li>Forgot the App Password? It can't be reset. Reinstall the app and restore your newest backup.</li>
+</ul>
+<h2>Recording payments</h2>
+<ul>
+<li>Home → Record a payment, or open a unit → Record a payment. Payments fill the oldest unpaid month first.</li>
+<li>Water is kept separately from HOA assessments. Choose Water when the payment is for the water bill.</li>
+<li>Made a mistake? Open the unit, tap the line in its history and reverse it. Nothing is ever deleted, so the history stays complete.</li>
+</ul>
+<h2>Importing from your bank</h2>
+<ul>
+<li>In your bank's online banking, download your checking activity as a CSV file, then Home → Import from bank and pick it. Chase, Navy Federal and Citi files are read as they are. For any other bank the app asks once which column holds the date, the description and the amount (and the running balance, if there is one), and remembers it for that bank.</li>
+<li>Lines the bank marks Pending are left out; import them after they clear. A deposit that doesn't name the sender (Navy Federal's "Transfer via Zelle") is matched by amount to the unit whose monthly charge or balance it equals; when several units match, you choose.</li>
+<li>Deposits: the app suggests a unit for each one (a remembered sender, the unit number in the description, or the owner's name). Tap a deposit to change the unit, split it between assessments and water, or skip it.</li>
+<li>A deposit that's already in the books as a payment you typed in shows "already in" and isn't counted again. When the amount or the day is only close (a different amount, part of a bigger payment, one payment in two deposits) it shows "already in?" in red: tap it and choose "Already in" or "Count it as a new payment". Until you choose, it's left out and shows again at the next import.</li>
+<li>Withdrawals become expenses. The app guesses the vendor and category (the same payee as last time, a saved contact, or words like INSURANCE or COMED). If you already scanned that bill, the withdrawal is matched to it instead of being counted twice. Tap a withdrawal to change it, or set it aside if it isn't an expense (a transfer to savings).</li>
+<li>Nothing is saved until you tap Save. Importing the same file again never records a line twice.</li>
+</ul>
+<h2>Expenses and bills</h2>
+<ul>
+<li>Home → Expenses lists everything paid out by month, with totals by category for the year.</li>
+<li>Scan a bill: the phone's camera takes the photo, and the phone reads the vendor, amount and date for you to check. Reading happens on the phone (Google Play services); the bill is not uploaded anywhere. You can also pick a photo or screenshot, or just type the expense in.</li>
+<li>The photo is always kept with the expense, encrypted with the rest of the books, and goes into backups and Drive sync.</li>
+<li>Categories: Insurance, Water, Electric / gas, Maintenance, Landscaping / snow, Legal / accounting, Other, or Customize… to add your own.</li>
+<li>A wrong expense can be voided (it stays in the records). Expenses from a bank file can't be voided, but their vendor and category can be changed.</li>
+</ul>
+<h2>Month-end check</h2>
+<ul>
+<li>Expenses → Month-end Check compares the bank's balance with the balance the app works out: the starting balance, plus payments received, minus expenses paid. Non-cash credits (an owner paid an HOA bill, a repair credit) are not counted, because they were never money in the bank. If a payment you typed in was partly such a credit: Unit → History → tap the payment → "Part was not money".</li>
+<li>The bank's balance comes from the last import when the file has a running balance, like Chase's (or type it in from your statement; Navy Federal and Citi files have none). The starting balance is set from your first such import, or type it in.</li>
+<li>If they differ, the screen lists payments and expenses typed in by hand (not confirmed by the bank file yet) and anything that looks recorded twice.</li>
+</ul>
+<h2>Statements and email</h2>
+<ul>
+<li>Open a unit → Email statement, or Home → Email statements to every unit to go through them one by one. Gmail opens with the PDF and message ready; you tap Send.</li>
+<li>View statement PDF shows exactly what the owner gets. Your logo is at the top; the "Generated by Affluenter HOA" mark is at the bottom.</li>
+<li>Change the email wording in Settings → Association → Statement email.</li>
+<li>On the PDF: every other table row is lightly shaded; a month covered by credit is gray; a month paid late shows the date of the payment that covered it; a month still open says Unpaid; negative amounts are in parentheses, like (750.00).</li>
+<li>Settings → Statements → Show amounts owed in red: Off, Total owed only (the usual setting), or Total owed and past due. Only amounts above $0 turn red.</li>
+</ul>
+<h2>Special assessments</h2>
+<ul>
+<li>One-time amounts charged on top of monthly assessments: the water bill, a roof repair, a legal bill. Tap the second tile on Home to see them.</li>
+<li>New special assessment: give it a name and a total, then split it by ownership share, equally, or with an amount per unit. Every unit is charged at once, and it shows on statements on its own line.</li>
+<li>Payments: Record a payment lets you choose HOA assessments or any open special assessment. A bank deposit can be split between assessments and a special assessment.</li>
+<li>Rename one or add a note any time. Close it when it's done (units that still owe can still pay it).</li>
+</ul>
+<h2>Ownership shares</h2>
+<ul>
+<li>Home → Ownership Shares shows the #1 table: each unit's share, its part of every budget line and its monthly total, and warns when the shares don't add up to 100%. Tables #2, #3… show each line split by unit.</li>
+<li>Every statement includes Ownership Shares: the #1 table (with the owner's unit in bold) and #2, #3… for each budget line. Unit labels only, never owner names.</li>
+<li>Add the building's monthly costs (Insurance, Water, Electric, Bank fee…) to see each unit's part, like the #1 table on the worksheets. If the budget differs from what units are charged now, "Use the budget as monthly assessments" changes assessments from a month you choose (earlier months stay as they were).</li>
+<li>Each budget line can also have its current bill (when it differs from what's charged, e.g. insurance went up) and a note such as "Increased 09/26". The current bill is used only for Suggested Assessments: each unit's share of the current bills, to the cent (not rounded). They appear on Ownership Shares when a bill has changed, can be turned off in Settings → Budget, and are never charged; "Use the budget as monthly assessments" always uses the exact amounts.</li>
+</ul>
+<h2>Reserve &amp; cash outlook</h2>
+<ul>
+<li>Home → Reserve &amp; Cash Outlook. The Reserve is optional and off until you turn it on: money set aside each month toward a goal, added to the budget as one more line split by share (default $200 a month, $5,000 goal, starting January 2027; all changeable). It goes into the assessments only when you use the budget as monthly assessments.</li>
+<li>The Reserve balance is the starting balance you type in plus each unit's Reserve part of the assessments it paid for months that included the Reserve. Below the goal, the screen shows a red warning.</li>
+<li>The Cash Outlook shows the next 6 months: the bank balance by the app's books (set the starting balance in Month-end Check), plus the assessments every unit is charged, minus expected spending (the last 3 months of expenses, or the budget lines at their current bills until there are 3 full months).</li>
+<li>Settings → Statements: "Show Suggested Assessments on statements" (off) adds a Suggested column to the #1 table on statements when a bill has changed; "Show the Reserve line" (on) gives the Reserve its own part and table, or, when off, folds it into each total with a note. You're asked once the first time you make statements.</li>
+<li>Settings → What to call the regular monthly charge: Assessments (the default) or Dues. The choice is used on every screen, statement, email and Help. Special Assessments keep their name.</li>
+</ul>
+<h2>Late fees, plans and advances</h2>
+<ul>
+<li>Late fees are off until you turn them on (Settings → Late Fees). Each month whose assessments aren't covered by the grace day gets one fee. Reversing a fee waives it for good; a unit can also be excused on its Unit screen.</li>
+<li>Payment Plans (Unit screen): agree a monthly amount and a deadline for a past-due balance. Units on an active plan get no late fees.</li>
+<li>Owner Advances (Home): money a board member paid for the HOA. Repay it in cash or as a credit on their unit's assessments.</li>
+</ul>
+<h2>Contacts</h2>
+<ul>
+<li>Home → Contacts keeps owners, residents, the board, vendors, utilities, insurance and anyone else, each with a Contact Type. Pick "Customize…" to make your own type, like Landscaper.</li>
+<li>"Add unit owners as contacts" copies names, emails and addresses from your units. Two owners on one unit become two contacts.</li>
+<li>"Fill from phone contacts" (when adding a contact) copies someone from your phone's contacts, including Google contacts.</li>
+<li>"Import phone contacts" adds several at once: search, tick the ones you want, then pick one Contact Type for them. Contacts already in the app are marked "(already added)". The first time, Android asks for the Contacts permission.</li>
+<li>"Fill owners' phone and email" finds owners with a blank phone or email and fills them from matching phone contacts: the owner's full name in the phone contact's name (any order), or the unit (like "Unit 2S"). You see each one first and can untick it. Nothing already typed is changed; it also fills a unit's blank statement email.</li>
+<li>On a contact: Call, Text, or Email with a ready-made message (payment reminder with the unit's balance, meeting notice, service or quote request). "Email a group" sends one email to whole contact types, with addresses in BCC.</li>
+<li>Add any extra details as custom fields (text, phone, email, website, number or date).</li>
+</ul>
+<h2>Documents</h2>
+<ul>
+<li>Home → Documents keeps the insurance policy, quotes, minutes, contracts and any other file (PDF, photo, anything). Tap Add a document and pick the file from the phone, Google Drive or Downloads, then give it a name, category, date and note.</li>
+<li>Documents are encrypted with the books and go into every backup and Drive sync, so the other board member's phone gets them too. There's no size limit, but a big file (over 20 MB is shown in red) makes backups and sync slower.</li>
+<li>Tap a document to open it, send it, edit its details or archive it. Archived documents are kept; "Show archived" brings them back.</li>
+<li>Added a file by mistake? Tap it → Delete permanently. It's removed from the app, from backups made from then on and from Drive sync. Backup files you saved earlier still contain it. An association normally keeps its records, so archive real HOA documents instead.</li>
+</ul>
+<h2>Year-end report</h2>
+<ul>
+<li>Home → Year-End Report shows one calendar year: money in (payments received for assessments and each Special Assessment), money out by category, budget vs. actual, and the bank balance at the start and end of the year. Before March it opens on last year; "Show another year" picks any year.</li>
+<li>"Make the Year-End Report PDF" asks each time: unit labels only (to share with all owners) or with owner names (for the board). The PDF has each unit's assessments charged, paid and balance, the Reserve if it's on, and the association's logo.</li>
+<li>Bank balances need the starting balance (Expenses → Month-end Check). Budget vs. actual matches expenses to a budget line by the first word of its name (Electric = Electric / gas). It starts in January, or in the month your first expense was recorded in the app if that's later, so months before the app aren't counted as $0 spent.</li>
+<li>When the app's count starts during the year, the summary starts there too: that day's bank balance, plus money in and out since then, gives today's balance.</li>
+</ul>
+<h2>Treasurer hand-off</h2>
+<ul>
+<li>Home → Treasurer Hand-off, when a new treasurer takes over. Step 1 makes an encrypted backup of everything (documents and bill photos included); step 2 makes a checklist PDF with the steps, where the money stands, each unit, what's still open, key contacts and the documents on file.</li>
+<li>Give the new treasurer both, and the backup password separately (in person or by phone). On their phone: install the app, set their own App Password, then Restore from a backup → Replace everything.</li>
+<li>The checklist lists owner names and balances, so it's for the board only.</li>
+</ul>
+<h2>Backups</h2>
+<ul>
+<li>Home → Back up now makes an encrypted backup (.hoabak), locked with your App Password. There's no extra password to choose.</li>
+<li>The first time, you choose the backup folder on this phone (change it any time in Settings → Backups). Each backup is a new file named with its date and time, and the newest 10 are kept; older ones are removed. If the folder stops working, the app asks again. For a copy in Google Drive, use Send.</li>
+<li>Send (Drive, Gmail, Files…) is always there too. Keep at least one recent backup off the phone.</li>
+<li>Export as CSV (not encrypted) opens in a spreadsheet but isn't protected.</li>
+<li>Restore from a backup: a backup made on this phone opens by itself; on a new phone it asks for the App Password that was in use when the backup was made. A Treasurer Hand-off backup, or one made before version 0.1.14, asks for the password chosen for it. Then Replace everything or Merge (adds what's missing, removes nothing). A wrong password changes nothing.</li>
+<li>Replace everything can't be undone, so the app first saves the books as they are now to the backup folder, in a file named AffluenterHOA-auto-backup with the date and time (the newest 10 are kept). If that backup can't be saved, nothing is replaced.</li>
+<li>Dates: type just the digits and the app puts in the slashes (12302026 becomes 12/30/2026, 113026 becomes 11/30/2026).</li>
+<li>If you change your App Password, older backups still open with the App Password they were made with. Make a new backup after changing it.</li>
+</ul>
+<h2>Sharing with another board member</h2>
+<ul>
+<li>On your phone: Settings → Google Drive sync → Start. Pick where to save the sync file in Drive and choose a sync password.</li>
+<li>On their phone: install the app, set their own App Password, then Settings → Google Drive sync → Join, pick the same file in Drive and type the sync password.</li>
+<li>Both phones then sync a few seconds after each change and whenever the app is unlocked. If both change the same thing, the newer change wins. Payments recorded on either phone are never lost or doubled.</li>
+<li>With only one phone, sync works as an automatic encrypted backup in Drive.</li>
+</ul>
+<h2>Reminders</h2>
+<ul>
+<li>Settings → Monthly reminders: a notification at 9 AM on statement day and on the last day of the grace period. While the app is locked, reminders don't show balances or names.</li>
+</ul>
+<h2>Your logo</h2>
+<ul>
+<li>Settings → Association → Association logo. It appears at the top of Home and of every statement. Change or remove it the same way.</li>
+</ul>
+<h2>Troubleshooting</h2>
+<ul>
+<li>A balance looks wrong: open the unit's history and look for a payment on the wrong ledger (assessments vs water) or a charge that shouldn't be there, then reverse it.</li>
+<li>Sync says FAILED: tap Sync now. If the sync file was replaced or deleted in Drive, turn sync off and Start or Join again.</li>
+<li>Gmail doesn't open: make sure Gmail (or another email app) is installed and signed in.</li>
+<li>Still stuck: Settings → About → Contact support. Never send your App Password, PIN or backup passwords.</li>
+</ul>
+</div></div>
+</main>
+<footer><div class="wrap">
+<div>&copy; Affluenter LLC, Chicago, Illinois &middot; <a href="mailto:info@affluenter.com">info@affluenter.com</a><br>AFFLUENTER is a registered trademark of Affluenter LLC.</div>
+<nav><a href="/hoa/">Affluenter HOA</a><a href="/hoa/help/">HOA help</a><a href="/hoa/privacy/">HOA privacy policy</a><a href="/hoa/terms/">HOA terms of use</a><a href="/">Affluenter Vault</a><a href="/powerbanks/">AFFLUENTER&reg; power banks</a></nav>
+</div></footer>
+</body>
+</html>

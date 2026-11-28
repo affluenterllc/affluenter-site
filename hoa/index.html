@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Affluenter HOA — books for self-managed HOA boards</title>
+<meta name="description" content="Dues, water, late fees, statements and contacts for small self-managed HOA and condo associations, encrypted on your phone.">
+<link rel="canonical" href="https://affluenter.com/hoa/">
+<meta name="theme-color" content="#0E0E0E">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Affluenter HOA — books for self-managed HOA boards">
+<meta property="og:description" content="Dues, water, late fees, statements and contacts for small self-managed HOA and condo associations, encrypted on your phone.">
+<meta property="og:url" content="https://affluenter.com/hoa/">
+<meta property="og:image" content="https://affluenter.com/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/assets/pagella-bold.otf" as="font" type="font/otf" crossorigin>
+<style>
+@font-face{font-family:"Pagella";src:url("/assets/pagella-bold.otf") format("opentype");font-weight:700;font-display:swap}
+:root{--gold:#D4BA71;--gold-d:#B8973F;--ink:#0E0E0E;--ink2:#171717;--line:#2a2a2a;--text:#ECE8DD;--muted:#A7A296;--paper:#F6F4EE}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--text);background:var(--ink)}
+a{color:var(--gold)}
+h1,h2,h3{font-family:"Pagella","TeX Gyre Pagella","Palatino Linotype",Palatino,Georgia,serif;font-weight:700;color:#fff;line-height:1.2}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+.narrow{max-width:760px}
+/* header */
+.top{position:sticky;top:0;z-index:5;background:rgba(14,14,14,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
+.brand{display:flex;align-items:center}
+.brand img{height:18px;width:auto;display:block}
+.nav{display:flex;gap:20px;font-size:15px}
+.nav a{color:var(--text);text-decoration:none;opacity:.85}
+.nav a:hover,.nav a[aria-current]{color:var(--gold);opacity:1}
+/* hero */
+.hero{padding:72px 0 64px;text-align:center;background:radial-gradient(ellipse at 50% 0%,#2a2414 0%,var(--ink) 62%)}
+.hero .mark{width:112px;height:auto;margin:0 auto 26px;display:block}
+.hero h1{font-size:clamp(36px,6vw,58px);margin:0 0 14px}
+.hero p.lead{font-size:clamp(18px,2.4vw,21px);color:var(--text);max-width:640px;margin:0 auto 30px}
+.btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-block;padding:13px 22px;border-radius:999px;font-weight:600;text-decoration:none;border:1px solid var(--gold)}
+.btn.solid{background:var(--gold);color:var(--ink)}
+.btn.ghost{color:var(--gold)}
+.note{font-size:14px;color:var(--muted);margin-top:14px}
+/* sections */
+section{padding:64px 0;border-top:1px solid var(--line)}
+section h2{font-size:clamp(28px,4vw,38px);margin:0 0 10px}
+.sub{color:var(--muted);margin:0 0 34px;max-width:680px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.card{background:var(--ink2);border:1px solid var(--line);border-radius:14px;padding:22px}
+.card h3{font-size:20px;margin:0 0 6px;color:var(--gold)}
+.card p{margin:0;color:var(--text);font-size:16px}
+.points{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
+.points b{display:block;color:#fff;font-size:18px;margin-bottom:4px}
+.points span{color:var(--muted);font-size:16px}
+table.plans{width:100%;border-collapse:collapse;font-size:16px}
+table.plans th,table.plans td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--line)}
+table.plans th{color:var(--gold);font-weight:600}
+table.plans td.c{text-align:center;width:90px}
+.yes{color:var(--gold);font-weight:700}
+.no{color:#666}
+/* text pages */
+.page{padding:48px 0 70px}
+.page h1{font-size:clamp(30px,5vw,42px);margin:0 0 6px}
+.page h2{font-size:24px;margin:38px 0 8px;padding-top:14px;border-top:1px solid var(--line)}
+.page h3{font-size:19px;margin:24px 0 6px;color:var(--gold)}
+.page .meta{color:var(--muted);margin:0 0 22px}
+.page ul{padding-left:22px}
+.page li{margin:6px 0}
+/* footer */
+footer{border-top:1px solid var(--line);padding:34px 0 46px;color:var(--muted);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:14px 28px;justify-content:space-between}
+footer nav{display:flex;flex-wrap:wrap;gap:8px 20px}
+footer a{color:var(--muted)}
+footer a:hover{color:var(--gold)}
+@media(max-width:640px){.nav{gap:14px;font-size:14px}.nav .opt{display:none}.brand img{height:14px}}
+@media(max-width:440px){.top .wrap{padding:0 16px;gap:12px}.nav{gap:12px}.brand img{height:12px}}
+@media(max-width:380px){.nav{gap:10px;font-size:13px}.brand img{height:11px}}
+</style>
+<style>
+/* v2: higher contrast, clearer CTA, more air, four pillars */
+body{color:#F3F0E8}
+.sub{color:#CFCAbe}
+.hero{padding:120px 0 104px}
+.hero .mark{margin-bottom:34px}
+.hero h1{margin-bottom:20px}
+.hero p.lead{color:#F3F0E8;line-height:1.7;margin-bottom:40px}
+.btn{padding:15px 28px;font-size:17px;transition:transform .15s,box-shadow .15s,background .15s}
+.btn.solid{background:#E6C97A;border-color:#E6C97A;color:#0E0E0E;box-shadow:0 6px 24px rgba(230,201,122,.28)}
+.btn.solid:hover{background:#F1D88F;transform:translateY(-1px);box-shadow:0 10px 30px rgba(230,201,122,.38)}
+.btn.ghost{color:#ECE8DD;border-color:#6b5a2e}
+.btn.ghost:hover{border-color:var(--gold);color:var(--gold)}
+.note{color:#B9B4A8;margin-top:20px}
+.pillars{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.pillar{background:var(--ink2);border:1px solid var(--line);border-radius:18px;padding:28px 26px}
+.pillar .ic{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:#231e12;margin-bottom:18px}
+.pillar .ic svg{width:24px;height:24px;stroke:var(--gold);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.pillar h3{font-size:21px;margin:0 0 10px;color:#fff}
+.pillar p{margin:0 0 14px;color:#DDD8CC;font-size:16px;line-height:1.7}
+.pillar ul{margin:0;padding:0;list-style:none}
+.pillar li{position:relative;padding-left:20px;margin:8px 0;color:#F3F0E8;font-size:15.5px;line-height:1.55}
+.pillar li:before{content:"";position:absolute;left:2px;top:.62em;width:7px;height:7px;border-radius:50%;background:var(--gold)}
+/* match the Vault pages: 2x2 pillars, larger icons */
+.pillars{grid-template-columns:1fr;gap:22px}
+@media(min-width:720px){.pillars{grid-template-columns:repeat(2,1fr)}}
+.pillar{padding:32px 30px}
+.pillar .ic{width:56px;height:56px;border-radius:14px;background:#2a2314;border:1px solid #3d3320}
+.pillar .ic svg{width:30px;height:30px}
+.pillar p,.pillar li,.sub{text-wrap:pretty}
+.points span{color:#D2CDC1;line-height:1.7}
+section{padding:84px 0}
+.cta{text-align:center}
+.cta .btns{margin-top:26px}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="/" aria-label="Affluenter home"><img src="/assets/wordmark-gold.png" alt="AFFLUENTER" width="900" height="96"></a>
+<nav class="nav"><a href="/hoa/" aria-current="page">HOA</a><a href="/hoa/help/">Help</a><a href="/hoa/privacy/">Privacy</a><a href="/hoa/terms/" class="opt">Terms</a></nav>
+</div></header>
+<main>
+<div class="hero"><div class="wrap">
+<img class="mark" src="/assets/hoa-logo-gold.png" alt="" width="200" height="203" style="width:150px">
+<h1>Affluenter HOA</h1>
+<p class="lead">Your association's books on your phone. Dues, water, late fees and statements in one place, encrypted, and never sent to us.</p>
+<div class="btns">
+<a class="btn solid" href="#features">See what it does</a>
+<a class="btn ghost" href="/hoa/help/">How it works</a>
+</div>
+<p class="note">Coming soon to Google Play &middot; Android 10 and later</p>
+</div></div>
+
+<section id="features"><div class="wrap">
+<h2>Everything the treasurer does, in one place</h2>
+<p class="sub">Built by a self-managed condo board for boards that keep their own books.</p>
+<div class="pillars">
+<div class="pillar"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 13h3M8 16h6"/></svg></div>
+<h3>Know who owes what</h3>
+<p>Every unit's dues and water balance at a glance.</p>
+<ul><li>Full history from your old worksheet</li><li>Chase deposits matched to units in a tap</li><li>Monthly dues post on the 1st</li></ul>
+</div>
+<div class="pillar"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 6h16v12H4z"/><path d="M4 7l8 6 8-6"/></svg></div>
+<h3>Statements that get paid</h3>
+<p>A clear PDF for each unit, with your logo.</p>
+<ul><li>Opens in Gmail, ready to send</li><li>Optional late fees with a grace period</li><li>Payment plans and owner advances</li></ul>
+</div>
+<div class="pillar"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c.8-3.2 3-5 5.5-5s4.7 1.8 5.5 5"/><path d="M15.5 6.5h5M15.5 10h5M17.5 13.5h3"/></svg></div>
+<h3>Reach anyone fast</h3>
+<p>Owners, board, vendors and your own contact types.</p>
+<ul><li>Call or text in one tap</li><li>Ready-made emails, to one person or a group</li><li>Reminders on statement and grace days</li></ul>
+</div>
+<div class="pillar"><div class="ic"><svg viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/><path d="M12 14v2.5"/></svg></div>
+<h3>Safe and shared</h3>
+<p>Encrypted on your phone. Affluenter never sees it.</p>
+<ul><li>Password, PIN or fingerprint</li><li>Two board members sync through Google Drive</li><li>Encrypted backups you control</li></ul>
+</div>
+</div>
+</div></section>
+
+<section id="security"><div class="wrap">
+<h2>Private by design</h2>
+<p class="sub">Your association's books are encrypted on the phone. Affluenter never receives them, so there is nothing for us to lose, sell or hand over.</p>
+<div class="points">
+<div><b>AES-256-GCM and Argon2id</b><span>The books are encrypted with a key from your app password, made with a slow, memory-hard method built to resist guessing.</span></div>
+<div><b>No internet permission</b><span>The app can't go online on its own. Email, calls and Drive go through apps you already use, only when you tap Send.</span></div>
+<div><b>Locks itself</b><span>Password, PIN or fingerprint. The PIN and fingerprint keys stay in your phone's secure hardware.</span></div>
+<div><b>No ads, no analytics</b><span>No accounts, trackers or location. Read the <a href="/hoa/privacy/">privacy policy</a>.</span></div>
+</div>
+</div></section>
+
+<section id="contact" class="cta"><div class="wrap narrow">
+<h2>Questions?</h2>
+<p class="sub" style="margin:0 auto">See how it works step by step, or email us.</p>
+<div class="btns"><a class="btn solid" href="/hoa/help/">Read the help pages</a><a class="btn ghost" href="mailto:info@affluenter.com">info@affluenter.com</a></div>
+</div></section>
+</main>
+<footer><div class="wrap">
+<div>&copy; Affluenter LLC, Chicago, Illinois &middot; <a href="mailto:info@affluenter.com">info@affluenter.com</a><br>AFFLUENTER is a registered trademark of Affluenter LLC.</div>
+<nav><a href="/hoa/">Affluenter HOA</a><a href="/hoa/help/">HOA help</a><a href="/hoa/privacy/">HOA privacy policy</a><a href="/hoa/terms/">HOA terms of use</a><a href="/">Affluenter Vault</a><a href="/powerbanks/">AFFLUENTER&reg; power banks</a></nav>
+</div></footer>
+</body>
+</html>
