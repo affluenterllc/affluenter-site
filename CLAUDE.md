@@ -6,3 +6,10 @@ The three TrayShift policy pages (`/trayshift/terms/`, `/trayshift/privacy/`, `/
 texts by `ci/legal_pages.py` in `trayshift-game`: edit the text there and re-run it (full version, no `--policy-only`), don't
 hand-edit the page text. The TrayShift landing (`/trayshift/`) and support (`/trayshift/support/`) pages are published since
 Nov 23 2026 (needed for AdMob/Play verification); they are edited directly here.
+
+The free-tool and guide pages (`/tools/`, `/offline-password-manager/`, `/password-manager-one-time-payment/`,
+`/digital-estate-planning-checklist/`) are edited directly. They share `assets/site.css`; the generators use
+`assets/gen.js`, which mirrors `core/PasswordGenerator.java` in `affluenter-vault` (same character sets, look-alike list and
+word format). `assets/words.txt` is a copy of the app's `res/raw/words.txt` (EFF Large Wordlist, CC BY 3.0 US, credit it on any
+page that uses it). If the app's generator changes, update `gen.js` to match. Page facts (Free/Pro table, Emergency Access)
+come from the app and `affluenter-vault/STATUS.md`; recheck them when those change.
