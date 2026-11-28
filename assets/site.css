@@ -121,3 +121,12 @@ button.btn.solid{background:#E6C97A;color:#0E0E0E}
 .tools-list b{display:block;color:var(--gold);font-size:18px;margin-bottom:4px}
 .fine{color:var(--muted);font-size:14px}
 @media print{.top,footer,.callout,.noprint{display:none!important}body{background:#fff;color:#000}.page h1,.page h2,.page h3{color:#000}.checklist li:before{border-color:#000}a{color:#000}}
+/* App state colors (night palette in affluenter-vault app/src/main/res/values-night/colors.xml): danger, warn, ok */
+:root{--bad:#FF7B6E;--warn:#FFB547;--ok:#5FD39A}
+.bits.bad,.res.bad{color:var(--bad)}.bits.warn,.res.warn{color:var(--warn)}.bits.ok,.res.ok{color:var(--ok)}
+.fld{display:block;font-size:16px;color:#F3F0E8;margin:0 0 8px}
+.inp{display:flex;gap:10px;align-items:stretch}
+.inp input{flex:1;min-width:0;background:#0b0b0b;color:#F3F0E8;border:1px solid #3d3320;border-radius:12px;padding:14px 16px;font:600 18px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.inp input:focus{outline:2px solid var(--gold);outline-offset:1px}
+.res{margin-top:16px;font-size:17px;line-height:1.5;min-height:26px}
+.res b{display:block;font-size:19px}

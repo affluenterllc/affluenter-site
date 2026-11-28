@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Password Breach Checker: Has Your Password Leaked?</title>
+<meta name="description" content="Check whether a password appears in known data breaches. Only the first 5 characters of its hash are sent, never the password.">
+<link rel="canonical" href="https://affluenter.com/tools/password-breach-checker/">
+<meta name="theme-color" content="#0E0E0E">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Free Password Breach Checker: Has Your Password Leaked?">
+<meta property="og:description" content="Check whether a password appears in known data breaches. Only the first 5 characters of its hash are sent, never the password.">
+<meta property="og:url" content="https://affluenter.com/tools/password-breach-checker/">
+<meta property="og:image" content="https://affluenter.com/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/assets/pagella-bold.otf" as="font" type="font/otf" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body data-tool="breach">
+<header class="top"><div class="wrap">
+<a class="brand" href="/" aria-label="Affluenter home"><img src="/assets/wordmark-gold.png" alt="AFFLUENTER" width="900" height="96"></a>
+<nav class="nav"><a href="/">Vault</a><a href="/tools/" aria-current="page">Free tools</a><a href="/guide/">Guide</a><a href="/support/">Support</a><a href="/privacy/" class="opt">Privacy</a></nav>
+</div></header>
+<main>
+<div class="page"><div class="wrap narrow">
+<h1>Password breach checker</h1>
+<p class="meta">Free &middot; no sign-up &middot; Updated November 28, 2026</p>
+<p>Check whether a password appears in known data breaches. This uses the Have I Been Pwned Pwned Passwords service, the same one Affluenter Vault uses for its breach check.</p>
+<div class="callout" style="margin-top:22px">
+<h2>What is sent when you tap Check</h2>
+<p>Your browser turns the password into a SHA-1 hash and sends only the <b>first 5 characters</b> of that hash to Have I Been Pwned (<code>api.pwnedpasswords.com</code>). The service returns a list of matches, and your browser compares the rest. The password itself never leaves your browser, and Affluenter doesn&rsquo;t receive, log or store anything. Nothing is sent until you tap Check.</p>
+</div>
+<div class="tool">
+<label class="fld" for="pw">Password to check</label>
+<div class="inp"><input id="pw" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Type or paste a password"><button class="btn" id="pwshow" type="button">Show</button></div>
+<div class="row"><button class="btn solid" id="check" type="button">Check this password</button><button class="btn" id="clear" type="button">Clear</button></div>
+<div class="res" id="result" aria-live="polite"></div>
+</div>
+<noscript><p>This tool needs JavaScript. The same generator is built into Affluenter Vault.</p></noscript>
+<p class="fine noprint">Results are a guide, not a guarantee: a password that isn&rsquo;t listed isn&rsquo;t necessarily safe. For the safest test, check a password that is similar to yours rather than one you use on an important account.</p>
+<h2>If your password was found</h2>
+<ul>
+<li>Change it on every site where you use it, starting with email, banking and shopping.</li>
+<li>Make a new unique one with the <a href="/tools/password-generator/">password generator</a>.</li>
+<li>Turn on two-factor authentication where the site offers it.</li>
+</ul>
+<h2>Why a short piece of a hash?</h2>
+<p>A hash is a one-way fingerprint of the password. Sending only the first 5 characters means thousands of different passwords share the same request, so the service can&rsquo;t tell which one you checked. This method is called k-anonymity.</p>
+<p class="fine">Data from <a href="https://haveibeenpwned.com/Passwords" rel="noopener">Have I Been Pwned: Pwned Passwords</a> by Troy Hunt. Your use of that service is also covered by its own terms and privacy notice.</p>
+<div class="callout">
+<h2>Check all your passwords at once</h2>
+<p>Affluenter Vault checks your saved passwords against known breaches the same way, and can send a weekly alert if one shows up. You can turn alerts off.</p>
+<div class="btns" style="justify-content:flex-start"><a class="btn solid" href="/testers/">Join the open test</a><a class="btn ghost" href="/">See what Vault does</a></div>
+<p class="fine" style="margin:14px 0 0">Open testing on Google Play (US) &middot; Android 10 and later &middot; No subscription</p>
+</div>
+
+</div></div>
+</main>
+<footer><div class="wrap">
+<div>&copy; Affluenter LLC, Chicago, Illinois &middot; <a href="mailto:info@affluenter.com">info@affluenter.com</a><br>AFFLUENTER is a registered trademark of Affluenter LLC.</div>
+<nav><a href="/">Affluenter Vault</a><a href="/tools/">Free tools</a><a href="/guide/">How to use</a><a href="/howto/">How do I&hellip;?</a><a href="/support/">Support</a><a href="/security/">How it&rsquo;s protected</a><a href="/privacy/">Privacy policy</a><a href="/terms/">Terms of use</a><a href="/trayshift/">TrayShift</a><a href="/powerbanks/">AFFLUENTER&reg; power banks</a></nav>
+</div></footer>
+<script src="/assets/gen.js" defer></script>
+</body>
+</html>
