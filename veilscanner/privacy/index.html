@@ -15,7 +15,6 @@
 <meta property="og:url" content="https://affluenter.com/veilscanner/privacy/">
 <meta property="og:image" content="https://affluenter.com/veilscanner/img/icon-512.png">
 <meta name="twitter:card" content="summary">
-<link rel="preload" href="/assets/pagella-bold.otf" as="font" type="font/otf" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
 <style>
 /* VeilScanner palette (app Theme.kt): Night #0B0F14, Ice #9FD0FF, Fog #B8C4CF, navy #121B26 / #1C2735 */
@@ -25,7 +24,34 @@ body{color:#F3F6FA}
 .brand{gap:10px;color:#fff;font-weight:700;font-size:18px;text-decoration:none;letter-spacing:.2px}
 .brand img{height:30px;width:30px;border-radius:7px}
 .hero{background:radial-gradient(ellipse at 50% 0%,#18314a 0%,var(--ink) 62%)}
-.hero .mark{width:200px;border-radius:42px}
+h1,h2,h3{font-family:Roboto,system-ui,-apple-system,"Segoe UI",sans-serif}
+.hero.home{position:relative;overflow:hidden;text-align:left;padding:48px 0 44px;background:radial-gradient(ellipse at 20% 0%,#18314a 0%,var(--ink) 62%)}
+.hero.home:after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 45%,transparent 45%,rgba(0,0,0,.45) 100%)}
+.hero.home .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1fr;gap:30px;align-items:center}
+@media(min-width:820px){.hero.home .wrap{grid-template-columns:1.15fr .85fr}}
+.fog{position:absolute;inset:-20%;background:radial-gradient(40% 30% at 25% 30%,rgba(159,208,255,.11),transparent 70%),radial-gradient(35% 28% at 75% 62%,rgba(127,227,196,.06),transparent 70%);animation:drift 28s ease-in-out infinite alternate}
+@keyframes drift{from{transform:translate3d(-3%,-2%,0)}to{transform:translate3d(3%,2%,0)}}
+.homehead{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-bottom:22px}
+.markbox{position:relative;width:150px;height:150px;flex:none}
+.hero.home .mark{position:relative;z-index:1;width:150px;height:150px;border-radius:32px;margin:0}
+.ring{position:absolute;inset:0;border:1.5px solid rgba(159,208,255,.3);border-radius:50%;animation:ring 7s ease-out infinite}
+@keyframes ring{0%{transform:scale(.9);opacity:.5}100%{transform:scale(3.4);opacity:0}}
+@media(prefers-reduced-motion:reduce){.fog{animation:none}.ring{animation:none;transform:scale(1.8);opacity:.25}}
+.hero.home h1{font-size:clamp(30px,8vw,52px);margin:0}
+.hero.home .tag{margin:4px 0 0;color:#B8C4CF;font-size:18px}
+@media(max-width:480px){.hero.home .tag{font-size:16px}}
+.hero.home p.lead{margin:0 0 26px;max-width:560px}
+.hero.home .btns{justify-content:flex-start}
+.hero.home .note{margin-top:18px}
+.shot{display:block;width:100%;max-width:290px;height:auto;margin:0 auto;border-radius:26px;border:1px solid #24415E;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+.tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px}
+.tool{background:#151E2A;border:1px solid #1C2735;border-radius:14px;padding:16px 18px}
+.tool b{display:block;color:#fff;font-size:17px;font-weight:600;margin-bottom:2px}
+.tool span{color:#B8C4CF;font-size:15.5px;line-height:1.5}
+.shots{display:grid;grid-auto-flow:column;grid-auto-columns:min(62vw,230px);gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}
+.shots figure{margin:0;scroll-snap-align:start}
+.shots img{display:block;width:100%;height:auto;border-radius:18px;border:1px solid #24415E}
+.shots figcaption{color:#B8C4CF;font-size:14px;margin-top:8px;text-align:center}
 .sub{color:#B8C4CF}
 .btn.solid{background:#9FD0FF;border-color:#9FD0FF;color:#0B0F14;box-shadow:0 6px 24px rgba(159,208,255,.28)}
 .btn.solid:hover{background:#B8DCFF;box-shadow:0 10px 30px rgba(159,208,255,.38)}
