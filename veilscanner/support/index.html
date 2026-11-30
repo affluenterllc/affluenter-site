@@ -25,13 +25,13 @@ body{color:#F3F6FA}
 .brand img{height:40px;width:40px;border-radius:9px}
 .hero{background:radial-gradient(ellipse at 50% 0%,#18314a 0%,var(--ink) 62%)}
 h1,h2,h3{font-family:Roboto,system-ui,-apple-system,"Segoe UI",sans-serif}
-.hero.home{position:relative;overflow:hidden;text-align:left;padding:48px 0 44px;background:radial-gradient(ellipse at 20% 0%,#18314a 0%,var(--ink) 62%)}
+.hero.home{position:relative;overflow:hidden;text-align:left;padding:36px 0 34px;background:radial-gradient(ellipse at 20% 0%,#18314a 0%,var(--ink) 62%)}
 .hero.home:after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 45%,transparent 45%,rgba(0,0,0,.45) 100%)}
-.hero.home .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1fr;gap:30px;align-items:center}
+.hero.home .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1fr;gap:24px;align-items:center}
 @media(min-width:820px){.hero.home .wrap{grid-template-columns:1.15fr .85fr}}
 .fog{position:absolute;inset:-20%;background:radial-gradient(40% 30% at 25% 30%,rgba(159,208,255,.11),transparent 70%),radial-gradient(35% 28% at 75% 62%,rgba(127,227,196,.06),transparent 70%);animation:drift 28s ease-in-out infinite alternate}
 @keyframes drift{from{transform:translate3d(-3%,-2%,0)}to{transform:translate3d(3%,2%,0)}}
-.homehead{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-bottom:22px}
+.homehead{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-bottom:16px}
 .markbox{position:relative;width:260px;height:260px;flex:none}
 .hero.home .mark{position:relative;z-index:1;width:260px;height:260px;border-radius:55px;margin:0}
 .ring{position:absolute;inset:0;border:1.5px solid rgba(159,208,255,.3);border-radius:50%;animation:ring 7s ease-out infinite}
@@ -40,16 +40,24 @@ h1,h2,h3{font-family:Roboto,system-ui,-apple-system,"Segoe UI",sans-serif}
 .hero.home h1{font-size:clamp(30px,8vw,52px);margin:0}
 .hero.home .tag{margin:4px 0 0;color:#B8C4CF;font-size:18px}
 @media(max-width:480px){.hero.home .tag{font-size:16px}}
-.hero.home p.lead{margin:0 0 26px;max-width:560px}
+.hero.home p.lead{margin:0 0 22px;max-width:560px;line-height:1.55}
 .hero.home .btns{justify-content:flex-start}
-.hero.home .note{margin-top:18px}
+.hero.home .note{margin-top:14px}
+section{padding:clamp(34px,6vw,52px) 0}
+section h2{margin:0 0 8px}
+.sub{margin:0 0 22px}
+.points{gap:18px}
+.cta .btns{margin-top:18px}
 .shot{display:block;width:100%;max-width:290px;height:auto;margin:0 auto;border-radius:26px;border:1px solid #24415E;box-shadow:0 20px 60px rgba(0,0,0,.5)}
 .tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px}
-.tool{background:#151E2A;border:1px solid #1C2735;border-radius:14px;padding:16px 18px}
-.tool b{display:block;color:#fff;font-size:17px;font-weight:600;margin-bottom:2px}
-.tool span{color:#B8C4CF;font-size:15.5px;line-height:1.5}
+.vt{background:#151E2A;border:1px solid #1C2735;border-radius:14px;padding:16px 18px}
+.vt b{display:block;color:#fff;font-size:17px;font-weight:600;margin-bottom:2px}
+.vt span{color:#B8C4CF;font-size:15.5px;line-height:1.5}
 .shots{display:grid;grid-auto-flow:column;grid-auto-columns:min(62vw,230px);gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}
 .shots figure{margin:0;scroll-snap-align:start}
+/* the hero already shows Home on wide screens; on phones the hero hides it and the row below shows it */
+@media(max-width:819px){.hero.home .shot{display:none}}
+@media(min-width:820px){.shots figure.h{display:none}}
 .shots img{display:block;width:100%;height:auto;border-radius:18px;border:1px solid #24415E}
 .shots figcaption{color:#B8C4CF;font-size:14px;margin-top:8px;text-align:center}
 .sub{color:#B8C4CF}
