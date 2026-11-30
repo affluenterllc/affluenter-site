@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VeilScanner Guide — Affluenter</title>
+<meta name="description" content="A plain-words guide to every VeilScanner tool and mode: camera looks, VeilScan Mode, Change Scan, EMF Meter, EVP Recorder, Spirit Speaker and Case Files.">
+<link rel="canonical" href="https://affluenter.com/veilscanner/guide/">
+<meta name="theme-color" content="#0B0F14">
+<link rel="icon" type="image/png" sizes="192x192" href="/veilscanner/img/icon-192.png">
+<link rel="apple-touch-icon" href="/veilscanner/img/icon-192.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="VeilScanner Guide — Affluenter">
+<meta property="og:description" content="A plain-words guide to every VeilScanner tool and mode: camera looks, VeilScan Mode, Change Scan, EMF Meter, EVP Recorder, Spirit Speaker and Case Files.">
+<meta property="og:url" content="https://affluenter.com/veilscanner/guide/">
+<meta property="og:image" content="https://affluenter.com/veilscanner/img/icon-512.png">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="/assets/site.css">
+<style>
+/* VeilScanner palette (app Theme.kt): Night #0B0F14, Ice #9FD0FF, Fog #B8C4CF, navy #121B26 / #1C2735 */
+:root{--gold:#9FD0FF;--gold-d:#7FB6E8;--ink:#0B0F14;--ink2:#121B26;--line:#1C2735;--text:#F3F6FA;--muted:#B8C4CF}
+body{color:#F3F6FA}
+.top{background:rgba(11,15,20,.92)}
+.brand{gap:10px;color:#fff;font-weight:700;font-size:18px;text-decoration:none;letter-spacing:.2px}
+.brand img{height:30px;width:30px;border-radius:7px}
+.hero{background:radial-gradient(ellipse at 50% 0%,#18314a 0%,var(--ink) 62%)}
+h1,h2,h3{font-family:Roboto,system-ui,-apple-system,"Segoe UI",sans-serif}
+.hero.home{position:relative;overflow:hidden;text-align:left;padding:48px 0 44px;background:radial-gradient(ellipse at 20% 0%,#18314a 0%,var(--ink) 62%)}
+.hero.home:after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 45%,transparent 45%,rgba(0,0,0,.45) 100%)}
+.hero.home .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1fr;gap:30px;align-items:center}
+@media(min-width:820px){.hero.home .wrap{grid-template-columns:1.15fr .85fr}}
+.fog{position:absolute;inset:-20%;background:radial-gradient(40% 30% at 25% 30%,rgba(159,208,255,.11),transparent 70%),radial-gradient(35% 28% at 75% 62%,rgba(127,227,196,.06),transparent 70%);animation:drift 28s ease-in-out infinite alternate}
+@keyframes drift{from{transform:translate3d(-3%,-2%,0)}to{transform:translate3d(3%,2%,0)}}
+.homehead{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-bottom:22px}
+.markbox{position:relative;width:150px;height:150px;flex:none}
+.hero.home .mark{position:relative;z-index:1;width:150px;height:150px;border-radius:32px;margin:0}
+.ring{position:absolute;inset:0;border:1.5px solid rgba(159,208,255,.3);border-radius:50%;animation:ring 7s ease-out infinite}
+@keyframes ring{0%{transform:scale(.9);opacity:.5}100%{transform:scale(3.4);opacity:0}}
+@media(prefers-reduced-motion:reduce){.fog{animation:none}.ring{animation:none;transform:scale(1.8);opacity:.25}}
+.hero.home h1{font-size:clamp(30px,8vw,52px);margin:0}
+.hero.home .tag{margin:4px 0 0;color:#B8C4CF;font-size:18px}
+@media(max-width:480px){.hero.home .tag{font-size:16px}}
+.hero.home p.lead{margin:0 0 26px;max-width:560px}
+.hero.home .btns{justify-content:flex-start}
+.hero.home .note{margin-top:18px}
+.shot{display:block;width:100%;max-width:290px;height:auto;margin:0 auto;border-radius:26px;border:1px solid #24415E;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+.tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px}
+.tool{background:#151E2A;border:1px solid #1C2735;border-radius:14px;padding:16px 18px}
+.tool b{display:block;color:#fff;font-size:17px;font-weight:600;margin-bottom:2px}
+.tool span{color:#B8C4CF;font-size:15.5px;line-height:1.5}
+.shots{display:grid;grid-auto-flow:column;grid-auto-columns:min(62vw,230px);gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}
+.shots figure{margin:0;scroll-snap-align:start}
+.shots img{display:block;width:100%;height:auto;border-radius:18px;border:1px solid #24415E}
+.shots figcaption{color:#B8C4CF;font-size:14px;margin-top:8px;text-align:center}
+.sub{color:#B8C4CF}
+.btn.solid{background:#9FD0FF;border-color:#9FD0FF;color:#0B0F14;box-shadow:0 6px 24px rgba(159,208,255,.28)}
+.btn.solid:hover{background:#B8DCFF;box-shadow:0 10px 30px rgba(159,208,255,.38)}
+.btn.ghost{color:#F3F6FA;border-color:#24415E}
+.btn.ghost:hover{border-color:var(--gold);color:var(--gold)}
+.note{color:#B8C4CF}
+.pillar .ic{background:#151E2A;border:1px solid #24415E}
+.pillar p,.points span{color:#B8C4CF}
+.pillar li{color:#F3F6FA}
+.page h3{color:var(--gold)}
+.faq h3{font-size:19px;margin:28px 0 6px;color:#fff}
+.faq p{margin:0 0 8px;color:#F3F6FA}
+.fine{color:#B8C4CF}
+.page ol{padding-left:24px}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="/veilscanner/" aria-label="VeilScanner home"><img src="/veilscanner/img/icon-192.png" alt="" width="30" height="30">VeilScanner</a>
+<nav class="nav"><a href="/veilscanner/" class="opt">VeilScanner</a><a href="/veilscanner/support/">Support</a><a href="/veilscanner/guide/" aria-current="page">Guide</a><a href="/veilscanner/privacy/">Privacy</a><a href="/veilscanner/terms/" class="opt">Terms</a></nav>
+</div></header>
+<main>
+<div class="page"><div class="wrap narrow">
+<h1>VeilScanner Guide</h1>
+<p class="meta">VeilScanner Guide: every tool and mode in plain words. Applies to VeilScanner version 1.0 and later.</p>
+<h2>Start here</h2>
+<p>VeilScanner is a set of ghost-hunting tools for fun. Every tool uses your phone's real camera, microphone or magnetic sensor, and shows you what it really measured. None of them can detect ghosts or spirits. No app can.</p>
+<ol>
+<li>On Home, open <b>Case Files</b> and make a case for the place you're exploring, for example "Attic, night 1".</li>
+<li>Open any tool. The line "Saving to:" at the top shows which case your photos, scans and notes go into. Tap <b>Change</b> to pick another case.</li>
+<li>Rest the phone on something steady when you can, like a shelf, a tripod or a stack of books. A still phone gives the cleanest results in every tool.</li>
+<li>Before you read anything into a result, check the normal causes first: pets, bugs, dust, drafts, lights, reflections and the phone itself moving.</li>
+</ol>
+<h2>Camera: the basics</h2>
+<ul>
+<li>Pick a tab (<b>Looks</b>, <b>Trails</b>, <b>People</b> or <b>Tools</b>), then tap a mode to turn it on. Tap it again to go back to the plain camera.</li>
+<li><b>Tap</b> the round button for a photo. <b>Hold</b> it to record a video, and let go to stop.</li>
+<li><b>Flip</b> switches between the back and front cameras. <b>Light off / Light on</b> switches the flashlight (back camera only).</li>
+<li>The box at the top explains the mode that's on. <b>? Help</b> lists every mode.</li>
+</ul>
+<h2>Camera: Looks</h2>
+<ul>
+<li><b>Normal</b>: the plain camera.</li>
+<li><b>Heat Look</b>: shows brightness as heat-map colors (dark is purple, bright is yellow and white). It's a style, not a thermal camera. Phone cameras can't see heat.</li>
+<li><b>Night Vision</b>: green and brightened. In a dark room it boosts the camera and blends a few frames to cut grain, so hold still.</li>
+<li><b>Low Light</b>: uses your phone's own Night mode when it has one, otherwise VeilScanner brightens the picture itself. Hold still for a few seconds.</li>
+<li><b>Outline</b>: draws only the edges of things. Pair it with VeilScan Mode so only moving outlines glow.</li>
+<li><b>Negative</b>: light turns dark and colors flip. Faint shapes in dark corners can stand out.</li>
+</ul>
+<h2>Camera: Trails</h2>
+<ul>
+<li><b>Ghost Trail</b>: still things stay sharp and anything that moves turns see-through, like a ghost. A big pan starts the picture over.</li>
+<li><b>Light Trails</b>: moving lights draw glowing trails that fade after a few seconds. Best in a dark room. Try a flashlight or a phone screen.</li>
+</ul>
+<h2>Camera: People</h2>
+<p>These modes find real people and faces on your phone. Nothing is saved, recognized or sent anywhere, apart from the photos and videos you take yourself.</p>
+<ul>
+<li><b>Aura Portrait</b>: paints a colored glow around a person. The colors are art, not a measurement. Still is violet and blue, moving shifts to gold.</li>
+<li><b>Eye Shine</b>: makes eyes glow like an animal's in a flashlight.</li>
+<li><b>Possessed</b>: blacks out the eyes and drains the color from the room.</li>
+<li><b>Face Finder</b>: draws a box on anything shaped like a face. That's almost always a real person, a photo or a pattern. Your brain sees faces in patterns too.</li>
+</ul>
+<p>The first time you use a People mode, the phone may need a minute to download Google's face model. Tap <b>Flip</b> to try a mode on yourself.</p>
+<h2>Camera: Tools</h2>
+<ul>
+<li><b>IR Remote Check</b>: shows whether your camera can see infrared light. Point a TV remote at the camera and press a button. A red ring marks the blink. Try <b>Flip</b>, because the front camera often sees more.</li>
+</ul>
+<h2>VeilScan Mode</h2>
+<p>A switch in the Camera screen that works over any mode. When it's on, anything that moves in the room glows and everything still looks the same.</p>
+<ol>
+<li>Turn on a mode (Normal for a lit room, Night Vision in the dark), then switch on <b>VeilScan Mode</b>.</li>
+<li>Rest the phone somewhere steady and wait until "Moving now" settles near 0%.</li>
+<li>Anything that moves now glows. Take a photo or video to keep it.</li>
+</ol>
+<ul>
+<li>Your own hand shake is cancelled. If the whole view moves, it says "hold steady" and pauses.</li>
+<li>It shows motion only. A moth, dust in a light beam, a curtain or a pet will glow too.</li>
+<li>The glow color changes with the mode so it stands out: pink on Night Vision, cyan on Heat Look, red on Outline and light blue otherwise.</li>
+</ul>
+<p>How it works: each frame is split into small blocks and compared with the last one, after taking out brightness changes and your hand shake. A block glows only when many blocks around it changed too, or it keeps changing, so camera grain and single specks stay quiet.</p>
+<h2>Investigation</h2>
+<p>The camera with EMF, EVP and Spirit Speaker switches on top, all saving to the active case.</p>
+<ol>
+<li>Switch on the tools you want. The camera stays live: tap for a photo, hold for video.</li>
+<li>With EMF on, every photo and video note gets the EMF reading at that moment, and spikes are logged.</li>
+<li><b>Headphones rule:</b> with headphones (wired, USB or Bluetooth) EVP and Spirit Speaker can run together. Without headphones only one of them runs at a time, because the mic would record the Spirit Speaker's own sound. Turning one on turns the other off, and VeilScanner tells you why. If headphones disconnect while both run, Spirit Speaker turns off.</li>
+<li>Recordings made while Spirit Speaker played are marked "recorded with Spirit Speaker on".</li>
+</ol>
+<h2>Change Scan</h2>
+<p>Takes two pictures of the same view at different times and shows what changed in between.</p>
+<ol>
+<li>Point the phone at the area to watch and hold it still. Resting it on something works best. Tap <b>Shot A</b>.</li>
+<li>Wait as long as you like: a minute, an hour or all night. The screen counts the time.</li>
+<li>Line the live picture up with the faded copy of shot A, then tap <b>Shot B</b>.</li>
+<li>Changes get numbered boxes: <b>Something appeared</b>, <b>Something is gone</b>, <b>Moved or changed</b> or <b>Lighting changed</b>.</li>
+<li>Tap <b>Before</b> and <b>After</b> to flip between the two shots with the boxes on both. <b>Explain</b> shows the numbers behind each box.</li>
+<li><b>Save</b> puts a before-and-after picture in your case, plus both plain shots.</li>
+</ol>
+<ul>
+<li>If the phone moved too far between shots, it says so. Tap <b>Redo B</b>, line up with the faded picture and try again.</li>
+<li>Change Scan can't tell what caused a change. A person, a pet, a draft or a lamp can all move things.</li>
+</ul>
+<h2>EMF Meter</h2>
+<p>Reads your phone's real magnetic sensor in microtesla (µT). Earth's own field is about 25 to 65 µT, so a normal room reads somewhere in that range.</p>
+<ol>
+<li>Open it and set the phone down. After a few seconds of steady readings it learns the room's normal ("Normal here").</li>
+<li>The activity level, from <b>Calm</b> to <b>Off the scale</b>, only shows how far the reading is from that normal.</li>
+<li>With <b>Log spikes</b> on, any jump of more than 10 µT is saved to your case with its highest reading.</li>
+<li>Moved to a new spot? Hold still and tap <b>Set baseline here</b>.</li>
+</ol>
+<ul>
+<li>What really moves it: metal (keys, a table frame), magnets (phone cases, speakers), chargers, wiring in walls and turning the phone itself. Try a magnet to test it.</li>
+<li>If it asks, wave the phone in a figure 8 a few times to calibrate the sensor.</li>
+</ul>
+<h2>EVP Recorder</h2>
+<p>Records real sound from your microphone and draws it as a live sound graph (low sounds at the bottom, high at the top).</p>
+<ol>
+<li>Tip: turn on Airplane mode or Do Not Disturb first, so calls and buzzing don't end up in the recording.</li>
+<li>Tap <b>Start recording</b> and stay quiet for the first 5 seconds. That's the <b>room tone</b>: the room's own hiss and hum. Only sounds clearly louder than it are marked.</li>
+<li>Ask a question, then wait about 10 seconds. Tap <b>Stop and save</b> when you're done.</li>
+<li><b>Listen back:</b> tap or drag on the sound graph to pick a spot; playback starts where you let go. Play it normally, at half speed (<b>Slow ½</b>) or backwards (<b>Reverse</b>).</li>
+<li>Drag the ends of the band slider to hear only one part of the sound graph, for example just the low sounds.</li>
+<li>Each mark has <b>Zoom</b> (6 seconds around the mark, played from just before it) and a <b>likely</b> guess: a low thump, a steady hum, voice-like, a sharp click, a hiss or rustle, or unclear. The guess comes from the sound's length and pitch, for fun.</li>
+<li><b>Blind listen</b> plays a mark with the graph and the guess hidden and asks what you heard first. Your answer is saved as a note.</li>
+<li><b>Make a clean copy</b> removes the room tone and low rumble under 100 Hz with plain math (no AI). The original is always kept; switch between <b>Original</b> and <b>Cleaned</b>.</li>
+</ol>
+<ul>
+<li>VeilScanner asks your phone for its raw microphone (no noise suppression or automatic volume) at 48 kHz. Phones that don't offer it use their normal processed mic; the case note says which.</li>
+<li>One recording can be up to 10 minutes. Open any recording from its case with <b>Open</b>.</li>
+<li>Pipes, traffic, wind, pets and your own breathing are the usual causes.</li>
+</ul>
+<h2>Spirit Speaker</h2>
+<p>Plays fast-changing static and voice-like blips that the app makes itself. Phones can't tune a radio, and nothing in it is a voice from anywhere.</p>
+<ol>
+<li>Tap <b>Start sweep</b> and set the speed with the slider (faster or slower steps).</li>
+<li>Listen for words. Your brain finds speech in noise, which is half the fun.</li>
+<li>Write what you heard in the case notes and play it back for a friend without telling them.</li>
+</ol>
+<h2>Case Files</h2>
+<ul>
+<li>Each case is a folder for one place you explore. Photos, videos, Change Scans, EMF spikes, Spirit Speaker sessions and notes each go into their own subfolder.</li>
+<li>Copies also go to your phone's Pictures, Movies, Music and Documents folders, under VeilScanner. You can turn that off in About VeilScanner.</li>
+<li>Share a case as a text summary. Deleting a case removes it from VeilScanner, but the copies in your phone's folders stay.</li>
+<li><b>Make reel</b> turns a case into a vertical video: a title card, your best photos, Change Scans, an EMF card, an EVP card and your notes, with VeilScanner's own ambient sound. It saves into the case's Videos, ready to share.</li>
+<li>Free VeilScanner keeps 3 cases and makes reels up to 30 seconds with the VeilScanner watermark. Pro gives unlimited cases, no ads, reels up to 90 seconds and an optional watermark.</li>
+</ul>
+<h2>What no tool can do</h2>
+<ul>
+<li>Tell a ghost from a moth, a draft, a shadow or a pet.</li>
+<li>See in complete darkness, see heat or read a "spirit energy". Each tool shows only what the phone's sensor really picked up.</li>
+<li>Everything stays on your phone. VeilScanner doesn't upload your pictures, sound or readings.</li>
+</ul>
+</div></div>
+</main>
+<footer><div class="wrap">
+<div>&copy; Affluenter LLC, Chicago, Illinois &middot; <a href="mailto:info@affluenter.com">info@affluenter.com</a><br>AFFLUENTER is a registered trademark of Affluenter LLC.</div>
+<nav><a href="/veilscanner/">VeilScanner</a><a href="/veilscanner/support/">Support</a><a href="/veilscanner/guide/">Guide</a><a href="/veilscanner/privacy/">Privacy policy</a><a href="/veilscanner/terms/">Terms of use</a><a href="/">Affluenter Vault</a><a href="/trayshift/">TrayShift</a><a href="/hoa/">Affluenter HOA</a><a href="/powerbanks/">AFFLUENTER&reg; power banks</a></nav>
+</div></footer>
+</body>
+</html>
