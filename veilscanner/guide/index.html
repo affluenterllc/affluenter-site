@@ -97,6 +97,7 @@ h1,h2,h3{font-family:Roboto,system-ui,-apple-system,"Segoe UI",sans-serif}
 <ul>
 <li><b>Normal</b>: the plain camera.</li>
 <li><b>Heat Look</b>: shows brightness as heat-map colors (dark is purple, bright is yellow and white). It's a style, not a thermal camera. Phone cameras can't see heat.</li>
+<li><b>Arctic and Spectral (Pro look pack)</b>: two more palettes for the same idea. Arctic draws brightness in cold blues from navy to white; Spectral draws it as a rainbow from dark blue through green and yellow to red and white. Heat Look and every other look stay free.</li>
 <li><b>Night Vision</b>: green and brightened. In a dark room it boosts the camera and blends a few frames to cut grain, so hold still.</li>
 <li><b>Low Light</b>: uses your phone's own Night mode when it has one, otherwise VeilScanner brightens the picture itself. Hold still for a few seconds.</li>
 <li><b>Outline</b>: draws only the edges of things. Pair it with VeilScan Mode so only moving outlines glow.</li>
@@ -184,14 +185,20 @@ h1,h2,h3{font-family:Roboto,system-ui,-apple-system,"Segoe UI",sans-serif}
 </ol>
 <ul>
 <li>VeilScanner asks your phone for its raw microphone (no noise suppression or automatic volume) at 48 kHz. Phones that don't offer it use their normal processed mic; the case note says which.</li>
-<li>One recording can be up to 10 minutes. Open any recording from its case with <b>Open</b>.</li>
+<li>One recording can be up to 10 minutes (Pro: 20 minutes). Open any recording from its case with <b>Open</b>.</li>
 <li>Pipes, traffic, wind, pets and your own breathing are the usual causes.</li>
 </ul>
 <h2>Spirit Speaker</h2>
 <p>Plays a fast sweep of static. Some steps carry a short piece of recorded speech (cut from public-domain recordings, sometimes played backwards, with a thin radio sound and a little echo). Phones can't tune a radio, and nothing in it is a voice from anywhere: your brain finds words in noise, which is half the fun.</p>
+<p><b>Show words</b> has the phone read the app's own sound (speech-to-text that works offline) and write down the words it is confident about. They are the computer's guess, not a message from anyone, and the microphone isn't used. Swear words are never shown. A saved session keeps the words.</p>
 <ol>
 <li>Tap the big <b>Start</b> button and set the speed with the slider (Fast on the left, Slow on the right).</li>
 <li><b>Speech pieces</b> is on by default. Turn it off for static only.</li>
+</ol>
+<ul>
+<li><b>Voice (Pro sound banks):</b> Radio is the free sound. Deep (slowed down, lower), Whisper (breathy and hushed, with some of the recorded voice kept) and Hall (a long echo, like a big empty room) play the same recorded pieces three more ways.</li>
+</ul>
+<ol>
 <li><b>React to EMF</b> makes magnetic changes speed up the sweep and bring more speech (needs the phone's magnetic sensor).</li>
 <li>When you stop, the last minute of the sweep is saved to your case as a sound file. Open it from the case: it plays in the EVP review, so you can slow it, play it backwards, zoom and Blind listen.</li>
 <li>Write what you heard in the case notes and play it back for a friend without telling them.</li>
@@ -201,8 +208,15 @@ h1,h2,h3{font-family:Roboto,system-ui,-apple-system,"Segoe UI",sans-serif}
 <li>Each case is a folder for one place you explore. Photos, videos, Change Scans, EMF spikes, Spirit Speaker sessions and notes each go into their own subfolder.</li>
 <li>Copies also go to your phone's Pictures, Movies, Music and Documents folders, under VeilScanner. You can turn that off in About VeilScanner.</li>
 <li><b>Share as text</b> sends a summary of the case's newest 20 items (the case itself keeps everything). Deleting a case removes it from VeilScanner, but the copies in your phone's folders stay.</li>
-<li><b>Make reel</b> turns a case into a vertical video: a title card, your best photos, Change Scans, an EMF card, an EVP card and your notes, with VeilScanner's own ambient sound (switch <b>Music</b> off for a silent reel). It saves into the case's Videos, ready to share.</li>
-<li>Free VeilScanner keeps 3 cases and makes reels up to 30 seconds with the VeilScanner watermark. Pro gives unlimited cases, no ads, reels up to 90 seconds and an optional watermark.</li>
+<li><b>Make reel</b> turns a case into a vertical video: a title card, your best photos, Change Scans, an EMF card, an EVP card and your notes, with VeilScanner's own ambient sound (pick <b>Sound: None</b> for a silent reel). It saves into the case's Videos, ready to share.</li>
+<li><b>Reel extras (Pro):</b> 1080p instead of 720p (VeilScanner falls back to 720p if the phone can't make it), the <b>Eerie</b> sound next to Calm, your own title and caption on the title card, and <b>Choose and order photos</b> to pick which photos go in and in what order.</li>
+<li>Free VeilScanner keeps 3 cases and makes reels up to 30 seconds with the VeilScanner watermark. Pro gives unlimited cases, no ads, reels up to 90 seconds and an optional watermark, plus the Pro tools in this guide.</li>
+<li><b>Case details (Pro):</b> on a case, tap <b>Case details</b> to fill in the case question, the place, the visit, reported activity, conditions, equipment, findings, conclusion, your team (name, members, team picture), a location photo and your own fields. Everything is optional. <b>Start from a template</b> fills the blank fields for a kind of place (house, cemetery, hotel, outdoor site) or from your own saved template (<b>Save these details as a template</b>), which keeps the kind of place, question, equipment, team and your own field labels but not one visit's date, weather or findings.</li>
+<li><b>PDF report (Pro):</b> on a case, tap <b>PDF report</b>. You get a cover with your own title and line (set them in Case details under Report cover), the location photo or team picture and the team, only the details you filled in, the tools used and the timeline with small pictures. A copy stays in the case's Reports folder.</li>
+<li><b>Backup and restore (Pro):</b> in Case Files, tap <b>More</b>, then <b>Back up all cases</b>, and pick where the file goes: Google Drive, OneDrive, Dropbox (their app must be on your phone) or the phone itself. On a new phone, install VeilScanner, then <b>More &gt; Restore from backup</b>. Restoring never deletes anything: cases you already have get only the missing items.</li>
+<li><b>Automatic backup (Pro):</b> <b>More &gt; Automatic backup</b> asks for a folder once. VeilScanner then saves a backup there by itself, at most once a day after something changed, and keeps the last two.</li>
+<li><b>Clean all recordings (Pro):</b> on a case, <b>More &gt; Clean all recordings</b> makes a clean copy of every EVP recording that doesn't have one yet. The originals are kept.</li>
+<li><b>Team case files (Pro):</b> set your <b>Investigator name</b> on the Pro screen, and everything you add shows it. On a case, <b>More &gt; Share team case file</b> sends the whole case (items and media) to a teammate. They open their own case and tap <b>More &gt; Import a team case file</b>: your items join their timeline in time order, with your name on them. Nothing goes through an Affluenter server.</li>
 </ul>
 <h2>What no tool can do</h2>
 <ul>
