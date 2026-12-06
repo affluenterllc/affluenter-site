@@ -55,3 +55,17 @@ footer a:hover{color:var(--gold)}
 .doc li{margin:6px 0}
 .doc p,.doc li{color:var(--text)}
 footer nav{display:flex;flex-wrap:wrap;gap:8px 20px;margin-bottom:12px}
+.rq label{display:block;color:var(--muted);font-size:15px;margin:16px 0 6px}
+.rq input:not([type=checkbox]):not([type=radio]),.rq select,.rq textarea{width:100%;background:var(--ink2);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:11px 12px;font:inherit}
+.rq input:focus,.rq select:focus,.rq textarea:focus{outline:2px solid var(--gold);outline-offset:1px}
+.rq fieldset{border:0;padding:0;margin:16px 0 0}
+.rq legend{color:var(--muted);font-size:15px;padding:0;margin-bottom:4px}
+.rq label.c{display:flex;gap:10px;align-items:flex-start;color:var(--text);font-size:16px;margin:8px 0}
+.rq label.c input{margin-top:6px;accent-color:var(--gold);width:18px;height:18px;flex:none}
+.rq .two{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}
+@media(max-width:560px){.rq .two{grid-template-columns:1fr}}
+.rq .req{color:var(--gold)}
+.rq .btns{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 0}
+.rq button.btn{border:0;cursor:pointer;font-family:inherit}
+.rq button.btn.ghost{background:none;border:1px solid var(--gold-d);color:var(--gold);font-weight:600}
+.err{color:#ff9d94}

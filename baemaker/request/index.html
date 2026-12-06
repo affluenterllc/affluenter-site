@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Request a character — BaeMaker</title>
+<meta name="description" content="Describe the fictional AI character you want made. The form opens an email to Affluenter with your request.">
+<link rel="canonical" href="https://affluenter.com/baemaker/request/">
+<meta name="theme-color" content="#0E0E0E">
+<link rel="icon" type="image/png" sizes="32x32" href="/baemaker/img/icon-32.png">
+<link rel="apple-touch-icon" href="/baemaker/img/icon-180.png">
+<link rel="stylesheet" href="/baemaker/site.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="/baemaker/" aria-label="Affluenter BaeMaker home"><img src="/baemaker/img/logo-header.png" alt="Affluenter BaeMaker" width="822" height="208"></a>
+<nav class="nav"><a href="/baemaker/#service">Service</a><a href="/baemaker/#order">How to order</a><a href="/baemaker/ethics/">Ethics</a><a href="/baemaker/terms/">Terms</a><a href="/baemaker/privacy/">Privacy</a></nav>
+</div></header>
+<main class="doc"><div class="wrap narrow">
+<h1>Request a character</h1>
+<p class="date">Fill in what you know. You can leave optional boxes empty.</p>
+<p>When you click <b>Create my request email</b>, your own email app opens with your answers already written, addressed to info@affluenter.com. Nothing is sent until you press send there, and this page does not store or transmit what you type. We reply with a personal quote.</p>
+
+<form id="rq" class="rq" novalidate>
+<h2>About you</h2>
+<label for="f-name">Your name or business name</label>
+<input id="f-name" maxlength="80" autocomplete="name">
+<fieldset><legend>This is for</legend>
+<label class="c"><input type="radio" name="use" value="Personal use" checked><span>Personal use</span></label>
+<label class="c"><input type="radio" name="use" value="Commercial use"><span>Commercial use (social media, ads, brand content)</span></label>
+</fieldset>
+<label for="f-where">Where will it be used? (optional)</label>
+<input id="f-where" maxlength="120" placeholder="Example: Instagram page for a clothing brand">
+
+<h2>The character</h2>
+<p class="note">Fictional adults only, described in words. Please do not describe or name a real person. See the <a href="/baemaker/ethics/">ethics and rules</a>.</p>
+<div class="two">
+<div><label for="f-kind">Kind</label>
+<select id="f-kind"><option>Woman</option><option>Man</option><option>Person</option></select></div>
+<div><label for="f-age">Age range (adults only)</label>
+<select id="f-age"><option>20s</option><option>30s</option><option>40s</option><option>50s</option><option>60s or older</option></select></div>
+</div>
+<label for="f-look">Look: face, hair, skin, build, style <span class="req">(required)</span></label>
+<textarea id="f-look" rows="4" maxlength="500" required placeholder="Example: long wavy auburn hair, green eyes, light freckles, athletic build, natural makeup"></textarea>
+<label for="f-pers">Personality and mood</label>
+<textarea id="f-pers" rows="3" maxlength="300" placeholder="Example: warm, confident, playful sense of humor; calm and friendly voice"></textarea>
+<label for="f-cname">Character name, if you have one (optional)</label>
+<input id="f-cname" maxlength="40">
+
+<h2>What you want made</h2>
+<fieldset><legend>Tick all that apply</legend>
+<label class="c"><input type="checkbox" name="make" value="Pictures"><span>Pictures</span></label>
+<label class="c"><input type="checkbox" name="make" value="Short videos"><span>Short videos</span></label>
+<label class="c"><input type="checkbox" name="make" value="Talking clips"><span>Talking clips (you provide the script)</span></label>
+</fieldset>
+<div class="two">
+<div><label for="f-count">About how many? (optional)</label>
+<input id="f-count" maxlength="60" placeholder="Example: 20 pictures, 3 videos"></div>
+<div><label for="f-shape">Shape</label>
+<select id="f-shape"><option>Not sure</option><option>Portrait (tall)</option><option>Wide</option><option>9:16 for phones</option><option>A mix</option></select></div>
+</div>
+<label for="f-scenes">Scenes, outfits and places</label>
+<textarea id="f-scenes" rows="4" maxlength="600" placeholder="Example: white linen shirt at a cafe table by a window, morning light; evening dress on a city rooftop"></textarea>
+<label for="f-when">When do you need it? (optional)</label>
+<input id="f-when" maxlength="60">
+<label for="f-notes">Anything else (optional)</label>
+<textarea id="f-notes" rows="3" maxlength="400"></textarea>
+
+<h2>Please confirm</h2>
+<label class="c"><input type="checkbox" class="ok" required><span>I am 18 or older.</span></label>
+<label class="c"><input type="checkbox" class="ok" required><span>The character is fictional and is not based on a real person.</span></label>
+<label class="c"><input type="checkbox" class="ok" required><span>Anything I send (pictures, logos, scripts) is mine or licensed to me.</span></label>
+<label class="c"><input type="checkbox" class="ok" required><span>I have read the <a href="/baemaker/ethics/">ethics and rules</a> and the <a href="/baemaker/terms/">terms</a>.</span></label>
+
+<p id="rq-err" class="err" role="alert" hidden></p>
+<p class="btns"><button type="submit" class="btn">Create my request email</button>
+<button type="button" class="btn ghost" id="rq-copy">Copy my request instead</button></p>
+<p class="note" id="rq-done" hidden>If no email app opened, click "Copy my request instead" and paste it into an email to <a href="mailto:info@affluenter.com">info@affluenter.com</a>.</p>
+</form>
+</div></main>
+<script>
+(function(){
+var f=document.getElementById('rq'),err=document.getElementById('rq-err');
+function v(id){return document.getElementById(id).value.trim()}
+function build(){
+  var bad=[];
+  if(!v('f-look'))bad.push('Describe the look of the character.');
+  var makes=[].slice.call(f.querySelectorAll('input[name=make]:checked')).map(function(x){return x.value});
+  if(!makes.length)bad.push('Tick at least one thing you want made.');
+  if(f.querySelectorAll('.ok:not(:checked)').length)bad.push('Tick all four boxes under "Please confirm".');
+  if(bad.length){err.textContent=bad.join(' ');err.hidden=false;err.scrollIntoView({block:'center'});return null}
+  err.hidden=true;
+  var L=[['Name',v('f-name')],['For',f.querySelector('input[name=use]:checked').value],['Used where',v('f-where')],
+    ['Kind',v('f-kind')],['Age range',v('f-age')],['Look',v('f-look')],['Personality and mood',v('f-pers')],['Character name',v('f-cname')],
+    ['Wanted',makes.join(', ')],['How many',v('f-count')],['Shape',v('f-shape')],['Scenes, outfits, places',v('f-scenes')],
+    ['Needed by',v('f-when')],['Notes',v('f-notes')]];
+  var out='Custom AI character request\n\n';
+  L.forEach(function(p){if(p[1])out+=p[0]+': '+p[1]+'\n'});
+  out+='\nConfirmed: I am 18 or older; the character is fictional and not based on a real person; anything I send is mine or licensed to me; I have read the ethics and rules and the terms.\n';
+  return out;
+}
+f.addEventListener('submit',function(e){e.preventDefault();var b=build();if(!b)return;
+  location.href='mailto:info@affluenter.com?subject='+encodeURIComponent('Custom AI character request')+'&body='+encodeURIComponent(b);
+  document.getElementById('rq-done').hidden=false});
+document.getElementById('rq-copy').addEventListener('click',function(){var b=build();if(!b)return;var btn=this;
+  function done(){btn.textContent='Copied. Paste it into an email';document.getElementById('rq-done').hidden=false}
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(b).then(done,function(){err.textContent='Could not copy. Please use the email button.';err.hidden=false})}
+  else{var t=document.createElement('textarea');t.value=b;document.body.appendChild(t);t.select();document.execCommand('copy');t.remove();done()}});
+})();
+</script>
+<footer><div class="wrap">
+<nav><a href="/baemaker/">Home</a><a href="/baemaker/ethics/">Ethics and rules</a><a href="/baemaker/terms/">Terms</a><a href="/baemaker/privacy/">Privacy</a></nav>
+&copy; Affluenter® LLC, Chicago, Illinois &middot; <a href="mailto:info@affluenter.com">info@affluenter.com</a> &middot; <a href="https://affluenter.com/">affluenter.com</a><br>AFFLUENTER is a registered trademark of Affluenter® LLC. BaeMaker is made for fictional AI characters only.
+</div></footer>
+</body>
+</html>
