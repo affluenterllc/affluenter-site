@@ -40,6 +40,12 @@
 <div><label for="f-age">Age range (adults only)</label>
 <select id="f-age"><option>20s</option><option>30s</option><option>40s</option><option>50s</option><option>60s or older</option></select></div>
 </div>
+<div class="two">
+<div><label for="f-race">Race or ethnicity</label>
+<input id="f-race" maxlength="60" placeholder="Example: Black, East Asian, Latina, mixed"></div>
+<div><label for="f-height">Height</label>
+<input id="f-height" maxlength="40" placeholder="Example: 5 ft 7 in, or tall"></div>
+</div>
 <label for="f-look">Look: face, hair, skin, build, style <span class="req">(required)</span></label>
 <textarea id="f-look" rows="4" maxlength="500" required placeholder="Example: long wavy auburn hair, green eyes, light freckles, athletic build, natural makeup"></textarea>
 <label for="f-pers">Personality and mood</label>
@@ -91,7 +97,7 @@ function build(){
   if(bad.length){err.textContent=bad.join(' ');err.hidden=false;err.scrollIntoView({block:'center'});return null}
   err.hidden=true;
   var L=[['Name',v('f-name')],['For',f.querySelector('input[name=use]:checked').value],['Used where',v('f-where')],
-    ['Kind',v('f-kind')],['Age range',v('f-age')],['Look',v('f-look')],['Personality and mood',v('f-pers')],['Character name',v('f-cname')],
+    ['Kind',v('f-kind')],['Age range',v('f-age')],['Race or ethnicity',v('f-race')],['Height',v('f-height')],['Look',v('f-look')],['Personality and mood',v('f-pers')],['Character name',v('f-cname')],
     ['Wanted',makes.join(', ')],['How many',v('f-count')],['Shape',v('f-shape')],['Scenes, outfits, places',v('f-scenes')],
     ['Needed by',v('f-when')],['Notes',v('f-notes')]];
   var out='Custom AI character request\n\n';
