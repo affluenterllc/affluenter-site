@@ -20,3 +20,8 @@ against the Java code on 320 passwords). The breach checker page is the one plac
 service (api.pwnedpasswords.com, first 5 hash characters only): keep its on-page notice true. `assets/words.txt` is a copy of the app's `res/raw/words.txt` (EFF Large Wordlist, CC BY 3.0 US, credit it on any
 page that uses it). If the app's generator changes, update `gen.js` to match. Page facts (Free/Pro table, Emergency Access)
 come from the app and `affluenter-vault/STATUS.md`; recheck them when those change.
+
+The four `/baemaker/` pages (landing, ethics, terms, privacy) are edited directly here; this repo holds the master copy. They describe the
+custom AI character service made with the BaeMaker laptop app (`affluenter-baemaker`, private). Screenshots in `/baemaker/img/` are real app
+screens from an empty library. The ethics page marks rules the app enforces as "built in": recheck it, the license table and the service
+wording against `affluenter-baemaker/STATUS.md` when the app changes. The Affluenter home page does not link to `/baemaker/`.
