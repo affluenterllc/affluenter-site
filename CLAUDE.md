@@ -24,5 +24,8 @@ come from the app and `affluenter-vault/STATUS.md`; recheck them when those chan
 The five `/baemaker/` pages (landing, request form, ethics, terms, privacy) are edited directly here; this repo holds the master copy. They describe the
 custom AI character service made with the BaeMaker laptop app (`affluenter-baemaker`, private). Screenshots in `/baemaker/img/` are real app
 screens from an empty library. The ethics page marks rules the app enforces as "built in": recheck it, the license table and the service
-wording against `affluenter-baemaker/STATUS.md` when the app changes. The Affluenter home page does not link to `/baemaker/`. The request form only builds a `mailto:` email in the browser
+wording against `affluenter-baemaker/STATUS.md` when the app changes. The Affluenter home page does not link to `/baemaker/`. The landing page's "Meet Abby" sample (`img/abby-talk.mp4`, poster, `.vtt` captions; added Dec 7 2026)
+is a real BaeMaker talking clip of the fictional model @abby with a voice designed in the app (Qwen3-TTS VoiceDesign): any sample added here must be real
+app output of a fictional AI character, labeled AI-generated, with captions that match the spoken words. Her line mentions the "BaeMaker Catalogue" (owner's wording, kept;
+the site has no catalog section yet). The request form only builds a `mailto:` email in the browser
 (no backend, nothing stored or sent by the page): keep the privacy page true if that changes.
