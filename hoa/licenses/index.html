@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Open-source licenses — Affluenter HOA</title>
+<meta name="description" content="Fonts and software the Affluenter HOA app is built with.">
+<link rel="canonical" href="https://affluenter.com/hoa/licenses/">
+<meta name="theme-color" content="#0E0E0E">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Open-source licenses — Affluenter HOA">
+<meta property="og:description" content="Fonts and software the Affluenter HOA app is built with.">
+<meta property="og:url" content="https://affluenter.com/hoa/licenses/">
+<meta property="og:image" content="https://affluenter.com/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/assets/pagella-bold.otf" as="font" type="font/otf" crossorigin>
+<style>
+@font-face{font-family:"Pagella";src:url("/assets/pagella-bold.otf") format("opentype");font-weight:700;font-display:swap}
+:root{--gold:#D4BA71;--gold-d:#B8973F;--ink:#0E0E0E;--ink2:#171717;--line:#2a2a2a;--text:#ECE8DD;--muted:#A7A296;--paper:#F6F4EE}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--text);background:var(--ink)}
+a{color:var(--gold)}
+h1,h2,h3{font-family:"Pagella","TeX Gyre Pagella","Palatino Linotype",Palatino,Georgia,serif;font-weight:700;color:#fff;line-height:1.2}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+.narrow{max-width:760px}
+/* header */
+.top{position:sticky;top:0;z-index:5;background:rgba(14,14,14,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
+.brand{display:flex;align-items:center}
+.brand img{height:18px;width:auto;display:block}
+.nav{display:flex;gap:20px;font-size:15px}
+.nav a{color:var(--text);text-decoration:none;opacity:.85}
+.nav a:hover,.nav a[aria-current]{color:var(--gold);opacity:1}
+/* hero */
+.hero{padding:72px 0 64px;text-align:center;background:radial-gradient(ellipse at 50% 0%,#2a2414 0%,var(--ink) 62%)}
+.hero .mark{width:112px;height:auto;margin:0 auto 26px;display:block}
+.hero h1{font-size:clamp(36px,6vw,58px);margin:0 0 14px}
+.hero p.lead{font-size:clamp(18px,2.4vw,21px);color:var(--text);max-width:640px;margin:0 auto 30px}
+.btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-block;padding:13px 22px;border-radius:999px;font-weight:600;text-decoration:none;border:1px solid var(--gold)}
+.btn.solid{background:var(--gold);color:var(--ink)}
+.btn.ghost{color:var(--gold)}
+.note{font-size:14px;color:var(--muted);margin-top:14px}
+/* sections */
+section{padding:64px 0;border-top:1px solid var(--line)}
+section h2{font-size:clamp(28px,4vw,38px);margin:0 0 10px}
+.sub{color:var(--muted);margin:0 0 34px;max-width:680px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.card{background:var(--ink2);border:1px solid var(--line);border-radius:14px;padding:22px}
+.card h3{font-size:20px;margin:0 0 6px;color:var(--gold)}
+.card p{margin:0;color:var(--text);font-size:16px}
+.points{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
+.points b{display:block;color:#fff;font-size:18px;margin-bottom:4px}
+.points span{color:var(--muted);font-size:16px}
+table.plans{width:100%;border-collapse:collapse;font-size:16px}
+table.plans th,table.plans td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--line)}
+table.plans th{color:var(--gold);font-weight:600}
+table.plans td.c{text-align:center;width:90px}
+.yes{color:var(--gold);font-weight:700}
+.no{color:#666}
+/* text pages */
+.page{padding:48px 0 70px}
+.page h1{font-size:clamp(30px,5vw,42px);margin:0 0 6px}
+.page h2{font-size:24px;margin:38px 0 8px;padding-top:14px;border-top:1px solid var(--line)}
+.page h3{font-size:19px;margin:24px 0 6px;color:var(--gold)}
+.page .meta{color:var(--muted);margin:0 0 22px}
+.page ul{padding-left:22px}
+.page li{margin:6px 0}
+/* footer */
+footer{border-top:1px solid var(--line);padding:34px 0 46px;color:var(--muted);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:14px 28px;justify-content:space-between}
+footer nav{display:flex;flex-wrap:wrap;gap:8px 20px}
+footer a{color:var(--muted)}
+footer a:hover{color:var(--gold)}
+@media(max-width:640px){.nav{gap:14px;font-size:14px}.nav .opt{display:none}.brand img{height:14px}}
+@media(max-width:440px){.top .wrap{padding:0 16px;gap:12px}.nav{gap:12px}.brand img{height:12px}}
+@media(max-width:380px){.nav{gap:10px;font-size:13px}.brand img{height:11px}}
+</style>
+<style>
+/* v2: higher contrast, clearer CTA, more air, four pillars */
+body{color:#F3F0E8}
+.sub{color:#CFCAbe}
+.hero{padding:120px 0 104px}
+.hero .mark{margin-bottom:34px}
+.hero h1{margin-bottom:20px}
+.hero p.lead{color:#F3F0E8;line-height:1.7;margin-bottom:40px}
+.btn{padding:15px 28px;font-size:17px;transition:transform .15s,box-shadow .15s,background .15s}
+.btn.solid{background:#E6C97A;border-color:#E6C97A;color:#0E0E0E;box-shadow:0 6px 24px rgba(230,201,122,.28)}
+.btn.solid:hover{background:#F1D88F;transform:translateY(-1px);box-shadow:0 10px 30px rgba(230,201,122,.38)}
+.btn.ghost{color:#ECE8DD;border-color:#6b5a2e}
+.btn.ghost:hover{border-color:var(--gold);color:var(--gold)}
+.note{color:#B9B4A8;margin-top:20px}
+.pillars{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.pillar{background:var(--ink2);border:1px solid var(--line);border-radius:18px;padding:28px 26px}
+.pillar .ic{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:#231e12;margin-bottom:18px}
+.pillar .ic svg{width:24px;height:24px;stroke:var(--gold);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.pillar h3{font-size:21px;margin:0 0 10px;color:#fff}
+.pillar p{margin:0 0 14px;color:#DDD8CC;font-size:16px;line-height:1.7}
+.pillar ul{margin:0;padding:0;list-style:none}
+.pillar li{position:relative;padding-left:20px;margin:8px 0;color:#F3F0E8;font-size:15.5px;line-height:1.55}
+.pillar li:before{content:"";position:absolute;left:2px;top:.62em;width:7px;height:7px;border-radius:50%;background:var(--gold)}
+/* match the Vault pages: 2x2 pillars, larger icons */
+.pillars{grid-template-columns:1fr;gap:22px}
+@media(min-width:720px){.pillars{grid-template-columns:repeat(2,1fr)}}
+.pillar{padding:32px 30px}
+.pillar .ic{width:56px;height:56px;border-radius:14px;background:#2a2314;border:1px solid #3d3320}
+.pillar .ic svg{width:30px;height:30px}
+.pillar p,.pillar li,.sub{text-wrap:pretty}
+.points span{color:#D2CDC1;line-height:1.7}
+section{padding:84px 0}
+.cta{text-align:center}
+.cta .btns{margin-top:26px}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="/" aria-label="Affluenter home"><img src="/assets/wordmark-gold.png" alt="AFFLUENTER" width="900" height="96"></a>
+<nav class="nav"><a href="/hoa/">HOA</a><a href="/hoa/help/">Help</a><a href="/hoa/support/">Support</a><a href="/hoa/privacy/">Privacy</a><a href="/hoa/terms/" class="opt">Terms</a></nav>
+</div></header>
+<main>
+<div class="page"><div class="wrap narrow">
+<h1>Affluenter HOA — Open-source licenses</h1>
+<p>Affluenter HOA is built with the fonts and software below. Thank you to the people who make them.</p>
+<h2>Font</h2>
+<ul>
+<li>TeX Gyre Pagella (headings), by GUST e-foundry: GUST Font License, based on the LaTeX Project Public License. <a href="https://www.gust.org.pl/projects/e-foundry/licenses">https://www.gust.org.pl/projects/e-foundry/licenses</a></li>
+</ul>
+<h2>Software under the Apache License 2.0</h2>
+<ul>
+<li>AndroidX libraries (Core, AppCompat, Activity, Fragment, Lifecycle, ExifInterface and related), by the Android Open Source Project.</li>
+<li>Kotlin standard library and kotlinx.coroutines, by JetBrains. JetBrains Java Annotations.</li>
+<li>Firebase Components and Firebase Encoders, and Google DataTransport, by Google.</li>
+<li>Guava ListenableFuture, by Google. javax.inject.</li>
+<li>The Apache License 2.0: <a href="https://www.apache.org/licenses/LICENSE-2.0">https://www.apache.org/licenses/LICENSE-2.0</a></li>
+</ul>
+<h2>Google libraries under Google's own terms</h2>
+<ul>
+<li>ML Kit text recognition (reads a bill's vendor, amount and date on your phone): ML Kit Terms of Service. <a href="https://developers.google.com/ml-kit/terms">https://developers.google.com/ml-kit/terms</a></li>
+<li>Google Play services client libraries and the ODML image library: Android Software Development Kit License. <a href="https://developer.android.com/studio/terms">https://developer.android.com/studio/terms</a></li>
+</ul>
+<h2>Written for this app</h2>
+<ul>
+<li>The encryption code (Argon2id, written from RFC 9106) and everything else in the app is by Affluenter LLC and is covered by the Terms of use.</li>
+</ul>
+</div></div>
+</main>
+<footer><div class="wrap">
+<div>&copy; Affluenter LLC, Chicago, Illinois &middot; <a href="mailto:info@affluenter.com">info@affluenter.com</a><br>AFFLUENTER is a registered trademark of Affluenter LLC.</div>
+<nav><a href="/hoa/">Affluenter HOA</a><a href="/hoa/help/">HOA help</a><a href="/hoa/support/">HOA support</a><a href="/hoa/privacy/">HOA privacy policy</a><a href="/hoa/terms/">HOA terms of use</a><a href="/hoa/licenses/">HOA open-source licenses</a><a href="/">Affluenter Vault</a><a href="/powerbanks/">AFFLUENTER&reg; power banks</a></nav>
+</div></footer>
+</body>
+</html>

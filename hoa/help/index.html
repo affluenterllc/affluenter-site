@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Help — Affluenter HOA</title>
-<meta name="description" content="How to use the Affluenter HOA app.">
+<title>Help and how-to — Affluenter HOA</title>
+<meta name="description" content="How to use the Affluenter HOA app, step by step.">
 <link rel="canonical" href="https://affluenter.com/hoa/help/">
 <meta name="theme-color" content="#0E0E0E">
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Help — Affluenter HOA">
-<meta property="og:description" content="How to use the Affluenter HOA app.">
+<meta property="og:title" content="Help and how-to — Affluenter HOA">
+<meta property="og:description" content="How to use the Affluenter HOA app, step by step.">
 <meta property="og:url" content="https://affluenter.com/hoa/help/">
 <meta property="og:image" content="https://affluenter.com/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -119,11 +119,11 @@ section{padding:84px 0}
 <body>
 <header class="top"><div class="wrap">
 <a class="brand" href="/" aria-label="Affluenter home"><img src="/assets/wordmark-gold.png" alt="AFFLUENTER" width="900" height="96"></a>
-<nav class="nav"><a href="/hoa/">HOA</a><a href="/hoa/help/" aria-current="page">Help</a><a href="/hoa/privacy/">Privacy</a><a href="/hoa/terms/" class="opt">Terms</a></nav>
+<nav class="nav"><a href="/hoa/">HOA</a><a href="/hoa/help/" aria-current="page">Help</a><a href="/hoa/support/">Support</a><a href="/hoa/privacy/">Privacy</a><a href="/hoa/terms/" class="opt">Terms</a></nav>
 </div></header>
 <main>
 <div class="page"><div class="wrap narrow">
-<h1>Affluenter HOA — Help</h1>
+<h1>Affluenter HOA — Help and how-to</h1>
 <p>Quick answers for the board member keeping the books. Questions this page doesn't answer: Settings → About → Contact support.</p>
 <h2>Getting started</h2>
 <ul>
@@ -143,17 +143,19 @@ section{padding:84px 0}
 </ul>
 <h2>Recording payments</h2>
 <ul>
-<li>Home → Record a payment, or open a unit → Record a payment. Payments fill the oldest unpaid month first.</li>
+<li>Home → Record a payment, or open a unit → Record a payment. A payment is one line for the whole amount, listed in the month it was received, so each month's Paid column matches the bank; the balance still covers the oldest unpaid months first, and a month paid late shows 0.00 with the date it was covered. Fill in "For month" only to list a payment under another month.</li>
 <li>Water is kept separately from HOA assessments. Choose Water when the payment is for the water bill.</li>
-<li>Made a mistake? Open the unit, tap the line in its history and reverse it. Nothing is ever deleted, so the history stays complete.</li>
+<li>Typing an amount the unit already has on the same date? The app asks "Already recorded?" first, so the same payment isn't entered twice.</li>
+<li>Made a mistake? Open the unit, tap the line in its history and reverse it. Nothing is ever deleted, so the history stays complete. History opens with the newest 60 lines; "Show older entries" at the bottom lists the rest.</li>
 </ul>
 <h2>Importing from your bank</h2>
 <ul>
 <li>In your bank's online banking, download your checking activity as a CSV file, then Home → Import from bank and pick it. Chase, Navy Federal and Citi files are read as they are. For any other bank the app asks once which column holds the date, the description and the amount (and the running balance, if there is one), and remembers it for that bank.</li>
-<li>Lines the bank marks Pending are left out; import them after they clear. A deposit that doesn't name the sender (Navy Federal's "Transfer via Zelle") is matched by amount to the unit whose monthly charge or balance it equals; when several units match, you choose.</li>
+<li>Lines the bank marks Pending are left out (for Chase, a line that has no balance yet); import them after they clear. Each deposit is recorded whole, in the month the bank received it. A deposit that doesn't name the sender (Navy Federal's "Transfer via Zelle") is matched by amount to the unit whose monthly charge or balance it equals; when several units match, you choose.</li>
 <li>Deposits: the app suggests a unit for each one (a remembered sender, the unit number in the description, or the owner's name). Tap a deposit to change the unit, split it between assessments and water, or skip it.</li>
-<li>A deposit that's already in the books as a payment you typed in shows "already in" and isn't counted again. When the amount or the day is only close (a different amount, part of a bigger payment, one payment in two deposits) it shows "already in?" in red: tap it and choose "Already in" or "Count it as a new payment". Until you choose, it's left out and shows again at the next import.</li>
+<li>A deposit that's already in the books as a payment you typed in shows "already in" and isn't counted again. When the amount or the day is only close (a different amount, part of a bigger payment, one payment in two deposits) it shows "already in?" in red: tap it and answer "Yes, same money" (it isn't added again) or "No, a second payment". Until you choose, it's left out and shows again at the next import.</li>
 <li>Withdrawals become expenses. The app guesses the vendor and category (the same payee as last time, a saved contact, or words like INSURANCE or COMED). If you already scanned that bill, the withdrawal is matched to it instead of being counted twice. Tap a withdrawal to change it, or set it aside if it isn't an expense (a transfer to savings).</li>
+<li>Lines dated before your last import (with a few days of overlap) are left out, so a file that reaches far back can't add old deposits as new payments. "Show older lines" lists them; an older line counts only if you tap it and choose. If a file starts after your last import ended, the screen says so: download from the earlier date to be sure nothing is missing.</li>
 <li>Nothing is saved until you tap Save. Importing the same file again never records a line twice.</li>
 </ul>
 <h2>Expenses and bills</h2>
@@ -173,8 +175,10 @@ section{padding:84px 0}
 <h2>Statements and email</h2>
 <ul>
 <li>Open a unit → Email statement, or Home → Email statements to every unit to go through them one by one. Gmail opens with the PDF and message ready; you tap Send.</li>
+<li>Notes for one owner: Unit → Edit owner, email, address → Notes (shown on statements). They print on the statement's Notes page. Start a note with a small raised number and its month, like "¹ Nov 2026: paid part by check", and that number also appears next to that month in the statement's table.</li>
+<li>Every statement you email is kept: Unit → Statements sent lists them by date; tap one to open that day's PDF. The file is named with the unit and the date, like HOA-Statement-Unit-2S-12-08-2026.pdf.</li>
 <li>View statement PDF shows exactly what the owner gets. Your logo is at the top; the "Generated by Affluenter HOA" mark is at the bottom.</li>
-<li>Change the email wording in Settings → Association → Statement email.</li>
+<li>Change the email wording in Settings → Association → Statement email. If your mail app adds its own signature and emails come out signed twice, turn off "Closing and signature on emails" there.</li>
 <li>On the PDF: every other table row is lightly shaded; a month covered by credit is gray; a month paid late shows the date of the payment that covered it; a month still open says Unpaid; negative amounts are in parentheses, like (750.00).</li>
 <li>Settings → Statements → Show amounts owed in red: Off, Total owed only (the usual setting), or Total owed and past due. Only amounts above $0 turn red.</li>
 </ul>
@@ -273,7 +277,7 @@ section{padding:84px 0}
 </main>
 <footer><div class="wrap">
 <div>&copy; Affluenter LLC, Chicago, Illinois &middot; <a href="mailto:info@affluenter.com">info@affluenter.com</a><br>AFFLUENTER is a registered trademark of Affluenter LLC.</div>
-<nav><a href="/hoa/">Affluenter HOA</a><a href="/hoa/help/">HOA help</a><a href="/hoa/privacy/">HOA privacy policy</a><a href="/hoa/terms/">HOA terms of use</a><a href="/">Affluenter Vault</a><a href="/powerbanks/">AFFLUENTER&reg; power banks</a></nav>
+<nav><a href="/hoa/">Affluenter HOA</a><a href="/hoa/help/">HOA help</a><a href="/hoa/support/">HOA support</a><a href="/hoa/privacy/">HOA privacy policy</a><a href="/hoa/terms/">HOA terms of use</a><a href="/hoa/licenses/">HOA open-source licenses</a><a href="/">Affluenter Vault</a><a href="/powerbanks/">AFFLUENTER&reg; power banks</a></nav>
 </div></footer>
 </body>
 </html>
