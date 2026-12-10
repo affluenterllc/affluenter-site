@@ -124,7 +124,7 @@ section{padding:84px 0}
 <main>
 <div class="page"><div class="wrap narrow">
 <h1>Affluenter HOA — Privacy Policy</h1>
-<p class="meta">Effective November 13, 2026</p>
+<p class="meta">Effective December 10, 2026</p>
 <h2>Summary</h2>
 <p>Affluenter HOA keeps your association's books (units, owners, payments, balances, contacts and settings) encrypted on your phone, and Affluenter LLC never receives any of it. There is no account to create and no Affluenter server. The app does not even have permission to use the internet: anything that leaves the phone goes through another app you choose, such as Gmail, Google Drive, your phone app or your messages app.</p>
 <p>This policy applies to the Affluenter HOA app for Android, published by Affluenter LLC, Chicago, Illinois ("we", "us").</p>
@@ -139,6 +139,7 @@ section{padding:84px 0}
 <li>Fingerprint and PIN Unlock data: the data key, wrapped by a key held in the phone's secure hardware (Android Keystore), so it only works on that phone.</li>
 <li>Year-End Report and Treasurer Hand-off PDFs, and a document you open or send: a temporary copy in the app's private cache, so the viewer or email app can read it; document copies are removed when the app locks.</li>
 <li>Statement PDFs the app has made: kept in the app's statement archive. These are not encrypted, because they must be attachable to an email; they stay in the app's private storage, which other apps cannot read.</li>
+<li>Subscription status: the plan Google Play last reported for this phone (which plan, and when it was checked) is kept in the phone's settings, and a note that a plan is active (which plan, the date it was last confirmed, and a random code for the phone that confirmed it) is kept in the encrypted books so other board members' phones that sync them are covered. If you book a switch to a smaller plan, a note of that is kept in the phone's settings until it takes effect. The app checks Google's signature on each purchase on the phone. None of this holds a name, an email address, a Google account or payment details.</li>
 <li>Phone settings (appearance, reminder day, lock timing, the Drive sync file's location, and the grace day and late-fee on/off used by reminders while the app is locked): not encrypted; they contain no names, emails or balances. The Drive sync password's key is stored encrypted with the app's data key.</li>
 </ul>
 <p>Affluenter does not collect analytics, advertising IDs, location or usage data, and the app contains no ads or third-party trackers. The one exception is outside our control: Google's ML Kit text recognition (see Bill photos below) is part of Google Play services, and Google may receive technical diagnostics from it, such as device and app information, a per-installation identifier, performance metrics and error codes. This never includes your books, photos or the text read from them. It is handled by Google under its own privacy policy, and we do not receive it.</p>
@@ -153,6 +154,7 @@ section{padding:84px 0}
 <li>Backups: a plain CSV backup (readable by anyone who has the file) or an encrypted backup (.hoabak, locked with your App Password), saved to the backup folder you choose on your phone (the app keeps access only to that folder, and removes its own older backups there beyond the newest 10) or sent through the share sheet to the app you pick.</li>
 <li>Google Drive sync: an encrypted copy of the books (locked with the sync password you choose), written to one file in your own Google Drive that you pick, and read back from it. Another board member's phone that joins with the sync password reads and writes the same file.</li>
 <li>Android's own device backup: if Google backup is on for your phone, Android may include the app's data in your phone's backup to your Google account. The books are encrypted in that backup and open only with your App Password.</li>
+<li>Subscription (Google Play): plans are bought and renewed through Google Play, using the Google account on your phone. The app asks the Google Play Store app on your phone which plan is active and what the plans cost; Google Play does the rest, and the app itself still has no internet permission. Google processes the payment under its own privacy policy. The app never sees your card or payment details and never learns your Google account's name or email address. As the seller, Affluenter LLC receives Google Play's order records (order number, plan, price, date, and the buyer's general location for taxes), and never anything from your association's books.</li>
 </ul>
 <p>Encrypted files open only with the password chosen for them. Google Drive, Gmail and other apps handle what you send them under their own privacy policies.</p>
 <h2>Information the app reads from your phone</h2>
@@ -169,6 +171,7 @@ section{padding:84px 0}
 <li>Run at startup: keeps those reminders scheduled after the phone restarts.</li>
 <li>Fingerprint (biometric): Fingerprint Unlock, if you turn it on.</li>
 <li>Contacts: only for importing several phone contacts at once or filling owners' blank phone and email, asked the first time you use one of these.</li>
+<li>Google Play billing: lets the app ask the Google Play Store app about your subscription and open its purchase screen.</li>
 </ul>
 <p>The app does not ask for internet, location, camera, microphone or storage permissions.</p>
 <h2>Your choices and rights</h2>
