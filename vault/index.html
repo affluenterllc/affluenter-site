@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Affluenter® Vault — Password manager for Android</title>
+<meta name="description" content="A password manager for Android that keeps your passwords, passkeys and files encrypted on your phone. No account, no server.">
+<link rel="canonical" href="https://affluenter.com/vault/">
+<meta name="theme-color" content="#0E0E0E">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Affluenter® Vault — Password manager for Android">
+<meta property="og:description" content="A password manager for Android that keeps your passwords, passkeys and files encrypted on your phone. No account, no server.">
+<meta property="og:url" content="https://affluenter.com/vault/">
+<meta property="og:image" content="https://affluenter.com/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/assets/pagella-bold.otf" as="font" type="font/otf" crossorigin>
+<style>
+@font-face{font-family:"Pagella";src:url("/assets/pagella-bold.otf") format("opentype");font-weight:700;font-display:swap}
+:root{--gold:#D4BA71;--gold-d:#B8973F;--ink:#0E0E0E;--ink2:#171717;--line:#2a2a2a;--text:#ECE8DD;--muted:#A7A296;--paper:#F6F4EE}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--text);background:var(--ink)}
+a{color:var(--gold)}
+h1,h2,h3{font-family:"Pagella","TeX Gyre Pagella","Palatino Linotype",Palatino,Georgia,serif;font-weight:700;color:#fff;line-height:1.2}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+.narrow{max-width:760px}
+/* header */
+.top{position:sticky;top:0;z-index:5;background:rgba(14,14,14,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
+.brand{display:flex;align-items:center}
+.brand img{height:18px;width:auto;display:block}
+.nav{display:flex;gap:20px;font-size:15px}
+.nav a{color:var(--text);text-decoration:none;opacity:.85}
+.nav a:hover,.nav a[aria-current]{color:var(--gold);opacity:1}
+/* hero */
+.hero{padding:72px 0 64px;text-align:center;background:radial-gradient(ellipse at 50% 0%,#2a2414 0%,var(--ink) 62%)}
+.hero .mark{width:168px;height:auto;margin:0 auto 26px;display:block}
+.hero h1{font-size:clamp(36px,6vw,58px);margin:0 0 14px}
+.hero p.lead{font-size:clamp(18px,2.4vw,21px);color:var(--text);max-width:640px;margin:0 auto 30px}
+.btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-block;padding:13px 22px;border-radius:999px;font-weight:600;text-decoration:none;border:1px solid var(--gold)}
+.btn.solid{background:var(--gold);color:var(--ink)}
+.btn.ghost{color:var(--gold)}
+.note{font-size:14px;color:var(--muted);margin-top:14px}
+/* sections */
+section{padding:64px 0;border-top:1px solid var(--line)}
+section h2{font-size:clamp(28px,4vw,38px);margin:0 0 10px}
+.sub{color:var(--muted);margin:0 0 34px;max-width:680px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.card{background:var(--ink2);border:1px solid var(--line);border-radius:14px;padding:22px}
+.card h3{font-size:20px;margin:0 0 6px;color:var(--gold)}
+.card p{margin:0;color:var(--text);font-size:16px}
+.points{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
+.points b{display:block;color:#fff;font-size:18px;margin-bottom:4px}
+.points span{color:var(--muted);font-size:16px}
+table.plans{width:100%;border-collapse:collapse;font-size:16px}
+table.plans th,table.plans td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--line)}
+table.plans th{color:var(--gold);font-weight:600}
+table.plans td.c{text-align:center;width:90px}
+.yes{color:var(--gold);font-weight:700}
+.no{color:#666}
+/* text pages */
+.page{padding:48px 0 70px}
+.page h1{font-size:clamp(30px,5vw,42px);margin:0 0 6px}
+.page h2{font-size:24px;margin:38px 0 8px;padding-top:14px;border-top:1px solid var(--line)}
+.page h3{font-size:19px;margin:24px 0 6px;color:var(--gold)}
+.page .meta{color:var(--muted);margin:0 0 22px}
+.page ul{padding-left:22px}
+.page li{margin:6px 0}
+/* footer */
+footer{border-top:1px solid var(--line);padding:34px 0 46px;color:var(--muted);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:14px 28px;justify-content:space-between}
+footer nav{display:flex;flex-wrap:wrap;gap:8px 20px}
+footer a{color:var(--muted)}
+footer a:hover{color:var(--gold)}
+@media(max-width:640px){.nav{gap:14px;font-size:14px}.nav .opt{display:none}.brand img{height:14px}}
+@media(max-width:440px){.top .wrap{padding:0 16px;gap:12px}.nav{gap:12px}.brand img{height:12px}}
+@media(max-width:380px){.nav{gap:10px;font-size:13px}.brand img{height:11px}}
+</style>
+<style>
+/* v2 (same as the HOA pages): higher contrast, clearer CTA, more air, four pillars */
+body{color:#F3F0E8}
+.sub{color:#CFCAbe}
+.hero{padding:120px 0 64px}
+.hero .mark{margin-bottom:34px}
+.hero h1{margin-bottom:20px}
+.hero p.lead{color:#F3F0E8;line-height:1.7;margin-bottom:40px}
+.btn{padding:15px 28px;font-size:17px;transition:transform .15s,box-shadow .15s,background .15s}
+.btn.solid{background:#E6C97A;border-color:#E6C97A;color:#0E0E0E;box-shadow:0 6px 24px rgba(230,201,122,.28)}
+.btn.solid:hover{background:#F1D88F;transform:translateY(-1px);box-shadow:0 10px 30px rgba(230,201,122,.38)}
+.btn.ghost{color:#ECE8DD;border-color:#6b5a2e}
+.btn.ghost:hover{border-color:var(--gold);color:var(--gold)}
+.note{color:#D8D3C6;margin-top:20px}
+.pillars{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.pillar{background:var(--ink2);border:1px solid var(--line);border-radius:18px;padding:28px 26px}
+.pillar .ic{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:#231e12;margin-bottom:18px}
+.pillar .ic svg{width:24px;height:24px;stroke:var(--gold);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.pillar h3{font-size:21px;margin:0 0 10px;color:#fff}
+.pillar p{margin:0 0 14px;color:#DDD8CC;font-size:16px;line-height:1.7}
+.pillar ul{margin:0;padding:0;list-style:none}
+.pillar li{position:relative;padding-left:20px;margin:8px 0;color:#F3F0E8;font-size:15.5px;line-height:1.55}
+.pillar li:before{content:"";position:absolute;left:2px;top:.62em;width:7px;height:7px;border-radius:50%;background:var(--gold)}
+.points span{color:#D2CDC1;line-height:1.7}
+section{padding:84px 0}
+.cta{text-align:center}
+.cta .btns{margin-top:26px}
+</style>
+<style>
+/* Vault home: pillars 2x2 on wide screens, larger icons */
+.pillars{grid-template-columns:1fr;gap:22px}
+@media(min-width:720px){.pillars{grid-template-columns:repeat(2,1fr)}}
+.pillar{padding:32px 30px}
+.pillar .ic{width:56px;height:56px;border-radius:14px;background:#2a2314;border:1px solid #3d3320}
+.pillar .ic svg{width:30px;height:30px}
+.pillar p,.pillar li,.sub{text-wrap:pretty}
+</style>
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Y08V206N0R"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-Y08V206N0R');</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="/" aria-label="Affluenter home"><img src="/assets/wordmark-gold.png" alt="AFFLUENTER" width="900" height="96"></a>
+<nav class="nav"><a href="/vault/" aria-current="page">Vault</a><a href="/guide/">Guide</a><a href="/support/">Support</a><a href="/privacy/">Privacy</a><a href="/terms/" class="opt">Terms</a></nav>
+</div></header>
+<main>
+<div class="hero"><div class="wrap">
+<img class="mark" src="/assets/shield-gold.png" alt="" width="204" height="243">
+<h1>Affluenter® Vault</h1>
+<p class="lead">A password manager for Android that keeps everything encrypted on your phone. No account, no Affluenter® server, and nothing we can see.</p>
+<div class="btns">
+<a class="btn solid" href="https://play.google.com/store/apps/details?id=com.affluenter.vault">Get it on Google Play</a>
+<a class="btn ghost" href="#features">See what it does</a>
+<a class="btn ghost" href="#pro">Free vs Pro</a>
+</div>
+<p class="note">On Google Play &middot; Android 10 and later &middot; No subscription</p>
+</div></div>
+
+<section id="features"><div class="wrap">
+<h2>Everything in one locked place</h2>
+<p class="sub">Logins, cards, notes, passkeys, 2FA codes and private files, filled in where you need them.</p>
+<div class="pillars">
+<div class="pillar"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="M10.8 12.2L20 3M16 7l3 3M18.5 4.5l2 2"/></svg></div>
+<h3>Signs you in</h3>
+<p>Logins, passkeys and 2FA codes, filled in where you sign in.</p>
+<ul><li>Autofill in apps, browsers and Android's sign-in sheet</li><li>Passkeys on Android 14 and later</li><li>2FA codes fill straight into the code box</li><li>Quick save from Android's prompt, with Undo</li></ul>
+</div>
+<div class="pillar"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6z"/><path d="M8.8 12l2.2 2.2 4.2-4.4"/></svg></div>
+<h3>Fixes passwords</h3>
+<p>Security finds what needs work, then walks you through it.</p>
+<ul><li>A strong password on any sign-up form, saved before it fills</li><li>Weak, reused and breached passwords found</li><li>Step-by-step changes on each site's change-password page</li><li>Duplicate logins merged</li></ul>
+</div>
+<div class="pillar"><div class="ic"><svg viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/><path d="M12 14v2.5"/></svg></div>
+<h3>Locks away more</h3>
+<p>Cards, notes and private files, encrypted with your vault key.</p>
+<ul><li>Fingerprint or PIN unlock in a second</li><li>Secure Files for scans, photos and documents</li><li>Travel Mode moves chosen items off the phone (Pro)</li><li>Emergency Access: a printable Emergency Kit and a backup for a trusted person (Pro)</li></ul>
+</div>
+<div class="pillar"><div class="ic"><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 0 1-14.3 4.9M4 12a8 8 0 0 1 14.3-4.9"/><path d="M18.5 3v4.2h-4.2M5.5 21v-4.2h4.2"/></svg></div>
+<h3>Easy to move</h3>
+<p>Bring your passwords in, and never lose them.</p>
+<ul><li>Import from Google, Samsung Pass, Bitwarden, 1Password and more</li><li>Encrypted backups, daily copies and Undo on restore</li><li>Sync between phones through your own Google Drive (Pro)</li></ul>
+</div>
+</div>
+</div></section>
+
+<section id="security"><div class="wrap">
+<h2>Private by design</h2>
+<p class="sub">Your vault is encrypted on your phone. Affluenter® never receives it, so there is nothing for us to lose, sell or hand over.</p>
+<div class="points">
+<div><b>AES-256-GCM and Argon2id</b><span>Every item and file is encrypted with AES-256-GCM, using a key derived from your master password with Argon2id, a slow, memory-hard method built to resist guessing.</span></div>
+<div><b>No account, no server</b><span>Nothing to sign up for. Your master password never leaves your phone, and we can't reset it.</span></div>
+<div><b>No ads, no app analytics</b><span>The app has no analytics, advertising IDs, location or contacts. Optional online checks send only what the <a href="/privacy/">privacy policy</a> lists.</span></div>
+<div><b>Breach checks done right</b><span>Only the first 5 characters of a password's SHA-1 hash are sent to Have I Been Pwned, never the password.</span></div>
+</div>
+<p class="note"><a href="/security/">How your vault is protected, and what we can&rsquo;t promise &rarr;</a></p>
+</div></section>
+
+<section id="pro"><div class="wrap narrow">
+<h2>Free, with an optional Pro unlock</h2>
+<p class="sub">Core security is always free. Pro is a one-time purchase through Google Play, with no subscription.</p>
+<table class="plans">
+<thead><tr><th>Feature</th><th class="c">Free</th><th class="c">Pro</th></tr></thead>
+<tbody>
+<tr><td>Login autofill, Quick save and passkeys</td><td class="c yes">&#10003;</td><td class="c yes">&#10003;</td></tr>
+<tr><td>Create a strong password, guided password changes</td><td class="c yes">&#10003;</td><td class="c yes">&#10003;</td></tr>
+<tr><td>2FA codes: autofill, import, export, widget</td><td class="c yes">&#10003;</td><td class="c yes">&#10003;</td></tr>
+<tr><td>Fingerprint and PIN unlock</td><td class="c yes">&#10003;</td><td class="c yes">&#10003;</td></tr>
+<tr><td>Security tune-up, breach alerts, duplicate merging</td><td class="c yes">&#10003;</td><td class="c yes">&#10003;</td></tr>
+<tr><td>Encrypted backups, daily copies, Undo</td><td class="c yes">&#10003;</td><td class="c yes">&#10003;</td></tr>
+<tr><td>Secure Files</td><td class="c">5</td><td class="c yes">Unlimited</td></tr>
+<tr><td>Scanning cards and IDs</td><td class="c">5 scans</td><td class="c yes">Unlimited</td></tr>
+<tr><td>Card and address autofill</td><td class="c no">&mdash;</td><td class="c yes">&#10003;</td></tr>
+<tr><td>Google Drive sync between phones</td><td class="c no">&mdash;</td><td class="c yes">&#10003;</td></tr>
+<tr><td>Secure sharing and email masking</td><td class="c no">&mdash;</td><td class="c yes">&#10003;</td></tr>
+<tr><td>Travel Mode and Emergency Access (Emergency Kit and backup)</td><td class="c no">&mdash;</td><td class="c yes">&#10003;</td></tr>
+</tbody>
+</table>
+<p class="sub">Why one purchase? With no servers and no ads, a single payment is what funds Android updates and security fixes.</p>
+</div></section>
+
+<section id="contact" class="cta"><div class="wrap narrow">
+<h2>Questions?</h2>
+<p class="sub" style="margin:0 auto">See how it works step by step, or email us.</p>
+<div class="btns"><a class="btn solid" href="/guide/">Read the guide</a><a class="btn ghost" href="mailto:info@affluenter.com">info@affluenter.com</a></div>
+</div></section>
+
+</main>
+<footer><div class="wrap">
+<div>&copy; Affluenter® LLC, Chicago, Illinois &middot; <a href="mailto:info@affluenter.com">info@affluenter.com</a><br>AFFLUENTER® is a registered trademark of Affluenter® LLC.</div>
+<nav><a href="/vault/">Affluenter® Vault</a><a href="/tools/">Free tools</a><a href="/guide/">How to use</a><a href="/howto/">How do I…?</a><a href="/support/">Support</a><a href="/security/">How it&rsquo;s protected</a><a href="/privacy/">Privacy policy</a><a href="/terms/">Terms of use</a><a href="/licenses/">Open-source licenses</a><a href="/trayshift/">TrayShift</a><a href="/veilscanner/">VeilScanner</a><a href="/hoa/">Affluenter® HOA</a><a href="/powerbanks/">AFFLUENTER&reg; power banks</a></nav>
+</div></footer>
+</body>
+</html>

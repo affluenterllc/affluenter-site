@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Affluenter® Vault — Password manager for Android</title>
-<meta name="description" content="A password manager for Android that keeps your passwords, passkeys and files encrypted on your phone. No account, no server.">
+<title>Affluenter® — Android apps made in Chicago</title>
+<meta name="description" content="Affluenter makes Android apps: Affluenter Vault password manager, Affluenter HOA for small HOA boards, the TrayShift puzzle game and VeilScanner.">
 <link rel="canonical" href="https://affluenter.com/">
 <meta name="theme-color" content="#0E0E0E">
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Affluenter® Vault — Password manager for Android">
-<meta property="og:description" content="A password manager for Android that keeps your passwords, passkeys and files encrypted on your phone. No account, no server.">
+<meta property="og:title" content="Affluenter® — Android apps made in Chicago">
+<meta property="og:description" content="Affluenter makes Android apps: Affluenter Vault password manager, Affluenter HOA for small HOA boards, the TrayShift puzzle game and VeilScanner.">
 <meta property="og:url" content="https://affluenter.com/">
 <meta property="og:image" content="https://affluenter.com/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -117,6 +117,19 @@ section{padding:84px 0}
 .pillar .ic svg{width:30px;height:30px}
 .pillar p,.pillar li,.sub{text-wrap:pretty}
 </style>
+<style>
+/* company home */
+.hero{padding:96px 0 56px}
+.apps{display:grid;grid-template-columns:1fr;gap:22px}
+@media(min-width:720px){.apps{grid-template-columns:repeat(2,1fr)}}
+.app{background:var(--ink2);border:1px solid var(--line);border-radius:18px;padding:30px;display:flex;flex-direction:column}
+.app img{width:64px;height:64px;border-radius:14px;margin-bottom:16px;object-fit:contain}
+.app h3{font-size:23px;margin:0 0 8px;color:#fff}
+.app p{margin:0 0 18px;color:#DDD8CC;font-size:16px;line-height:1.7;flex:1}
+.app .btns{justify-content:flex-start}
+.app .btn{padding:11px 20px;font-size:15px}
+.app .meta{font-size:14px;color:#B9B4A8;margin:12px 0 0}
+</style>
 <!-- Google Analytics 4 -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-Y08V206N0R"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-Y08V206N0R');</script>
@@ -124,93 +137,57 @@ section{padding:84px 0}
 <body>
 <header class="top"><div class="wrap">
 <a class="brand" href="/" aria-label="Affluenter home"><img src="/assets/wordmark-gold.png" alt="AFFLUENTER" width="900" height="96"></a>
-<nav class="nav"><a href="/" aria-current="page">Vault</a><a href="/guide/">Guide</a><a href="/support/">Support</a><a href="/privacy/">Privacy</a><a href="/terms/" class="opt">Terms</a></nav>
+<nav class="nav"><a href="/vault/">Vault</a><a href="/hoa/">HOA</a><a href="/trayshift/">TrayShift</a><a href="/veilscanner/">VeilScanner</a><a href="/support/" class="opt">Support</a></nav>
 </div></header>
 <main>
 <div class="hero"><div class="wrap">
-<img class="mark" src="/assets/shield-gold.png" alt="" width="204" height="243">
-<h1>Affluenter® Vault</h1>
-<p class="lead">A password manager for Android that keeps everything encrypted on your phone. No account, no Affluenter® server, and nothing we can see.</p>
-<div class="btns">
-<a class="btn solid" href="https://play.google.com/store/apps/details?id=com.affluenter.vault">Get it on Google Play</a>
-<a class="btn ghost" href="#features">See what it does</a>
-<a class="btn ghost" href="#pro">Free vs Pro</a>
-</div>
-<p class="note">On Google Play &middot; Android 10 and later &middot; No subscription</p>
+<h1>Affluenter®</h1>
+<p class="lead">Android apps made in Chicago: private by design, with your data kept on your phone.</p>
 </div></div>
 
-<section id="features"><div class="wrap">
-<h2>Everything in one locked place</h2>
-<p class="sub">Logins, cards, notes, passkeys, 2FA codes and private files, filled in where you need them.</p>
-<div class="pillars">
-<div class="pillar"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="M10.8 12.2L20 3M16 7l3 3M18.5 4.5l2 2"/></svg></div>
-<h3>Signs you in</h3>
-<p>Logins, passkeys and 2FA codes, filled in where you sign in.</p>
-<ul><li>Autofill in apps, browsers and Android's sign-in sheet</li><li>Passkeys on Android 14 and later</li><li>2FA codes fill straight into the code box</li><li>Quick save from Android's prompt, with Undo</li></ul>
-</div>
-<div class="pillar"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6z"/><path d="M8.8 12l2.2 2.2 4.2-4.4"/></svg></div>
-<h3>Fixes passwords</h3>
-<p>Security finds what needs work, then walks you through it.</p>
-<ul><li>A strong password on any sign-up form, saved before it fills</li><li>Weak, reused and breached passwords found</li><li>Step-by-step changes on each site's change-password page</li><li>Duplicate logins merged</li></ul>
-</div>
-<div class="pillar"><div class="ic"><svg viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/><path d="M12 14v2.5"/></svg></div>
-<h3>Locks away more</h3>
-<p>Cards, notes and private files, encrypted with your vault key.</p>
-<ul><li>Fingerprint or PIN unlock in a second</li><li>Secure Files for scans, photos and documents</li><li>Travel Mode moves chosen items off the phone (Pro)</li><li>Emergency Access: a printable Emergency Kit and a backup for a trusted person (Pro)</li></ul>
-</div>
-<div class="pillar"><div class="ic"><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 0 1-14.3 4.9M4 12a8 8 0 0 1 14.3-4.9"/><path d="M18.5 3v4.2h-4.2M5.5 21v-4.2h4.2"/></svg></div>
-<h3>Easy to move</h3>
-<p>Bring your passwords in, and never lose them.</p>
-<ul><li>Import from Google, Samsung Pass, Bitwarden, 1Password and more</li><li>Encrypted backups, daily copies and Undo on restore</li><li>Sync between phones through your own Google Drive (Pro)</li></ul>
-</div>
+<section id="apps"><div class="wrap">
+<h2>Our apps</h2>
+<p class="sub">Four apps on Google Play, each with its own page.</p>
+<div class="apps">
+<div class="app"><img src="/assets/shield-gold.png" alt="" width="64" height="64">
+<h3>Affluenter® Vault</h3>
+<p>A password manager for Android that keeps everything encrypted on your phone. No account and no Affluenter® server.</p>
+<div class="btns"><a class="btn solid" href="https://play.google.com/store/apps/details?id=com.affluenter.vault">Get it on Google Play</a><a class="btn ghost" href="/vault/">Learn more</a></div>
+<p class="meta">Free, with a one-time Pro upgrade &middot; Android 10 and later</p></div>
+<div class="app"><img src="/assets/hoa-logo-gold.png" alt="" width="64" height="64">
+<h3>Affluenter HOA</h3>
+<p>Books for small, self-managed HOA and condo boards: dues, water, late fees and statements, encrypted on your phone.</p>
+<div class="btns"><a class="btn solid" href="https://play.google.com/store/apps/details?id=com.affluenter.hoa">Get it on Google Play</a><a class="btn ghost" href="/hoa/">Learn more</a></div>
+<p class="meta">Plans from $1.99 a month, 30 days free for new subscribers &middot; US only &middot; Android 10 and later</p></div>
+<div class="app"><img src="/trayshift/img/icon-192.png" alt="" width="64" height="64">
+<h3>TrayShift</h3>
+<p>A colorful sort-and-clear puzzle game. Match three, clear the board before the tray jams, and beat the Daily puzzle.</p>
+<div class="btns"><a class="btn solid" href="https://play.google.com/store/apps/details?id=com.affluenter.puzzle1">Get it on Google Play</a><a class="btn ghost" href="/trayshift/">Learn more</a></div>
+<p class="meta">Free to play, with ads and optional in-app purchases</p></div>
+<div class="app"><img src="/veilscanner/img/icon-192.png" alt="" width="64" height="64">
+<h3>VeilScanner: Ghost Hunting Kit</h3>
+<p>Ghost-hunting tools for fun nights in old houses, attics and campsites, all on your phone.</p>
+<div class="btns"><a class="btn solid" href="https://play.google.com/store/apps/details?id=com.affluenter.veilscan">Get it on Google Play</a><a class="btn ghost" href="/veilscanner/">Learn more</a></div>
+<p class="meta">For entertainment &middot; Ages 13+ &middot; Android 10 and later</p></div>
 </div>
 </div></section>
 
-<section id="security"><div class="wrap">
-<h2>Private by design</h2>
-<p class="sub">Your vault is encrypted on your phone. Affluenter® never receives it, so there is nothing for us to lose, sell or hand over.</p>
-<div class="points">
-<div><b>AES-256-GCM and Argon2id</b><span>Every item and file is encrypted with AES-256-GCM, using a key derived from your master password with Argon2id, a slow, memory-hard method built to resist guessing.</span></div>
-<div><b>No account, no server</b><span>Nothing to sign up for. Your master password never leaves your phone, and we can't reset it.</span></div>
-<div><b>No ads, no app analytics</b><span>The app has no analytics, advertising IDs, location or contacts. Optional online checks send only what the <a href="/privacy/">privacy policy</a> lists.</span></div>
-<div><b>Breach checks done right</b><span>Only the first 5 characters of a password's SHA-1 hash are sent to Have I Been Pwned, never the password.</span></div>
-</div>
-<p class="note"><a href="/security/">How your vault is protected, and what we can&rsquo;t promise &rarr;</a></p>
-</div></section>
-
-<section id="pro"><div class="wrap narrow">
-<h2>Free, with an optional Pro unlock</h2>
-<p class="sub">Core security is always free. Pro is a one-time purchase through Google Play, with no subscription.</p>
-<table class="plans">
-<thead><tr><th>Feature</th><th class="c">Free</th><th class="c">Pro</th></tr></thead>
-<tbody>
-<tr><td>Login autofill, Quick save and passkeys</td><td class="c yes">&#10003;</td><td class="c yes">&#10003;</td></tr>
-<tr><td>Create a strong password, guided password changes</td><td class="c yes">&#10003;</td><td class="c yes">&#10003;</td></tr>
-<tr><td>2FA codes: autofill, import, export, widget</td><td class="c yes">&#10003;</td><td class="c yes">&#10003;</td></tr>
-<tr><td>Fingerprint and PIN unlock</td><td class="c yes">&#10003;</td><td class="c yes">&#10003;</td></tr>
-<tr><td>Security tune-up, breach alerts, duplicate merging</td><td class="c yes">&#10003;</td><td class="c yes">&#10003;</td></tr>
-<tr><td>Encrypted backups, daily copies, Undo</td><td class="c yes">&#10003;</td><td class="c yes">&#10003;</td></tr>
-<tr><td>Secure Files</td><td class="c">5</td><td class="c yes">Unlimited</td></tr>
-<tr><td>Scanning cards and IDs</td><td class="c">5 scans</td><td class="c yes">Unlimited</td></tr>
-<tr><td>Card and address autofill</td><td class="c no">&mdash;</td><td class="c yes">&#10003;</td></tr>
-<tr><td>Google Drive sync between phones</td><td class="c no">&mdash;</td><td class="c yes">&#10003;</td></tr>
-<tr><td>Secure sharing and email masking</td><td class="c no">&mdash;</td><td class="c yes">&#10003;</td></tr>
-<tr><td>Travel Mode and Emergency Access (Emergency Kit and backup)</td><td class="c no">&mdash;</td><td class="c yes">&#10003;</td></tr>
-</tbody>
-</table>
-<p class="sub">Why one purchase? With no servers and no ads, a single payment is what funds Android updates and security fixes.</p>
+<section id="tools"><div class="wrap">
+<h2>Free tools</h2>
+<p class="sub">Password generators, a strength checker and a breach checker that run in your browser.</p>
+<div class="btns" style="justify-content:flex-start"><a class="btn solid" href="/tools/">See the free tools</a></div>
 </div></section>
 
 <section id="contact" class="cta"><div class="wrap narrow">
 <h2>Questions?</h2>
-<p class="sub" style="margin:0 auto">See how it works step by step, or email us.</p>
-<div class="btns"><a class="btn solid" href="/guide/">Read the guide</a><a class="btn ghost" href="mailto:info@affluenter.com">info@affluenter.com</a></div>
+<p class="sub" style="margin:0 auto">Each app has its own support page, or email us.</p>
+<div class="btns"><a class="btn solid" href="/support/">Vault support</a><a class="btn ghost" href="mailto:info@affluenter.com">info@affluenter.com</a></div>
 </div></section>
 
 </main>
 <footer><div class="wrap">
 <div>&copy; Affluenter® LLC, Chicago, Illinois &middot; <a href="mailto:info@affluenter.com">info@affluenter.com</a><br>AFFLUENTER® is a registered trademark of Affluenter® LLC.</div>
-<nav><a href="/">Affluenter® Vault</a><a href="/tools/">Free tools</a><a href="/guide/">How to use</a><a href="/howto/">How do I…?</a><a href="/support/">Support</a><a href="/security/">How it&rsquo;s protected</a><a href="/privacy/">Privacy policy</a><a href="/terms/">Terms of use</a><a href="/licenses/">Open-source licenses</a><a href="/trayshift/">TrayShift</a><a href="/veilscanner/">VeilScanner</a><a href="/hoa/">Affluenter® HOA</a><a href="/powerbanks/">AFFLUENTER&reg; power banks</a></nav>
+<nav><a href="/vault/">Affluenter® Vault</a><a href="/hoa/">Affluenter HOA</a><a href="/trayshift/">TrayShift</a><a href="/veilscanner/">VeilScanner</a><a href="/tools/">Free tools</a><a href="/privacy/">Privacy policy</a><a href="/terms/">Terms of use</a></nav>
 </div></footer>
 </body>
 </html>
