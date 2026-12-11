@@ -118,6 +118,7 @@ section{padding:84px 0}
 .ptable th,.ptable td{padding:14px 12px;text-align:left;border-bottom:1px solid var(--line);color:#F3F0E8}
 .ptable th{color:#CFCAbe;font-weight:600;font-size:14px}
 .ptable td.n{white-space:nowrap}
+@media(max-width:480px){.ptable{font-size:14px}.ptable th,.ptable td{padding:12px 6px}.ptable th{font-size:12px}}
 .pnote{color:#B9B4A8;font-size:14.5px;line-height:1.6;margin:10px 0 0}
 .offer{background:var(--ink2);border:1px solid var(--line);border-radius:18px;padding:26px 28px;margin-top:6px}
 .offer b{color:#E6C97A}
@@ -134,22 +135,22 @@ section{padding:84px 0}
 </div></header>
 <main>
 <div class="page"><div class="wrap narrow">
-<h1>HOA dues calculator</h1>
+<h1>HOA Dues Calculator</h1>
 <p class="meta">Free &middot; no sign-up &middot; Updated December 11, 2026</p>
 <p>Enter your yearly budget and the number of units to see what each unit pays each month. Split it equally, or by ownership share such as square footage. It runs in your browser, and nothing you type is sent or saved.</p>
 <div class="tool"><div class="opts"><div class="grid2"><div><label class="fld" for="budget">Yearly operating budget ($)</label><div class="inp"><input id="budget" type="text" inputmode="decimal" autocomplete="off" placeholder="24000" value="" ></div></div><div><label class="fld" for="reserve">Yearly reserve contribution ($, optional)</label><div class="inp"><input id="reserve" type="text" inputmode="decimal" autocomplete="off" placeholder="6000" value="" ></div></div></div><div><label class="fld" for="mode">How to split it</label><div class="inp"><select id="mode" style="flex:1;background:#0b0b0b;color:#F3F0E8;border:1px solid #3d3320;border-radius:12px;padding:14px 16px;font:inherit"><option value="equal">Equally between units</option><option value="shares">By ownership share</option></select></div></div><div id="unitsbox"><div><label class="fld" for="units">Number of units</label><div class="inp"><input id="units" type="text" inputmode="decimal" autocomplete="off" placeholder="12" value="" ></div></div></div><div id="sharesbox" style="display:none"><label class="fld" for="shares">Ownership share of each unit, one per line</label><textarea id="shares" rows="6" spellcheck="false" placeholder="900&#10;1100&#10;1100&#10;1250" style="width:100%;box-sizing:border-box;background:#0b0b0b;color:#F3F0E8;border:1px solid #3d3320;border-radius:12px;padding:14px 16px;font:600 17px ui-monospace,Menlo,Consolas,monospace"></textarea><p class="fine" style="margin:8px 0 0">Use square feet, percentages or any consistent number. A line can start with a unit name and a comma, like <code>Unit 2B, 1100</code>.</p></div></div><div class="res" id="res" aria-live="polite"></div></div>
 <noscript><p>This tool needs JavaScript.</p></noscript>
 <p class="fine noprint">Results are estimates for planning. Check them against your governing documents, and ask a lawyer or accountant about anything with legal effect.</p>
-<h2>How it is worked out</h2>
+<h2>How It Is Worked Out</h2>
 <p>The yearly budget and reserve contribution are added, then divided by the number of units, or by each unit&rsquo;s share of the total. Amounts are rounded to the cent, and any leftover cents are spread across units so the yearly total matches exactly.</p>
-<h2>Things to check</h2>
+<h2>Things to Check</h2>
 <ul>
 <li><b>Your governing documents decide the split.</b> Many associations split by share of ownership as written in the declaration, others charge every unit the same. Use the method your documents require.</li>
 <li><b>Plan the reserve.</b> Not sure what to put aside? Try the <a href="/hoa/tools/reserve-fund-calculator/">reserve fund calculator</a>.</li>
 <li><b>Late payments.</b> The <a href="/hoa/tools/late-fee-calculator/">late fee calculator</a> shows what a fee comes to under your rules.</li>
 </ul>
 <div class="callout">
-<h2>Keep the books for your association</h2>
+<h2>Keep the Books for Your Association</h2>
 <p>Affluenter HOA tracks dues, special assessments (like the water bill), late fees and statements for small self-managed associations, encrypted on your phone.</p>
 <div class="btns" style="justify-content:flex-start"><a class="btn solid" href="https://play.google.com/store/apps/details?id=com.affluenter.hoa">Get it on Google Play</a><a class="btn ghost" href="/hoa/">See what Affluenter HOA does</a></div>
 <p class="fine" style="margin:14px 0 0">On Google Play in the United States &middot; Android 10 and later &middot; 30 days free for new subscribers</p>

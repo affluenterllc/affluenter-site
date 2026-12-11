@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>How your vault is protected — Affluenter® Vault</title>
-<meta name="description" content="How Affluenter® Vault encrypts your data, what leaves your phone, what happens if you lose your phone or forget your master password, and what we cannot promise.">
+<title>How your vault is protected — Affluenter Vault</title>
+<meta name="description" content="How Affluenter Vault encrypts your data, what leaves your phone, what happens if you lose your phone or forget your master password, and what we cannot promise.">
 <link rel="canonical" href="https://affluenter.com/security/">
 <meta name="theme-color" content="#0E0E0E">
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <meta property="og:type" content="website">
-<meta property="og:title" content="How your vault is protected — Affluenter® Vault">
-<meta property="og:description" content="How Affluenter® Vault encrypts your data, what leaves your phone, what happens if you lose your phone or forget your master password, and what we cannot promise.">
+<meta property="og:title" content="How your vault is protected — Affluenter Vault">
+<meta property="og:description" content="How Affluenter Vault encrypts your data, what leaves your phone, what happens if you lose your phone or forget your master password, and what we cannot promise.">
 <meta property="og:url" content="https://affluenter.com/security/">
 <meta property="og:image" content="https://affluenter.com/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -119,11 +119,11 @@ section{padding:84px 0}
 </div></header>
 <main>
 <div class="page"><div class="wrap narrow">
-<h1>How your vault is protected</h1>
-<p class="meta">Affluenter® Vault for Android &middot; Updated November 28, 2026</p>
+<h1>How Your Vault Is Protected</h1>
+<p class="meta">Affluenter Vault for Android &middot; Updated November 28, 2026</p>
 <p>This page explains in plain language what protects your vault, what leaves your phone, and what happens if something goes wrong. It describes how the app is built today. The <a href="/privacy/">Privacy Policy</a> is the legal document.</p>
 
-<h2>The short version</h2>
+<h2>The Short Version</h2>
 <ul>
 <li>Your vault is encrypted on your phone with AES-256-GCM. Affluenter® never receives it. There is no account and no Affluenter® server holding your data.</li>
 <li>The key comes from your master password, stretched with Argon2id. We can&rsquo;t see it and we can&rsquo;t reset it.</li>
@@ -131,7 +131,7 @@ section{padding:84px 0}
 <li>No outside security firm has reviewed the app yet. See &ldquo;What we can&rsquo;t promise&rdquo;.</li>
 </ul>
 
-<h2>How the vault is locked</h2>
+<h2>How the Vault Is Locked</h2>
 <p>Your vault is one encrypted file on your phone. Logins, cards, notes, 2FA secrets and passkeys are all inside it.</p>
 <ul>
 <li>A random 256-bit key encrypts the vault with AES-256-GCM, which also notices any change to the file. The file&rsquo;s header is checked as well, so it can&rsquo;t be quietly altered.</li>
@@ -142,13 +142,13 @@ section{padding:84px 0}
 <li>Your master password is never stored. A long, unique master password is what keeps someone out who has a copy of the file.</li>
 </ul>
 
-<h2>Unlocking without typing the master password</h2>
+<h2>Unlocking Without Typing the Master Password</h2>
 <h3>Fingerprint</h3>
 <p>Android&rsquo;s own fingerprint check does the matching. The app never sees your fingerprint.</p>
 <h3>PIN</h3>
 <p>Your PIN is stretched with Argon2id and combined with a second key kept in your phone&rsquo;s secure hardware (Android Keystore, in the dedicated security chip when the phone has one). That hardware key only works while the phone itself is unlocked, so a copy of the app&rsquo;s files is useless on another device. After 5 wrong PINs the PIN is erased and the master password is needed. New PINs need at least 6 digits and can&rsquo;t be an obvious pattern.</p>
 
-<h2>While the app is open</h2>
+<h2>While the App Is Open</h2>
 <ul>
 <li>It locks after 60 seconds away and when the screen turns off. Both can be changed in Settings.</li>
 <li>Screenshots and the recent-apps preview are blocked by default.</li>
@@ -157,7 +157,7 @@ section{padding:84px 0}
 <li>Autofill only suggests logins saved for the site you&rsquo;re on. A look-alike address, such as one with a letter added or missing, gets no automatic suggestion. The app does not detect phishing pages, so check the address before you type a password by hand.</li>
 </ul>
 
-<h2>What leaves your phone</h2>
+<h2>What Leaves Your Phone</h2>
 <p>Only when you use a feature that needs it. The <a href="/privacy/">Privacy Policy</a> has the full list. In short:</p>
 <ul>
 <li><b>Breach check:</b> the first 5 characters of a password&rsquo;s SHA-1 hash go to Have I Been Pwned, never the password.</li>
@@ -170,7 +170,7 @@ section{padding:84px 0}
 </ul>
 <p>The app asks Android for these permissions: Internet, fingerprint, notifications, start-up, network status and Google Play billing. Start-up keeps your expiry reminders running after the phone restarts. It does not ask for camera, contacts, location or storage access. Card and ID scanning uses Google&rsquo;s scanner screens, and the photo is read on your phone.</p>
 
-<h2>If your phone is lost or stolen</h2>
+<h2>If Your Phone Is Lost or Stolen</h2>
 <ul>
 <li>The vault is encrypted. Someone holding your phone needs your master password, or your fingerprint or PIN on an unlocked phone.</li>
 <li>Use your phone&rsquo;s find-and-erase tool to lock or wipe it.</li>
@@ -178,7 +178,7 @@ section{padding:84px 0}
 <li>If the phone may have been unlocked when it was lost, change the passwords for your most important accounts first.</li>
 </ul>
 
-<h2>If you forget your master password</h2>
+<h2>If You Forget Your Master Password</h2>
 <ul>
 <li>Nobody can reset it, including us, because we never receive it.</li>
 <li>If fingerprint or PIN unlock still works, open the vault that way and make a fresh backup, or with Pro an emergency backup (More &rarr; Settings &rarr; Emergency Access).</li>
@@ -186,23 +186,23 @@ section{padding:84px 0}
 <li>Plan ahead: Emergency Access (Pro) makes a printable Emergency Kit where you can write the passphrase down.</li>
 </ul>
 
-<h2>What we can&rsquo;t promise</h2>
+<h2>What We Can&rsquo;t Promise</h2>
 <ul>
 <li><b>No outside audit yet.</b> The encryption methods are standard (AES-GCM, Argon2id), but the app itself has not been reviewed by an independent security firm. If that changes, this page will say so.</li>
 <li><b>The code is not public,</b> so you can&rsquo;t read it yourself.</li>
 <li><b>A weak master password is the weak point.</b> No encryption can protect a short or reused master password from someone who has a copy of your file and unlimited time to guess.</li>
 <li><b>A compromised phone.</b> Malware, or someone watching your screen while the vault is open, can see what you see. Keep Android updated and install apps only from sources you trust.</li>
-<li><b>Android only, from a small company.</b> Affluenter® Vault is made by Affluenter® LLC in Chicago. It is on Google Play.</li>
+<li><b>Android only, from a small company.</b> Affluenter Vault is made by Affluenter® LLC in Chicago. It is on Google Play.</li>
 </ul>
 
-<h2>Report a problem</h2>
+<h2>Report a Problem</h2>
 <p>Email <a href="mailto:info@affluenter.com">info@affluenter.com</a> with &ldquo;Security&rdquo; in the subject. Please don&rsquo;t send your master password or vault contents; we will never ask for them.</p>
 </div></div>
 
 </main>
 <footer><div class="wrap">
 <div>&copy; Affluenter® LLC, Chicago, Illinois &middot; <a href="mailto:info@affluenter.com">info@affluenter.com</a><br>AFFLUENTER® is a registered trademark of Affluenter® LLC.</div>
-<nav><a href="/vault/">Affluenter® Vault</a><a href="/guide/">How to use</a><a href="/howto/">How do I…?</a><a href="/support/">Support</a><a href="/security/">How it&rsquo;s protected</a><a href="/privacy/">Privacy policy</a><a href="/terms/">Terms of use</a><a href="/licenses/">Open-source licenses</a><a href="/trayshift/">TrayShift</a><a href="/powerbanks/">AFFLUENTER&reg; power banks</a></nav>
+<nav><a href="/vault/">Affluenter Vault</a><a href="/guide/">How to use</a><a href="/howto/">How do I…?</a><a href="/support/">Support</a><a href="/security/">How it&rsquo;s protected</a><a href="/privacy/">Privacy policy</a><a href="/terms/">Terms of use</a><a href="/licenses/">Open-source licenses</a><a href="/trayshift/">TrayShift</a><a href="/powerbanks/">AFFLUENTER&reg; power banks</a></nav>
 </div></footer>
 </body>
 </html>

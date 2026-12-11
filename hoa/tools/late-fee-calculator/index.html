@@ -118,6 +118,7 @@ section{padding:84px 0}
 .ptable th,.ptable td{padding:14px 12px;text-align:left;border-bottom:1px solid var(--line);color:#F3F0E8}
 .ptable th{color:#CFCAbe;font-weight:600;font-size:14px}
 .ptable td.n{white-space:nowrap}
+@media(max-width:480px){.ptable{font-size:14px}.ptable th,.ptable td{padding:12px 6px}.ptable th{font-size:12px}}
 .pnote{color:#B9B4A8;font-size:14.5px;line-height:1.6;margin:10px 0 0}
 .offer{background:var(--ink2);border:1px solid var(--line);border-radius:18px;padding:26px 28px;margin-top:6px}
 .offer b{color:#E6C97A}
@@ -134,22 +135,22 @@ section{padding:84px 0}
 </div></header>
 <main>
 <div class="page"><div class="wrap narrow">
-<h1>HOA late fee calculator</h1>
+<h1>HOA Late Fee Calculator</h1>
 <p class="meta">Free &middot; no sign-up &middot; Updated December 11, 2026</p>
 <p>Enter what is owed, when it was due and how your association charges late fees. This shows the fee as of any date. It runs in your browser, and nothing is sent or saved.</p>
 <div class="tool"><div class="opts"><div class="grid2"><div><label class="fld" for="amount">Amount past due ($)</label><div class="inp"><input id="amount" type="text" inputmode="decimal" autocomplete="off" placeholder="250" value="" ></div></div><div><label class="fld" for="due">Due date</label><div class="inp"><input id="due" type="date" inputmode="" autocomplete="off" placeholder="" value="" ></div></div><div><label class="fld" for="asof">Calculate as of</label><div class="inp"><input id="asof" type="date" inputmode="" autocomplete="off" placeholder="" value="" ></div></div><div><label class="fld" for="grace">Grace period (days)</label><div class="inp"><input id="grace" type="text" inputmode="decimal" autocomplete="off" placeholder="10" value="10" ></div></div></div><div><label class="fld" for="mode">How the fee is charged</label><div class="inp"><select id="mode" style="flex:1;background:#0b0b0b;color:#F3F0E8;border:1px solid #3d3320;border-radius:12px;padding:14px 16px;font:inherit"><option value="once">One flat fee, once</option><option value="monthly">Flat fee, every 30 days it stays unpaid</option><option value="pct">Percent of the amount, every 30 days</option></select></div></div><div class="grid2"><div><label class="fld" for="fee"><span id="feelab">Fee ($)</span></label><div class="inp"><input id="fee" type="text" inputmode="decimal" autocomplete="off" placeholder="25" value="" ></div></div><div><label class="fld" for="cap">Cap on total fees ($, optional)</label><div class="inp"><input id="cap" type="text" inputmode="decimal" autocomplete="off" placeholder="" value="" ></div></div></div></div><div class="res" id="res" aria-live="polite"></div></div>
 <noscript><p>This tool needs JavaScript.</p></noscript>
 <p class="fine noprint">Results are estimates for planning. Check them against your governing documents, and ask a lawyer or accountant about anything with legal effect.</p>
-<h2>How it is worked out</h2>
+<h2>How It Is Worked Out</h2>
 <p>The grace period starts on the due date. Once it has passed, the first fee applies. For the repeating options, a new fee is added for each further 30 days the payment is still unpaid. A cap, if you enter one, limits the total.</p>
-<h2>Things to check</h2>
+<h2>Things to Check</h2>
 <ul>
 <li><b>Use your own rules.</b> Fee amounts, grace periods and any interest limit come from your governing documents and state law. This tool only does the arithmetic.</li>
 <li><b>Be consistent.</b> Apply the same rule to every unit and keep a record of each notice.</li>
 <li><b>Planning the budget?</b> Start with the <a href="/hoa/tools/dues-calculator/">dues calculator</a>.</li>
 </ul>
 <div class="callout">
-<h2>Late fees applied for you</h2>
+<h2>Late Fees Applied for You</h2>
 <p>Affluenter HOA applies your late fee rule to each unit and shows what is owed on every statement.</p>
 <div class="btns" style="justify-content:flex-start"><a class="btn solid" href="https://play.google.com/store/apps/details?id=com.affluenter.hoa">Get it on Google Play</a><a class="btn ghost" href="/hoa/">See what Affluenter HOA does</a></div>
 <p class="fine" style="margin:14px 0 0">On Google Play in the United States &middot; Android 10 and later &middot; 30 days free for new subscribers</p>

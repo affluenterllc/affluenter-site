@@ -118,6 +118,7 @@ section{padding:84px 0}
 .ptable th,.ptable td{padding:14px 12px;text-align:left;border-bottom:1px solid var(--line);color:#F3F0E8}
 .ptable th{color:#CFCAbe;font-weight:600;font-size:14px}
 .ptable td.n{white-space:nowrap}
+@media(max-width:480px){.ptable{font-size:14px}.ptable th,.ptable td{padding:12px 6px}.ptable th{font-size:12px}}
 .pnote{color:#B9B4A8;font-size:14.5px;line-height:1.6;margin:10px 0 0}
 .offer{background:var(--ink2);border:1px solid var(--line);border-radius:18px;padding:26px 28px;margin-top:6px}
 .offer b{color:#E6C97A}
@@ -134,10 +135,10 @@ section{padding:84px 0}
 </div></header>
 <main>
 <div class="page"><div class="wrap narrow">
-<h1>Affluenter HOA — Help and how-to</h1>
+<h1>Affluenter HOA — Help and How-to</h1>
 <p>Quick answers for the board member keeping the books. Questions this page doesn't answer: Settings → About → Contact support.</p>
 
-<h2>Getting started</h2>
+<h2>Getting Started</h2>
 <ul>
 <li>First time: Home → Set up a new association walks you through it: the association's name, your signature and logo, then each unit (label, owner, email, mailing address, ownership share, monthly assessment and the balance it owes or its credit), and the date those balances are as of. Monthly assessments post from the next month. Then import your bank file (Home → Import from bank).</li>
 <li>Already have the worksheet file or a backup? Home → Import CSV file or Restore from a backup instead: every unit, its full history, water balances and monthly assessments load at once.</li>
@@ -200,14 +201,14 @@ section{padding:84px 0}
 <li>The app only shows statements: Home lists the units, and tapping one opens its statement PDF to view or print. Recording, importing, emailing and backups wait until a plan is active. Google Drive sync that is already on keeps running in the background, so the other phones still get the "paid" note. Nothing is deleted. Make a backup before a plan ends.</li>
 <li>Used the app before subscriptions arrived? You have 30 days to subscribe; Home shows the days left.</li>
 </ul>
-<h2>Unlocking the app</h2>
+<h2>Unlocking the App</h2>
 <ul>
 <li>The app opens with your App Password, a PIN, or your fingerprint. Set up PIN and fingerprint in Settings → Security.</li>
 <li>It locks itself after it has been in the background for the time you choose (Settings → Security → Lock the App). Leaving to email a statement or pick a file gives you 10 extra minutes.</li>
 <li>After 5 wrong PINs the PIN is erased; unlock with the App Password and set a new PIN.</li>
 <li>Forgot the App Password? It can't be reset. Reinstall the app and restore your newest backup.</li>
 </ul>
-<h2>Adding and removing units</h2>
+<h2>Adding and Removing Units</h2>
 <ul>
 <li>Add a unit: Home → Add a unit. Type its label, owner, email, monthly assessment and the balance it owes today (a minus sign for a credit). Its monthly assessment is charged from next month.</li>
 <li>Remove a unit: open the unit → Remove unit. A unit can be removed only when it owes nothing and has no credit, so every dollar is accounted for first: record the last payment, refund a credit, or add a credit or waiver with the reason. End its Payment Plan first if it has one.</li>
@@ -218,14 +219,14 @@ section{padding:84px 0}
 <li>Your plan follows the number of units. Adding a unit that needs a larger plan asks you to upgrade first; with fewer units you can switch to the smaller plan on the Subscription screen.</li>
 <li>Sharing with another phone? Update the app on every phone before removing a unit. An older version keeps showing it.</li>
 </ul>
-<h2>Recording payments</h2>
+<h2>Recording Payments</h2>
 <ul>
 <li>Home → Record a payment, or open a unit → Record a payment. A payment is one line for the whole amount, listed in the month it was received, so each month's Paid column matches the bank; the balance still covers the oldest unpaid months first, and a month with no money received shows 0.00 and no date. Fill in "For month" only to list a payment under another month. Payments saved by an older version as one line per month show a row "Fix old split payments" on the unit: it records each again as one payment in the month it was received (what the unit owes does not change).</li>
 <li>Water is kept separately from HOA assessments. Choose Water when the payment is for the water bill.</li>
 <li>Typing an amount the unit already has on the same date? The app asks "Already recorded?" first, so the same payment isn't entered twice.</li>
 <li>Made a mistake? Open the unit, tap the line in its history and reverse it. Nothing is ever deleted, so the history stays complete. History opens with the newest 60 lines; "Show older entries" at the bottom lists the rest.</li>
 </ul>
-<h2>Importing from your bank</h2>
+<h2>Importing from Your Bank</h2>
 <ul>
 <li>In your bank's online banking, download your checking activity as a CSV file, then Home → Import from bank and pick it. Chase, Navy Federal and Citi files are read as they are. For any other bank the app asks once which column holds the date, the description and the amount (and the running balance, if there is one), and remembers it for that bank.</li>
 <li>Lines the bank marks Pending are left out (for Chase, a line that has no balance yet); import them after they clear. Each deposit is recorded whole, in the month the bank received it. A deposit that doesn't name the sender (Navy Federal's "Transfer via Zelle") is matched by amount to the unit whose monthly charge or balance it equals; when several units match, you choose.</li>
@@ -235,7 +236,7 @@ section{padding:84px 0}
 <li>Lines dated before your last import (with a few days of overlap) are left out, so a file that reaches far back can't add old deposits as new payments. "Show older lines" lists them; an older line counts only if you tap it and choose. If a file starts after your last import ended, the screen says so: download from the earlier date to be sure nothing is missing.</li>
 <li>Nothing is saved until you tap Save. Importing the same file again never records a line twice.</li>
 </ul>
-<h2>Expenses and bills</h2>
+<h2>Expenses and Bills</h2>
 <ul>
 <li>Home → Expenses lists everything paid out by month, with totals by category for the year.</li>
 <li>Scan a bill: the phone's camera takes the photo, and the phone reads the vendor, amount and date for you to check. Reading happens on the phone (Google Play services); the bill is not uploaded anywhere. You can also pick a photo or screenshot, or just type the expense in.</li>
@@ -243,13 +244,13 @@ section{padding:84px 0}
 <li>Categories: Insurance, Water, Electric / gas, Maintenance, Landscaping / snow, Legal / accounting, Other, or Customize… to add your own.</li>
 <li>A wrong expense can be voided (it stays in the records). Expenses from a bank file can't be voided, but their vendor and category can be changed.</li>
 </ul>
-<h2>Month-end check</h2>
+<h2>Month-End Check</h2>
 <ul>
 <li>Expenses → Month-end Check compares the bank's balance with the balance the app works out: the starting balance, plus payments received, minus expenses paid. Non-cash credits (an owner paid an HOA bill, a repair credit) are not counted, because they were never money in the bank. If a payment you typed in was partly such a credit: Unit → History → tap the payment → "Part was not money".</li>
 <li>The bank's balance comes from the last import when the file has a running balance, like Chase's (or type it in from your statement; Navy Federal and Citi files have none). The starting balance is set from your first such import, or type it in.</li>
 <li>If they differ, the screen lists payments and expenses typed in by hand (not confirmed by the bank file yet) and anything that looks recorded twice.</li>
 </ul>
-<h2>Statements and email</h2>
+<h2>Statements and Email</h2>
 <ul>
 <li>Open a unit → Email statement, or Home → Email statements to every unit to go through them one by one. Gmail opens with the PDF and message ready; you tap Send. Gmail opens as its own window, so you can switch back to the app (or use split screen) to check a figure before sending; when you email every unit, the next unit comes up when you return to the app. To look something up in between, tap outside that box; "Continue emailing statements" on Home picks up where you were.</li>
 <li>Notes for one owner: open the unit; Notes are just above History. Each note is a row with its month: tap a row to change it or remove it (the app asks before removing), or tap Add note, pick the month (or No month) and type the note. The app numbers the notes with small raised numbers (oldest month first) and renumbers them when you add, change or remove one. They print on the statement under the month-by-month tables when they fit there (otherwise on their own page), and each number also appears next to that month in the statement's table. Notes you wrote before this appear as rows too.</li>
@@ -259,14 +260,14 @@ section{padding:84px 0}
 <li>On the PDF: every other table row is lightly shaded; a month covered by credit is gray; a month with no money received shows 0.00 and no date; a month still open says Unpaid; negative amounts are in parentheses, like (750.00).</li>
 <li>Settings → Statements → Show amounts owed in red: Off, Total owed only (the usual setting), or Total owed and past due. Only amounts above $0 turn red.</li>
 </ul>
-<h2>Special assessments</h2>
+<h2>Special Assessments</h2>
 <ul>
 <li>One-time amounts charged on top of monthly assessments: the water bill, a roof repair, a legal bill. Tap the second tile on Home to see them.</li>
 <li>New special assessment: give it a name and a total, then split it by ownership share, equally, or with an amount per unit. Every unit is charged at once, and it shows on statements on its own line.</li>
 <li>Payments: Record a payment lets you choose HOA assessments or any open special assessment. A bank deposit can be split between assessments and a special assessment.</li>
 <li>Rename one or add a note any time. Close it when it's done (units that still owe can still pay it).</li>
 </ul>
-<h2>Ownership shares</h2>
+<h2>Ownership Shares</h2>
 <ul>
 <li>Shares are optional. If every unit simply pays its own monthly amount, leave the shares blank; the screen then shows no warning.</li>
 <li>Home → Ownership Shares shows the #1 table: each unit's share, its part of every budget line and its monthly total, and warns when the shares don't add up to 100%. Tables #2, #3… show each line split by unit.</li>
@@ -274,7 +275,7 @@ section{padding:84px 0}
 <li>Add the building's monthly costs (Insurance, Water, Electric, Bank fee…) to see each unit's part, like the #1 table on the worksheets. If the budget differs from what units are charged now, "Use the budget as monthly assessments" changes assessments from a month you choose (earlier months stay as they were).</li>
 <li>Each budget line can also have its current bill (when it differs from what's charged, e.g. insurance went up) and a note such as "Increased 09/26". The current bill is used only for Suggested Assessments: each unit's share of the current bills, to the cent (not rounded). They appear on Ownership Shares when a bill has changed, can be turned off in Settings → Budget, and are never charged; "Use the budget as monthly assessments" always uses the exact amounts.</li>
 </ul>
-<h2>Reserve &amp; cash outlook</h2>
+<h2>Reserve &amp; Cash Outlook</h2>
 <ul>
 <li>Home → Reserve &amp; Cash Outlook. The Reserve is optional and off until you turn it on: money set aside each month toward a goal, added to the budget as one more line split by share (default $200 a month, $5,000 goal, starting January 2027; all changeable). It goes into the assessments only when you use the budget as monthly assessments.</li>
 <li>The Reserve balance is the starting balance you type in plus each unit's Reserve part of the assessments it paid for months that included the Reserve. Below the goal, the screen shows a red warning.</li>
@@ -282,7 +283,7 @@ section{padding:84px 0}
 <li>Settings → Statements: "Show Suggested Assessments on statements" (off) adds a Suggested column to the #1 table on statements when a bill has changed; "Show the Reserve line" (on) gives the Reserve its own part and table, or, when off, folds it into each total with a note. You're asked once the first time you make statements.</li>
 <li>Settings → What to call the regular monthly charge: Assessments (the default) or Dues. The choice is used on every screen, statement, email and Help. Special Assessments keep their name.</li>
 </ul>
-<h2>Late fees, plans and advances</h2>
+<h2>Late Fees, Plans and Advances</h2>
 <ul>
 <li>Late fees are off until you turn them on (Settings → Late Fees). Each month whose assessments aren't covered by the grace day gets one fee. Reversing a fee waives it for good; a unit can also be excused on its Unit screen.</li>
 <li>Payment Plans (Unit screen): agree a monthly amount and a deadline for a past-due balance. Units on an active plan get no late fees.</li>
@@ -305,14 +306,14 @@ section{padding:84px 0}
 <li>Tap a document to open it, send it, edit its details or archive it. Archived documents are kept; "Show archived" brings them back.</li>
 <li>Added a file by mistake? Tap it → Delete permanently. It's removed from the app, from backups made from then on and from Drive sync. Backup files you saved earlier still contain it. An association normally keeps its records, so archive real HOA documents instead.</li>
 </ul>
-<h2>Year-end report</h2>
+<h2>Year-End Report</h2>
 <ul>
 <li>Home → Year-End Report shows one calendar year: money in (payments received for assessments and each Special Assessment), money out by category, budget vs. actual, and the bank balance at the start and end of the year. Before March it opens on last year; "Show another year" picks any year.</li>
 <li>"Make the Year-End Report PDF" asks each time: unit labels only (to share with all owners) or with owner names (for the board). The PDF has each unit's assessments charged, paid and balance, the Reserve if it's on, and the association's logo.</li>
 <li>Bank balances need the starting balance (Expenses → Month-end Check). Budget vs. actual matches expenses to a budget line by the first word of its name (Electric = Electric / gas). It starts in January, or in the month your first expense was recorded in the app if that's later, so months before the app aren't counted as $0 spent.</li>
 <li>When the app's count starts during the year, the summary starts there too: that day's bank balance, plus money in and out since then, gives today's balance.</li>
 </ul>
-<h2>Treasurer hand-off</h2>
+<h2>Treasurer Hand-Off</h2>
 <ul>
 <li>Home → Treasurer Hand-off, when a new treasurer takes over. Step 1 makes an encrypted backup of everything (documents and bill photos included); step 2 makes a checklist PDF with the steps, where the money stands, each unit, what's still open, key contacts and the documents on file.</li>
 <li>Give the new treasurer both, and the backup password separately (in person or by phone). On their phone: install the app, set their own App Password, then Restore from a backup → Replace everything.</li>
@@ -331,7 +332,7 @@ section{padding:84px 0}
 <li>Dates: type just the digits and the app puts in the slashes (12302026 becomes 12/30/2026, 113026 becomes 11/30/2026).</li>
 <li>If you change your App Password, older backups still open with the App Password they were made with. Make a new backup after changing it.</li>
 </ul>
-<h2>Sharing with another board member</h2>
+<h2>Sharing with Another Board Member</h2>
 <ul>
 <li>On your phone: Settings → Google Drive sync → Start. Pick where to save the sync file in Drive and choose a sync password.</li>
 <li>On their phone: install the app, set their own App Password, then Settings → Google Drive sync → Join, pick the same file in Drive and type the sync password.</li>
@@ -342,7 +343,7 @@ section{padding:84px 0}
 <ul>
 <li>Settings → Monthly reminders: a notification at 9 AM on statement day and on the last day of the grace period. While the app is locked, reminders don't show balances or names.</li>
 </ul>
-<h2>Your logo</h2>
+<h2>Your Logo</h2>
 <ul>
 <li>Settings → Association → Association logo. It appears at the top of Home and of every statement. Change or remove it the same way.</li>
 </ul>

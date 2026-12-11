@@ -118,6 +118,7 @@ section{padding:84px 0}
 .ptable th,.ptable td{padding:14px 12px;text-align:left;border-bottom:1px solid var(--line);color:#F3F0E8}
 .ptable th{color:#CFCAbe;font-weight:600;font-size:14px}
 .ptable td.n{white-space:nowrap}
+@media(max-width:480px){.ptable{font-size:14px}.ptable th,.ptable td{padding:12px 6px}.ptable th{font-size:12px}}
 .pnote{color:#B9B4A8;font-size:14.5px;line-height:1.6;margin:10px 0 0}
 .offer{background:var(--ink2);border:1px solid var(--line);border-radius:18px;padding:26px 28px;margin-top:6px}
 .offer b{color:#E6C97A}
@@ -139,9 +140,9 @@ section{padding:84px 0}
 <h2>Summary</h2>
 <p>Affluenter HOA keeps your association's books (units, owners, payments, balances, contacts and settings) encrypted on your phone, and Affluenter LLC never receives any of it. There is no account to create and no Affluenter server. The app does not even have permission to use the internet: anything that leaves the phone goes through another app you choose, such as Gmail, Google Drive, your phone app or your messages app.</p>
 <p>This policy applies to the Affluenter HOA app for Android, published by Affluenter LLC, Chicago, Illinois ("we", "us").</p>
-<h2>Whose information this is</h2>
+<h2>Whose Information This Is</h2>
 <p>The app is used by board members of homeowners and condo associations to keep their association's books. The information in it is the association's, and much of it is about other people: unit owners, residents, vendors and other contacts. The association and its board decide what to put in the app and who it is shared with, and are responsible for handling that information as the law and their governing documents require. Affluenter LLC has no access to it.</p>
-<h2>What the app stores on your phone</h2>
+<h2>What the App Stores on Your Phone</h2>
 <p>Everything is stored in the app's private storage on your phone.</p>
 <ul>
 <li>The books (units, owners and their contact details, charges, payments, balances, payment plans, owner advances, bank import records, expenses, document details, contacts and their custom fields, association settings and the association logo): encrypted with AES-256-GCM, using a key protected by your App Password.</li>
@@ -155,7 +156,7 @@ section{padding:84px 0}
 </ul>
 <p>Affluenter does not collect analytics, advertising IDs, location or usage data, and the app contains no ads or third-party trackers. The one exception is outside our control: Google's ML Kit text recognition (see Bill photos below) is part of Google Play services, and Google may receive technical diagnostics from it, such as device and app information, a per-installation identifier, performance metrics and error codes. This never includes your books, photos or the text read from them. It is handled by Google under its own privacy policy, and we do not receive it.</p>
 <p>Fingerprints. Fingerprint Unlock uses Android's built-in check. Your fingerprint is read and matched by your phone's operating system and secure hardware; the app only learns whether the check succeeded and never receives, stores or sends biometric data.</p>
-<h2>When information leaves your phone</h2>
+<h2>When Information Leaves Your Phone</h2>
 <p>Nothing below is sent to Affluenter. Each happens only when you use that feature, and goes only where you send it.</p>
 <ul>
 <li>Statements: when you email a statement, the app opens Gmail (or another email app you choose) with the statement PDF, the owner's email address and the message filled in. Nothing is sent until you tap Send in that app.</li>
@@ -168,7 +169,7 @@ section{padding:84px 0}
 <li>Subscription (Google Play): plans are bought and renewed through Google Play, using the Google account on your phone. The app asks the Google Play Store app on your phone which plan is active and what the plans cost; Google Play does the rest, and the app itself still has no internet permission. Google processes the payment under its own privacy policy. The app never sees your card or payment details and never learns your Google account's name or email address. As the seller, Affluenter LLC receives Google Play's order records (order number, plan, price, date, and the buyer's general location for taxes), and never anything from your association's books.</li>
 </ul>
 <p>Encrypted files open only with the password chosen for them. Google Drive, Gmail and other apps handle what you send them under their own privacy policies.</p>
-<h2>Information the app reads from your phone</h2>
+<h2>Information the App Reads from Your Phone</h2>
 <ul>
 <li>Phone contacts, one at a time: when you tap "Fill from phone contacts", Android's contact picker lets you choose one contact, and Android shares only that contact (name, phone numbers, email addresses, postal address, company, title, notes and website) with the app. The app copies it into the contact you are editing.</li>
 <li>Phone contacts, several at once: "Import phone contacts" and "Fill owners' phone and email" (Home → Contacts) need the Contacts permission, which Android asks you for the first time you tap one. The app then reads your phone's contact list on the phone to show it to you (or to find owners whose phone or email is blank), and keeps only the contacts you pick and the fields you approve, in the encrypted books. Your contact list is not stored, uploaded or sent anywhere. You can turn the permission off in Android settings at any time; the one-at-a-time picker still works without it.</li>
@@ -185,13 +186,13 @@ section{padding:84px 0}
 <li>Google Play billing: lets the app ask the Google Play Store app about your subscription and open its purchase screen.</li>
 </ul>
 <p>The app does not ask for internet, location, camera, microphone or storage permissions.</p>
-<h2>Your choices and rights</h2>
+<h2>Your Choices and Rights</h2>
 <p>We don't sell or share your information. We don't receive your association's data, so we have nothing to sell, share for advertising or hand over to anyone.</p>
 <p>Deleting data. Uninstalling the app (or clearing its data in Android settings) erases the books, daily copies, statement archive and settings from your phone. Backups and sync files you saved elsewhere stay where you put them until you delete them there. To stop syncing, turn off Drive sync in Settings and delete the sync file from Google Drive. A contact you delete, or a document you delete permanently, is removed from the app (and from the other phone, if sync is on); backup files saved before that still contain it.</p>
 <p>Requests from owners and residents. People whose information your association keeps should contact the association's board. The board can correct or remove their information in the app.</p>
 <p>Security. The books are encrypted with AES-256-GCM using a key derived from your App Password with Argon2id (RFC 9106), a deliberately slow, memory-hard method. A PIN, if you set one, is protected the same way and also tied to your phone's secure hardware; after 5 wrong PINs, PIN Unlock turns off until you enter the App Password. No system is perfectly secure, so use a strong App Password and keep your phone's screen lock on. If you forget the App Password, we cannot recover the books; restore a backup instead.</p>
 <p>Children. The app is meant for association board members and is not directed at children under 13.</p>
-<h2>Changes to this policy</h2>
+<h2>Changes to This Policy</h2>
 <p>If we change this policy, we'll update the effective date at the top and, for significant changes, tell you in the app before they take effect.</p>
 <h2>Contact</h2>
 <p>Affluenter LLC, Chicago, Illinois</p>

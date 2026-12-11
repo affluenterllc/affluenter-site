@@ -118,6 +118,7 @@ section{padding:84px 0}
 .ptable th,.ptable td{padding:14px 12px;text-align:left;border-bottom:1px solid var(--line);color:#F3F0E8}
 .ptable th{color:#CFCAbe;font-weight:600;font-size:14px}
 .ptable td.n{white-space:nowrap}
+@media(max-width:480px){.ptable{font-size:14px}.ptable th,.ptable td{padding:12px 6px}.ptable th{font-size:12px}}
 .pnote{color:#B9B4A8;font-size:14.5px;line-height:1.6;margin:10px 0 0}
 .offer{background:var(--ink2);border:1px solid var(--line);border-radius:18px;padding:26px 28px;margin-top:6px}
 .offer b{color:#E6C97A}
@@ -134,22 +135,22 @@ section{padding:84px 0}
 </div></header>
 <main>
 <div class="page"><div class="wrap narrow">
-<h1>HOA reserve fund calculator</h1>
+<h1>HOA Reserve Fund Calculator</h1>
 <p class="meta">Free &middot; no sign-up &middot; Updated December 11, 2026</p>
 <p>List your big shared components, such as the roof, paving and elevators, with their cost and life. This shows a yearly set-aside and how well funded your reserve is today. It runs in your browser, and nothing is sent or saved.</p>
 <div class="tool"><div class="opts"><div><label class="fld" for="comps">Components, one per line: name, cost, useful life in years, years left</label><textarea id="comps" rows="6" spellcheck="false" placeholder="Roof, 120000, 20, 8&#10;Parking lot paving, 45000, 15, 5&#10;Exterior paint, 30000, 10, 2" style="width:100%;box-sizing:border-box;background:#0b0b0b;color:#F3F0E8;border:1px solid #3d3320;border-radius:12px;padding:14px 16px;font:600 17px ui-monospace,Menlo,Consolas,monospace"></textarea></div><div class="grid2"><div><label class="fld" for="balance">Current reserve balance ($)</label><div class="inp"><input id="balance" type="text" inputmode="decimal" autocomplete="off" placeholder="35000" value="" ></div></div><div><label class="fld" for="units">Number of units (optional)</label><div class="inp"><input id="units" type="text" inputmode="decimal" autocomplete="off" placeholder="12" value="" ></div></div></div></div><div class="res" id="res" aria-live="polite"></div></div>
 <noscript><p>This tool needs JavaScript.</p></noscript>
 <p class="fine noprint">Results are estimates for planning. Check them against your governing documents, and ask a lawyer or accountant about anything with legal effect.</p>
-<h2>How it is worked out</h2>
+<h2>How It Is Worked Out</h2>
 <p>Each component&rsquo;s cost is spread evenly over its useful life, which gives its yearly set-aside. The &ldquo;fully funded balance&rdquo; is the share of each cost that has already been used up: cost times years used, divided by life. Your balance divided by that figure is the percent funded.</p>
-<h2>What this does not do</h2>
+<h2>What This Does Not Do</h2>
 <ul>
 <li><b>It is a planning estimate, not a reserve study.</b> A professional study inspects the property and models inflation and interest. Some states and lenders expect one.</li>
 <li><b>Costs rise.</b> Use today&rsquo;s replacement price, and update the list each year.</li>
 <li><b>Share the cost.</b> Turn the yearly figure into monthly dues with the <a href="/hoa/tools/dues-calculator/">dues calculator</a>.</li>
 </ul>
 <div class="callout">
-<h2>Track the reserve all year</h2>
+<h2>Track the Reserve All Year</h2>
 <p>Affluenter HOA shows your Reserve balance and a Cash Outlook for the months ahead, with every unit&rsquo;s dues and statements kept on your phone.</p>
 <div class="btns" style="justify-content:flex-start"><a class="btn solid" href="https://play.google.com/store/apps/details?id=com.affluenter.hoa">Get it on Google Play</a><a class="btn ghost" href="/hoa/">See what Affluenter HOA does</a></div>
 <p class="fine" style="margin:14px 0 0">On Google Play in the United States &middot; Android 10 and later &middot; 30 days free for new subscribers</p>
