@@ -107,6 +107,10 @@ body{color:#F3F0E8}
 section{padding:84px 0}
 .cta{text-align:center}
 .cta .btns{margin-top:26px}
+.shots{display:flex;gap:14px;flex-wrap:wrap;margin:16px 0 8px}
+.shots figure{margin:0;flex:1 1 150px;max-width:240px}
+.shots img{width:100%;height:auto;border-radius:14px;border:1px solid var(--line);display:block}
+.shots figcaption{font-size:14px;color:var(--muted);margin-top:6px;line-height:1.4}
 </style>
 <!-- Google Analytics 4 -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-Y08V206N0R"></script>
@@ -130,6 +134,10 @@ section{padding:84px 0}
 <li><b>Search</b> looks through titles, notes, groups, tags and every field that isn&rsquo;t secret.</li>
 <li><b>The tabs under the search box</b> filter the list: All, &#9733; Favorites, &#128193; Secure Files, each group and your #tags. Favorite groups show a &#9733; and come first.</li>
 </ul>
+<div class="shots">
+<figure><img src="/assets/guide/vault-list.png" alt="The Vault tab with the search box, tabs and example items (example data)" width="540" height="1200" loading="lazy"><figcaption>The <b>Vault</b> tab: search box, the tabs under it and your items.</figcaption></figure>
+<figure><img src="/assets/guide/more-menu.png" alt="The More tab with Settings, Help &amp; Tips, Password Generator and more" width="540" height="1200" loading="lazy"><figcaption>The <b>More</b> tab.</figcaption></figure>
+</div>
 
 <h2>Press and hold</h2>
 <p>A long-press (touch and hold for about half a second) opens shortcuts that save a step:</p>
@@ -145,28 +153,87 @@ section{padding:84px 0}
 
 <h2>Buttons on an item</h2>
 <ul>
-<li><b>&#10697;</b> copies a value. Passwords and codes are marked sensitive and cleared from the clipboard after a while. Some keyboards keep their own clipboard history; you can clear it or turn it off in the keyboard&rsquo;s settings.</li>
+<li><b>&#10697;</b> copies a value. Passwords and codes are marked sensitive and cleared from the clipboard after a while.</li>
+<li>Some keyboards keep their own clipboard history; you can clear it or turn it off in the keyboard&rsquo;s settings.</li>
 <li><b>&#128065;</b> shows or hides a password. Card numbers show only their last 4 digits until you tap it.</li>
-<li><b>&#8599;</b> opens the website or app, <b>&#9993;</b> writes an email, <b>&#128222;</b> calls (your dialer opens first), <b>&#128205;</b> opens Maps. Websites, emails and phone numbers inside notes are tappable too.</li>
-<li><b>Edit</b> lets you change any field, add fields, and move them with <b>&#8593; &#8595;</b>. Old passwords, and a card number or security code replaced by a new scan, are kept under Previous values.</li>
+<li><b>&#8599;</b> opens the website or app, <b>&#9993;</b> writes an email, <b>&#128222;</b> calls (your dialer opens first), <b>&#128205;</b> opens Maps.</li>
+<li>Websites, emails and phone numbers inside notes are tappable too.</li>
+<li><b>Edit</b> lets you change any field, add fields, and move them with <b>&#8593; &#8595;</b>.</li>
+<li>Old passwords, and a card number or security code replaced by a new scan, are kept under Previous values.</li>
 </ul>
+<div class="shots">
+<figure><img src="/assets/guide/item-buttons.png" alt="A saved login showing its username, password, 2FA code and website with their buttons (example data)" width="540" height="1200" loading="lazy"><figcaption>An item with its buttons.</figcaption></figure>
+</div>
 
 <h2>Filling passwords into apps and websites</h2>
-<p>Turn on autofill once (the app offers to do it, or see <a href="/support/">Support</a>). Then tap a sign-in box: your matching logins appear above the keyboard or in a list. Tap one, confirm with your fingerprint or PIN, and it&rsquo;s filled. When you sign in somewhere new, tap <b>Save</b> when Android asks and the login is stored. On a sign-up form, &ldquo;&#128273; Create a strong password&rdquo; makes one, saves it first and fills it.</p>
+<ul>
+<li>Turn on autofill once (the app offers to do it, or see <a href="/support/">Support</a>).</li>
+<li>Then tap a sign-in box: your matching logins appear above the keyboard or in a list.</li>
+<li>Tap one, confirm with your fingerprint or PIN, and it&rsquo;s filled.</li>
+<li>When you sign in somewhere new, tap <b>Save</b> when Android asks and the login is stored.</li>
+<li>On a sign-up form, &ldquo;&#128273; Create a strong password&rdquo; makes one, saves it first and fills it.</li>
+<li>To make one yourself, open More &rarr; <b>Password Generator</b>.</li>
+</ul>
+<div class="shots">
+<figure><img src="/assets/guide/password-generator.png" alt="The Password Generator screen with a strong password and its options (example data)" width="540" height="1200" loading="lazy"><figcaption><b>Password Generator</b> (More tab).</figcaption></figure>
+</div>
+
 
 <h2>2FA codes</h2>
-<p>Items can hold a 2-step verification (2FA) code: scan the site&rsquo;s QR code or paste its setup key when editing the item. The <b>2FA codes</b> tab shows every code with its countdown: tap to copy. Codes also fill the code box on verification screens. More &rarr; Import 2FA Codes brings codes over from Google Authenticator.</p>
+<ul>
+<li>Items can hold a 2-step verification (2FA) code: scan the site&rsquo;s QR code or paste its setup key when editing the item.</li>
+<li>The <b>2FA codes</b> tab shows every code with its countdown: tap to copy.</li>
+<li>Codes also fill the code box on verification screens.</li>
+<li>More &rarr; Import 2FA Codes brings codes over from Google Authenticator.</li>
+</ul>
+<div class="shots">
+<figure><img src="/assets/guide/2fa-codes-tab.png" alt="The 2FA codes tab listing codes with their countdowns (example data)" width="540" height="1200" loading="lazy"><figcaption>The <b>2FA codes</b> tab.</figcaption></figure>
+</div>
+
 
 <h2>Scanning cards and IDs</h2>
-<p>Fill an item from a photo instead of typing. On a payment card&rsquo;s Edit screen tap <b>Scan card</b>; on any other item tap <b>Scan card or ID</b> for a driver&rsquo;s license, passport, insurance card or certificate. Everything is read on your phone. You see what was read before it is added, and each photo of an ID is kept in the item&rsquo;s Secure Files. Scan photos follow their item: they are hidden while it is in Recently Deleted, come back with Restore, and are deleted when the item is removed for good. A payment card scanned with <b>Scan card or ID</b> never keeps its photo. To update a renewed card, open it, tap Edit and <b>Scan card</b> again: the old card number and security code are kept under Previous values. The free version includes 5 scans; Pro is unlimited. A passport&rsquo;s number is checked against the check digit in its two bottom lines when they are read; when only the print could be read, the app asks you to check the number. A scan can misread, so check every field.</p>
+<ul>
+<li>Fill an item from a photo instead of typing.</li>
+<li>On a payment card&rsquo;s Edit screen tap <b>Scan card</b>; on any other item tap <b>Scan card or ID</b> for a driver&rsquo;s license, passport, insurance card or certificate.</li>
+<li>Everything is read on your phone. You see what was read before it is added.</li>
+<li>Each photo of an ID is kept in the item&rsquo;s Secure Files. A payment card scanned with <b>Scan card or ID</b> never keeps its photo.</li>
+<li>Scan photos follow their item: they are hidden while it is in Recently Deleted, come back with Restore, and are deleted when the item is removed for good.</li>
+<li>To update a renewed card, open it, tap Edit and <b>Scan card</b> again: the old card number and security code are kept under Previous values.</li>
+<li>The free version includes 5 scans; Pro is unlimited.</li>
+<li>A passport&rsquo;s number is checked against the check digit in its two bottom lines when they are read; when only the print could be read, the app asks you to check the number.</li>
+<li>A scan can misread, so check every field.</li>
+</ul>
+<div class="shots">
+<figure><img src="/assets/guide/secure-files.png" alt="The Secure Files screen with its folders (example data)" width="540" height="1200" loading="lazy"><figcaption><b>Secure Files</b> (More tab): where ID photos are kept.</figcaption></figure>
+</div>
+
 <h2>Security</h2>
-<p>The <b>Security</b> tab walks you through your vault one step at a time: duplicates, weak, reused and old passwords, missing 2FA and more. Nothing changes until you tap a button, and most steps have Undo. Merged copies wait in Recently Deleted for 30 days, and Restore brings one back as its own item (its passkeys and Secure Files stay on the item you kept). &ldquo;Full security report&rdquo; shows everything on one page, and breach alerts check your passwords against known leaks without ever sending them.</p>
+<ul>
+<li>The <b>Security</b> tab walks you through your vault one step at a time: duplicates, weak, reused and old passwords, missing 2FA and more.</li>
+<li>Nothing changes until you tap a button, and most steps have Undo.</li>
+<li>Merged copies wait in Recently Deleted for 30 days, and Restore brings one back as its own item (its passkeys and Secure Files stay on the item you kept).</li>
+<li>&ldquo;Full security report&rdquo; shows everything on one page.</li>
+<li>Breach alerts check your passwords against known leaks without ever sending them.</li>
+</ul>
+<div class="shots">
+<figure><img src="/assets/guide/security-tab.png" alt="The Security tab with its step-by-step list (example data)" width="540" height="1200" loading="lazy"><figcaption>The <b>Security</b> tab.</figcaption></figure>
+</div>
+
 
 <h2>Backups</h2>
-<p>Your vault lives only on your phone, so keep a backup: More &rarr; Settings &rarr; Backup, sync &amp; import &rarr; &ldquo;Save an Encrypted Backup Now&rdquo;, saved somewhere off the phone such as Google Drive. You can also turn on Daily copies. Before every restore or import the app keeps a safety copy, and &ldquo;Undo last restore&rdquo; puts everything back.</p>
+<ul>
+<li>Your vault lives only on your phone, so keep a backup.</li>
+<li>Go to More &rarr; Settings &rarr; Backup, sync &amp; import &rarr; &ldquo;Save an Encrypted Backup Now&rdquo;, and save it somewhere off the phone such as Google Drive.</li>
+<li>You can also turn on Daily copies.</li>
+<li>Before every restore or import the app keeps a safety copy, and &ldquo;Undo last restore&rdquo; puts everything back.</li>
+</ul>
 
 <h2>Still stuck?</h2>
-<p>Search More &rarr; Help &amp; Tips in the app, read the <a href="/support/">common questions</a>, or email <a href="mailto:info@affluenter.com">info@affluenter.com</a>. Never send your master password; we will never ask for it.</p>
+<ul>
+<li>Search More &rarr; Help &amp; Tips in the app.</li>
+<li>Read the <a href="/support/">common questions</a>, or email <a href="mailto:info@affluenter.com">info@affluenter.com</a>.</li>
+<li>Never send your master password; we will never ask for it.</li>
+</ul>
 </div></div>
 
 </main>
