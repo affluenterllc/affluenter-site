@@ -130,3 +130,4 @@ button.btn.solid{background:#E6C97A;color:#0E0E0E}
 .inp input:focus{outline:2px solid var(--gold);outline-offset:1px}
 .res{margin-top:16px;font-size:17px;line-height:1.5;min-height:26px}
 .res b{display:block;font-size:19px}
+.opts>*,.grid2>*{min-width:0}.opts .inp{width:100%}.opts .inp input,.opts .inp select,.opts textarea{max-width:100%;box-sizing:border-box;width:100%}

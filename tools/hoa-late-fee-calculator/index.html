@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free HOA Late Fee Calculator: Work Out Fees and Interest</title>
+<meta name="description" content="Calculate an HOA late fee from the amount due, the due date, the grace period and your fee rule: one-time, monthly, or a percentage. Runs in your browser.">
+<link rel="canonical" href="https://affluenter.com/tools/hoa-late-fee-calculator/">
+<meta name="theme-color" content="#0E0E0E">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Free HOA Late Fee Calculator: Work Out Fees and Interest">
+<meta property="og:description" content="Calculate an HOA late fee from the amount due, the due date, the grace period and your fee rule: one-time, monthly, or a percentage. Runs in your browser.">
+<meta property="og:url" content="https://affluenter.com/tools/hoa-late-fee-calculator/">
+<meta property="og:image" content="https://affluenter.com/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/assets/pagella-bold.otf" as="font" type="font/otf" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Y08V206N0R"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-Y08V206N0R');</script>
+</head>
+<body data-tool="latefee">
+
+<header class="top"><div class="wrap">
+<a class="brand" href="/" aria-label="Affluenter home"><img src="/assets/wordmark-gold.png" alt="AFFLUENTER" width="900" height="96"></a>
+<nav class="nav"><a href="/vault/">Vault</a><a href="/hoa/">HOA</a><a href="/tools/" aria-current="page">Free tools</a><a href="/privacy/" class="opt">Privacy</a></nav>
+</div></header>
+<main>
+<div class="page"><div class="wrap narrow">
+<h1>HOA late fee calculator</h1>
+<p class="meta">Free &middot; no sign-up &middot; Updated December 11, 2026</p>
+<p>Enter what is owed, when it was due and how your association charges late fees. This shows the fee as of any date. It runs in your browser, and nothing is sent or saved.</p>
+<div class="tool"><div class="opts"><div class="grid2"><div><label class="fld" for="amount">Amount past due ($)</label><div class="inp"><input id="amount" type="text" inputmode="decimal" autocomplete="off" placeholder="250" value="" ></div></div><div><label class="fld" for="due">Due date</label><div class="inp"><input id="due" type="date" inputmode="" autocomplete="off" placeholder="" value="" ></div></div><div><label class="fld" for="asof">Calculate as of</label><div class="inp"><input id="asof" type="date" inputmode="" autocomplete="off" placeholder="" value="" ></div></div><div><label class="fld" for="grace">Grace period (days)</label><div class="inp"><input id="grace" type="text" inputmode="decimal" autocomplete="off" placeholder="10" value="10" ></div></div></div><div><label class="fld" for="mode">How the fee is charged</label><div class="inp"><select id="mode" style="flex:1;background:#0b0b0b;color:#F3F0E8;border:1px solid #3d3320;border-radius:12px;padding:14px 16px;font:inherit"><option value="once">One flat fee, once</option><option value="monthly">Flat fee, every 30 days it stays unpaid</option><option value="pct">Percent of the amount, every 30 days</option></select></div></div><div class="grid2"><div><label class="fld" for="fee"><span id="feelab">Fee ($)</span></label><div class="inp"><input id="fee" type="text" inputmode="decimal" autocomplete="off" placeholder="25" value="" ></div></div><div><label class="fld" for="cap">Cap on total fees ($, optional)</label><div class="inp"><input id="cap" type="text" inputmode="decimal" autocomplete="off" placeholder="" value="" ></div></div></div></div><div class="res" id="res" aria-live="polite"></div></div>
+<noscript><p>This tool needs JavaScript.</p></noscript>
+<p class="fine noprint">Results are estimates for planning. Check them against your governing documents, and ask a lawyer or accountant about anything with legal effect.</p>
+<h2>How it is worked out</h2>
+<p>The grace period starts on the due date. Once it has passed, the first fee applies. For the repeating options, a new fee is added for each further 30 days the payment is still unpaid. A cap, if you enter one, limits the total.</p>
+<h2>Things to check</h2>
+<ul>
+<li><b>Use your own rules.</b> Fee amounts, grace periods and any interest limit come from your governing documents and state law. This tool only does the arithmetic.</li>
+<li><b>Be consistent.</b> Apply the same rule to every unit and keep a record of each notice.</li>
+<li><b>Planning the budget?</b> Start with the <a href="/tools/hoa-dues-calculator/">dues calculator</a>.</li>
+</ul>
+<div class="callout">
+<h2>Late fees applied for you</h2>
+<p>Affluenter HOA applies your late fee rule to each unit and shows what is owed on every statement.</p>
+<div class="btns" style="justify-content:flex-start"><a class="btn solid" href="https://play.google.com/store/apps/details?id=com.affluenter.hoa">Get it on Google Play</a><a class="btn ghost" href="/hoa/">See what Affluenter HOA does</a></div>
+<p class="fine" style="margin:14px 0 0">On Google Play in the United States &middot; Android 10 and later &middot; 30 days free for new subscribers</p>
+</div>
+</div></div>
+</main>
+<footer><div class="wrap">
+<div>&copy; Affluenter® LLC, Chicago, Illinois &middot; <a href="mailto:info@affluenter.com">info@affluenter.com</a><br>AFFLUENTER® is a registered trademark of Affluenter® LLC.</div>
+<nav><a href="/vault/">Affluenter® Vault</a><a href="/tools/">Free tools</a><a href="/guide/">How to use</a><a href="/howto/">How do I&hellip;?</a><a href="/support/">Support</a><a href="/security/">How it&rsquo;s protected</a><a href="/privacy/">Privacy policy</a><a href="/terms/">Terms of use</a><a href="/licenses/">Open-source licenses</a><a href="/trayshift/">TrayShift</a><a href="/powerbanks/">AFFLUENTER&reg; power banks</a></nav>
+</div></footer>
+<script src="/assets/hoa-tools.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free HOA Dues Calculator: Split a Budget Across Units</title>
+<meta name="description" content="Work out monthly HOA dues per unit from a yearly budget and reserve contribution, split equally or by ownership share. Runs in your browser; nothing is sent anywhere.">
+<link rel="canonical" href="https://affluenter.com/tools/hoa-dues-calculator/">
+<meta name="theme-color" content="#0E0E0E">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Free HOA Dues Calculator: Split a Budget Across Units">
+<meta property="og:description" content="Work out monthly HOA dues per unit from a yearly budget and reserve contribution, split equally or by ownership share. Runs in your browser; nothing is sent anywhere.">
+<meta property="og:url" content="https://affluenter.com/tools/hoa-dues-calculator/">
+<meta property="og:image" content="https://affluenter.com/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/assets/pagella-bold.otf" as="font" type="font/otf" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Y08V206N0R"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-Y08V206N0R');</script>
+</head>
+<body data-tool="dues">
+
+<header class="top"><div class="wrap">
+<a class="brand" href="/" aria-label="Affluenter home"><img src="/assets/wordmark-gold.png" alt="AFFLUENTER" width="900" height="96"></a>
+<nav class="nav"><a href="/vault/">Vault</a><a href="/hoa/">HOA</a><a href="/tools/" aria-current="page">Free tools</a><a href="/privacy/" class="opt">Privacy</a></nav>
+</div></header>
+<main>
+<div class="page"><div class="wrap narrow">
+<h1>HOA dues calculator</h1>
+<p class="meta">Free &middot; no sign-up &middot; Updated December 11, 2026</p>
+<p>Enter your yearly budget and the number of units to see what each unit pays each month. Split it equally, or by ownership share such as square footage. It runs in your browser, and nothing you type is sent or saved.</p>
+<div class="tool"><div class="opts"><div class="grid2"><div><label class="fld" for="budget">Yearly operating budget ($)</label><div class="inp"><input id="budget" type="text" inputmode="decimal" autocomplete="off" placeholder="24000" value="" ></div></div><div><label class="fld" for="reserve">Yearly reserve contribution ($, optional)</label><div class="inp"><input id="reserve" type="text" inputmode="decimal" autocomplete="off" placeholder="6000" value="" ></div></div></div><div><label class="fld" for="mode">How to split it</label><div class="inp"><select id="mode" style="flex:1;background:#0b0b0b;color:#F3F0E8;border:1px solid #3d3320;border-radius:12px;padding:14px 16px;font:inherit"><option value="equal">Equally between units</option><option value="shares">By ownership share</option></select></div></div><div id="unitsbox"><div><label class="fld" for="units">Number of units</label><div class="inp"><input id="units" type="text" inputmode="decimal" autocomplete="off" placeholder="12" value="" ></div></div></div><div id="sharesbox" style="display:none"><label class="fld" for="shares">Ownership share of each unit, one per line</label><textarea id="shares" rows="6" spellcheck="false" placeholder="900&#10;1100&#10;1100&#10;1250" style="width:100%;box-sizing:border-box;background:#0b0b0b;color:#F3F0E8;border:1px solid #3d3320;border-radius:12px;padding:14px 16px;font:600 17px ui-monospace,Menlo,Consolas,monospace"></textarea><p class="fine" style="margin:8px 0 0">Use square feet, percentages or any consistent number. A line can start with a unit name and a comma, like <code>Unit 2B, 1100</code>.</p></div></div><div class="res" id="res" aria-live="polite"></div></div>
+<noscript><p>This tool needs JavaScript.</p></noscript>
+<p class="fine noprint">Results are estimates for planning. Check them against your governing documents, and ask a lawyer or accountant about anything with legal effect.</p>
+<h2>How it is worked out</h2>
+<p>The yearly budget and reserve contribution are added, then divided by the number of units, or by each unit&rsquo;s share of the total. Amounts are rounded to the cent, and any leftover cents are spread across units so the yearly total matches exactly.</p>
+<h2>Things to check</h2>
+<ul>
+<li><b>Your governing documents decide the split.</b> Many associations split by share of ownership as written in the declaration, others charge every unit the same. Use the method your documents require.</li>
+<li><b>Plan the reserve.</b> Not sure what to put aside? Try the <a href="/tools/hoa-reserve-fund-calculator/">reserve fund calculator</a>.</li>
+<li><b>Late payments.</b> The <a href="/tools/hoa-late-fee-calculator/">late fee calculator</a> shows what a fee comes to under your rules.</li>
+</ul>
+<div class="callout">
+<h2>Keep the books for your association</h2>
+<p>Affluenter HOA tracks dues, special assessments (like the water bill), late fees and statements for small self-managed associations, encrypted on your phone.</p>
+<div class="btns" style="justify-content:flex-start"><a class="btn solid" href="https://play.google.com/store/apps/details?id=com.affluenter.hoa">Get it on Google Play</a><a class="btn ghost" href="/hoa/">See what Affluenter HOA does</a></div>
+<p class="fine" style="margin:14px 0 0">On Google Play in the United States &middot; Android 10 and later &middot; 30 days free for new subscribers</p>
+</div>
+</div></div>
+</main>
+<footer><div class="wrap">
+<div>&copy; Affluenter® LLC, Chicago, Illinois &middot; <a href="mailto:info@affluenter.com">info@affluenter.com</a><br>AFFLUENTER® is a registered trademark of Affluenter® LLC.</div>
+<nav><a href="/vault/">Affluenter® Vault</a><a href="/tools/">Free tools</a><a href="/guide/">How to use</a><a href="/howto/">How do I&hellip;?</a><a href="/support/">Support</a><a href="/security/">How it&rsquo;s protected</a><a href="/privacy/">Privacy policy</a><a href="/terms/">Terms of use</a><a href="/licenses/">Open-source licenses</a><a href="/trayshift/">TrayShift</a><a href="/powerbanks/">AFFLUENTER&reg; power banks</a></nav>
+</div></footer>
+<script src="/assets/hoa-tools.js" defer></script>
+</body>
+</html>
