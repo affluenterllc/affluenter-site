@@ -193,7 +193,7 @@ section{padding:84px 0}
 <ul>
 <li>The plan belongs to the Google account that bought it. That phone writes "paid" into the books, so every board member's phone that syncs the same books is covered for 30 days after the buyer's phone last checked. Open the app on the buyer's phone now and then, with internet on, to keep that fresh.</li>
 <li>When the plan ends, the buyer's phone takes the "paid" note back and the other phones follow at their next sync.</li>
-<li>New treasurer: keep the buyer's phone syncing, or have the new treasurer subscribe with their own Google account.</li>
+<li>New manager: keep the buyer's phone syncing, or have the new manager subscribe with their own Google account.</li>
 </ul>
 <p>When there is no active plan:</p>
 
@@ -243,6 +243,7 @@ section{padding:84px 0}
 <li>The photo is always kept with the expense, encrypted with the rest of the books, and goes into backups and Drive sync.</li>
 <li>Categories: Insurance, Water, Electric / gas, Maintenance, Landscaping / snow, Legal / accounting, Other, or Customize… to add your own.</li>
 <li>A wrong expense can be voided (it stays in the records). Expenses from a bank file can't be voided, but their vendor and category can be changed.</li>
+<li>Recurring bills (Home → Expenses → Recurring bills): add the electric, gas, water or insurance bills you pay every month with the usual amount and due day. A month shows Paid once an expense from the same vendor is entered or imported; Mark paid opens a new expense with the vendor and amount filled in. It only plans and reminds; balances and statements don't change.</li>
 </ul>
 <h2>Month-End Check</h2>
 <ul>
@@ -266,6 +267,13 @@ section{padding:84px 0}
 <li>New special assessment: give it a name and a total, then split it by ownership share, equally, or with an amount per unit. Every unit is charged at once, and it shows on statements on its own line.</li>
 <li>Payments: Record a payment lets you choose HOA assessments or any open special assessment. A bank deposit can be split between assessments and a special assessment.</li>
 <li>Rename one or add a note any time. Close it when it's done (units that still owe can still pay it).</li>
+</ul>
+<h2>Fines</h2>
+<ul>
+<li>Home → Fines: charge one unit a fine for a reason you give. A fine has its own balance, apart from assessments and special assessments, and gets no late fees.</li>
+<li>Email the owner a notice first: Add a fine → Next shows the notice text and Email the notice. Nothing is charged until you tap Charge the fine and confirm the notice was sent. Check your declaration and state law for what a fine and its notice must include.</li>
+<li>Record a payment lets you pick the fine. A fine you grant on appeal can be waived; one charged by mistake can be reversed.</li>
+<li>A unit's statement shows a Fines section only while a fine is owed and for the rest of that calendar year after it is paid or waived. A unit that was never fined shows nothing.</li>
 </ul>
 <h2>Ownership Shares</h2>
 <ul>
@@ -313,10 +321,10 @@ section{padding:84px 0}
 <li>Bank balances need the starting balance (Expenses → Month-end Check). Budget vs. actual matches expenses to a budget line by the first word of its name (Electric = Electric / gas). It starts in January, or in the month your first expense was recorded in the app if that's later, so months before the app aren't counted as $0 spent.</li>
 <li>When the app's count starts during the year, the summary starts there too: that day's bank balance, plus money in and out since then, gives today's balance.</li>
 </ul>
-<h2>Treasurer Hand-Off</h2>
+<h2>Manager Hand-Off</h2>
 <ul>
-<li>Home → Treasurer Hand-off, when a new treasurer takes over. Step 1 makes an encrypted backup of everything (documents and bill photos included); step 2 makes a checklist PDF with the steps, where the money stands, each unit, what's still open, key contacts and the documents on file.</li>
-<li>Give the new treasurer both, and the backup password separately (in person or by phone). On their phone: install the app, set their own App Password, then Restore from a backup → Replace everything.</li>
+<li>Home → Manager Hand-off, when a new manager takes over. Step 1 makes an encrypted backup of everything (documents and bill photos included); step 2 makes a checklist PDF with the steps, where the money stands, each unit, what's still open, key contacts and the documents on file.</li>
+<li>Give the new manager both, and the backup password separately (in person or by phone). On their phone: install the app, set their own App Password, then Restore from a backup → Replace everything.</li>
 <li>The checklist lists owner names and balances, so it's for the board only.</li>
 </ul>
 <h2>Backups</h2>
@@ -327,7 +335,7 @@ section{padding:84px 0}
 <li>The first time, you choose the backup folder on this phone (change it any time in Settings → Backups). Each backup is a new file named with its date and time, and the newest 10 are kept; older ones are removed. If the folder stops working, the app asks again. For a copy in Google Drive, use Send.</li>
 <li>Send (Drive, Gmail, Files…) is always there too. Keep at least one recent backup off the phone.</li>
 <li>Export as CSV (not encrypted) opens in a spreadsheet but isn't protected.</li>
-<li>Restore from a backup: a backup made on this phone opens by itself; on a new phone it asks for the App Password that was in use when the backup was made. A Treasurer Hand-off backup, or one made before version 0.1.14, asks for the password chosen for it. Then Replace everything or Merge (adds what's missing, removes nothing). A wrong password changes nothing.</li>
+<li>Restore from a backup: a backup made on this phone opens by itself; on a new phone it asks for the App Password that was in use when the backup was made. A Manager Hand-off backup, or one made before version 0.1.14, asks for the password chosen for it. Then Replace everything or Merge (adds what's missing, removes nothing). A wrong password changes nothing.</li>
 <li>Replace everything can't be undone, so the app first saves the books as they are now to the backup folder, in a file named AffluenterHOA-auto-backup with the date and time (the newest 10 are kept). If that backup can't be saved, nothing is replaced.</li>
 <li>Dates: type just the digits and the app puts in the slashes (12302026 becomes 12/30/2026, 113026 becomes 11/30/2026).</li>
 <li>If you change your App Password, older backups still open with the App Password they were made with. Make a new backup after changing it.</li>
