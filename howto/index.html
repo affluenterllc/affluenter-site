@@ -87,6 +87,8 @@ footer a:hover{color:var(--gold)}
 .howto ol{padding-left:22px;margin:6px 0}
 .howto img{width:100%;max-width:320px;height:auto;border-radius:12px;border:1px solid var(--line);display:block;margin:10px 0}
 .tip{color:var(--muted);font-size:15px;margin:8px 0 0}
+.howto ul.tip{padding-left:22px}
+.howto ul.tip li{margin:4px 0}
 #none{display:none;color:var(--muted)}
 </style>
 <style>
@@ -220,18 +222,34 @@ section{padding:84px 0}
 <h3><a href="#dupes">Merge duplicate logins</a></h3>
 <img src="/assets/howto/dupes.png" alt="The Duplicates screen (example data)" width="540" height="1200" loading="lazy">
 <ol><li>Open the Security tab (step 1) or More → Merge Duplicates.</li><li>Open a set and choose which copy to keep.</li><li>Tap Merge: other passwords go into Previous values, the copies go to Recently Deleted.</li></ol>
-<p class="tip">Undo, offered right after the merge, puts everything back. Later: open More &rarr; Recently Deleted and tap Restore on a copy: it comes back as its own item with its details, notes and tags, and the item you kept is not changed. Two things don&rsquo;t go back: the copy&rsquo;s passkeys stay on the item you kept (a passkey can only live in one place), and so do its Secure Files. The copies are removed for good after 30 days. A merge also adds the copy&rsquo;s 2FA code to the item you kept, and Export 2FA Codes finds it there. If both items had a different 2FA code, the kept item now has two: keep the one your site accepts and delete the other.</p>
+<ul class="tip">
+<li>Undo, offered right after the merge, puts everything back.</li>
+<li>Later: open More &rarr; Recently Deleted and tap Restore on a copy: it comes back as its own item with its details, notes and tags, and the item you kept is not changed.</li>
+<li>Two things don&rsquo;t go back: the copy&rsquo;s passkeys stay on the item you kept (a passkey can only live in one place), and so do its Secure Files.</li>
+<li>The copies are removed for good after 30 days.</li>
+<li>A merge also adds the copy&rsquo;s 2FA code to the item you kept, and Export 2FA Codes finds it there.</li>
+<li>If both items had a different 2FA code, the kept item now has two: keep the one your site accepts and delete the other.</li>
+</ul>
 </article>
 <article class="howto" id="cards" data-k="card credit debit scan camera checkout payment fill address">
 <h3><a href="#cards">Scan a card and fill it at checkout</a></h3>
 <img src="/assets/howto/cards.png" alt="A saved card with the number hidden (example data)" width="540" height="1200" loading="lazy">
 <ol><li>Tap ＋ → Credit Card, then “📷 Scan card”. If something is missing, scan the other side when asked.</li><li>Check the details and Save.</li><li>At checkout (Pro), tap the card number box and pick the card; confirm with your fingerprint.</li></ol>
-<p class="tip">Suggestions never show the full number — only •••• 1234. Free: 5 scans in total, cards and IDs together; Pro: unlimited. Filling a card at checkout is Pro. Card renewed? Open it, tap Edit and “📷 Scan card” again: the old number and security code are kept under Previous values.</p>
+<ul class="tip">
+<li>Suggestions never show the full number — only •••• 1234.</li>
+<li>Free: 5 scans in total, cards and IDs together; Pro: unlimited. Filling a card at checkout is Pro.</li>
+<li>Card renewed? Open it, tap Edit and “📷 Scan card” again: the old number and security code are kept under Previous values.</li>
+</ul>
 </article>
 <article class="howto" id="scan-id" data-k="scan id license passport insurance foid voter barcode camera photo identity document">
 <h3><a href="#scan-id">Scan a license, passport or other ID</a></h3>
 <ol><li>Tap ＋ and choose a type such as Identity Document, then “📷 Scan card or ID”.</li><li>Driver’s license or state ID: scan the wide barcode on the back first. Passport: the photo page, with both bottom lines of letters. Other cards: the printed side.</li><li>Everything that was read is listed with tick boxes. Untick anything that is wrong, tap FILL IN, then check each field and Save.</li></ol>
-<p class="tip">The photo is read on your phone and saved in the item’s Secure Files. It follows the item: hidden while the item is in Recently Deleted, back with Restore, deleted when the item is removed for good. A scan can misread, so check every field against the card. Passport: when the two bottom lines are read, the passport number is checked against their check digit; when only the print could be read, the app asks you to check the number.</p>
+<ul class="tip">
+<li>The photo is read on your phone and saved in the item’s Secure Files.</li>
+<li>It follows the item: hidden while the item is in Recently Deleted, back with Restore, deleted when the item is removed for good.</li>
+<li>A scan can misread, so check every field against the card.</li>
+<li>Passport: when the two bottom lines are read, the passport number is checked against their check digit; when only the print could be read, the app asks you to check the number.</li>
+</ul>
 </article>
 <article class="howto" id="files" data-k="files scan document id passport photo pdf secure files">
 <h3><a href="#files">Keep IDs and documents in Secure Files</a></h3>
