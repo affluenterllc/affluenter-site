@@ -69,3 +69,8 @@ footer nav{display:flex;flex-wrap:wrap;gap:8px 20px;margin-bottom:12px}
 .rq button.btn{border:0;cursor:pointer;font-family:inherit}
 .rq button.btn.ghost{background:none;border:1px solid var(--gold-d);color:var(--gold);font-weight:600}
 .err{color:#ff9d94}
+.cast{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;max-width:1000px;margin:0 auto}
+.cast-item{margin:0}
+.cast-item video{width:100%;height:auto}
+.cast-item figcaption{color:var(--muted);font-size:14px;text-align:center;margin-top:10px}
+.cast-item figcaption b{color:var(--gold);font-size:16px}
