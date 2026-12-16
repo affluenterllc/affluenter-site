@@ -1,6 +1,6 @@
 {
-  "name": "Factor backtest lab",
-  "short_name": "Backtest lab",
+  "name": "Affluenter Factor Backtest Lab",
+  "short_name": "Backtest Lab",
   "description": "Backtests a simple multi-factor stock picking model on real monthly prices. A research tool; it never trades.",
   "id": "/backtest-lab/",
   "start_url": "/backtest-lab/",
