@@ -1,0 +1,16 @@
+{
+  "name": "Factor backtest lab",
+  "short_name": "Backtest lab",
+  "description": "Backtests a simple multi-factor stock picking model on real monthly prices. A research tool; it never trades.",
+  "id": "/backtest-lab/",
+  "start_url": "/backtest-lab/",
+  "scope": "/backtest-lab/",
+  "display": "standalone",
+  "background_color": "#0f0f10",
+  "theme_color": "#0f0f10",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
