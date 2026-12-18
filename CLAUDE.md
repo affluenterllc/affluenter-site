@@ -1,6 +1,6 @@
 This repo is the static site for affluenter.com (GitHub Pages). The Vault pages are edited directly; there is no generator
 for them. The `/hoa/` pages come from `website/make_hoa_pages.py` in `affluenter-hoa`: regenerate them there and copy the
-output in, don't hand-edit them.
+output in, don't hand-edit them. The `/hoa/tools/` pages (calculators, state late-fee pages) are hand-edited here since Dec 11, 2026; the script writes them only with `--tools`. The script that matches the live pages is on `affluenter-hoa` branch `site-text-1217` until it is merged.
 
 The three TrayShift policy pages (`/trayshift/terms/`, `/trayshift/privacy/`, `/trayshift/licenses/`) are generated from the app's own
 texts by `ci/legal_pages.py` in `trayshift-game`: edit the text there and re-run it (full version, no `--policy-only`), don't
