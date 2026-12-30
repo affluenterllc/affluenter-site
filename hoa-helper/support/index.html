@@ -19,15 +19,17 @@
 <main class="doc"><div class="wrap narrow">
 <h1>HOA Helper support</h1>
 <h2>How to use it</h2>
-<p>In ChatGPT, add HOA Helper and ask, for example, &ldquo;Convert this QFX to CSV&rdquo; with the file attached (or its text pasted), or &ldquo;Use HOA Helper to write an HOA late dues notice letter for Unit 4, $250 due January 15&rdquo;.</p>
+<p>In ChatGPT, add HOA Helper and ask, for example, &ldquo;Split a $12,500 roof assessment across 4 units by square footage&rdquo; (list each unit and its square feet), &ldquo;Convert this QFX to CSV&rdquo; with the file attached (or its text pasted), or &ldquo;Use HOA Helper to write an HOA late dues notice letter for Unit 4, $250 due January 15&rdquo;.</p>
 <h2>Common questions</h2>
+<h3>How does the bill splitter round?</h3>
+<p>Every share is worked out in whole cents. Any cents left over after rounding down go one at a time to the units with the largest remainders (ties go to the unit listed first), so the shares always add up to the exact total. Splitting $100.00 equally across 3 units gives $33.34, $33.33 and $33.33. Percentages that do not add up to 100 are split in proportion, and you are told.</p>
 <h3>Which files work?</h3>
 <p>Bank downloads in QFX, OFX or QIF format, up to 200 KB. A CSV needs no conversion. PDF statements are not supported.</p>
 <h3>Is my file stored?</h3>
 <p>No. It is processed in memory and discarded. See the <a href="/hoa-helper/privacy/">privacy policy</a>.</p>
 <h3>The dates look wrong.</h3>
 <p>QIF files are read month first. Tell ChatGPT if your bank uses day first.</p>
-<h3>ChatGPT wrote the letter without using HOA Helper.</h3>
+<h3>ChatGPT did the math or wrote the letter without using HOA Helper.</h3>
 <p>Say &ldquo;Use HOA Helper&rdquo; in your request.</p>
 <h2>Contact</h2>
 <p>Email <a href="mailto:info@affluenter.com">info@affluenter.com</a> with what you asked and what you got. Please do not send real bank files or personal details by email.</p>
